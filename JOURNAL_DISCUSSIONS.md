@@ -60,6 +60,21 @@
 
 ---
 
+## 📅 Session du 27/11/2026 — Refonte du Plan Général en 4 Phases
+
+### 1. Pourquoi abandonner la liste linéaire 1 → 8
+* Empiler les 8 livres en étapes séquentielles posait deux problèmes après l'ajout de *DotCom Secrets* et *Traffic Secrets* :
+  1. Attendre les étapes 5 et 6 pour utiliser *Dream 100* ou *Value Ladder* privait le tout premier test de leviers déjà utiles dès la Phase 1.
+  2. À l'inverse, lire ces 2 livres en entier avant la validation terrain aurait violé la **Règle n°4** et poussé à construire des tunnels avant d'avoir prouvé la demande.
+
+### 2. Nouveau modèle adopté : 4 Phases (Livre Pilote + Emprunts Chirurgicaux + Critère de Sortie)
+* **Phase 1 — Validation éclair *(en cours)* :** Pilote **The Right It** (Ch. 4–6) + emprunts chirurgicaux (*Alex Myatt* IVOC/RIOA, *Traffic Secrets* Secret #2 *Dream 100*, *DotCom Secrets* Secret #2 *Value Ladder*). Sortie : Prétotype testé sur un petit `y` avec vraies preuves *Skin in the Game*.
+* **Phase 2 — Offre, Message & MVP :** Pilotes **100M d'Offres** → **Alex Myatt** → **Lean Startup** + emprunt chirurgical (*DotCom Secrets* Sections 1 & 4 : 1 seul tunnel Frontend simple pour encaisser et livrer le MVP). Sortie : premières ventes répétables + MVP validé/amélioré.
+* **Phase 3 — Trafic & Échelle de valeur :** Pilotes **Traffic Secrets** (Sections 1–3) + **DotCom Secrets** (Sections 2–4) exploités pleinement (*Dream 100* organique/payant, liste email possédée, *Soap Opera* / *Daily Seinfeld*, marches *Middle/Backend*). Sortie : acquisition régulière et rentable + liste email active.
+* **Phase 4 — Standardisation & Systèmes :** Pilotes **Built to Sell** → **E-myth**. Sortie : méthode packagée et processus documentés.
+
+---
+
 ## ⏭️ Décisions en attente pour la prochaine session
 1. Trancher les **3 décisions finales du Chapitre 4 (`xyz`)** :
    * **UN SEUL angle/problème d'entrée** (Finance/Abondance bloquée **OU** Couple/Relations **OU** Angoisse/Blocage général).

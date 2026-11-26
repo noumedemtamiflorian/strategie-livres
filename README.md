@@ -22,25 +22,23 @@
 ---
 
 ## 📂 Navigation rapide (100 % lisible sur téléphone)
-* [HISTORIQUE_TRAVAIL.md](./HISTORIQUE_TRAVAIL.md) — Feuille de route des 8 livres & journal condensé
-* [SUIVI_LECTURES.md](./SUIVI_LECTURES.md) — Lecture active, action unique & Règle n°4
+* [HISTORIQUE_TRAVAIL.md](./HISTORIQUE_TRAVAIL.md) — Plan général en 4 phases & journal condensé
+* [SUIVI_LECTURES.md](./SUIVI_LECTURES.md) — Livre pilote actif, emprunts chirurgicaux & Règle n°4
 * [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md) — Synthèse complète des 2 fichiers Excel IVOC Data (Loi d'Attraction & Ho'oponopono) + Laboratoire de l'Offre
 * [JOURNAL_DISCUSSIONS.md](./JOURNAL_DISCUSSIONS.md) — Archive détaillée des sessions, exercices corrigés, analyses et décisions
 
 ---
 
-## 🗺️ Feuille de route des 8 livres
+## 🗺️ Plan Général de Travail (4 Phases — 8 Livres)
 
-| # | Livre | Rôle clé | Statut |
-| :--- | :--- | :--- | :--- |
-| 1 | **The Right It** (Alberto Savoia) | Valider la demande en 48h via Hypothèse `XYZ`, `Hypozooming` et Prétotype (*Skin in the Game*) avant de créer | 🟢 En cours |
-| 2 | **100M d'Offres** (Alex Hormozi) | Transformer le besoin validé en Offre Grand Slam irrésistible | ⏳ À venir |
-| 3 | **Les Fondamentaux de l'Écriture Persuasive** (Alex Myatt) | Utiliser l'IVOC Data (voix du client) pour rédiger l'offre et les messages de vente | 🟡 IVOC utilisé |
-| 4 | **Lean Startup** (Eric Ries) | Livrer le MVP et itérer (Construire → Mesurer → Apprendre) avec les premiers acheteurs | ⏳ À venir |
-| 5 | **DotCom Secrets** (Russell Brunson) | Structurer la *Value Ladder*, les tunnels (*Funnelology*) et les séquences email | 🆕 Ajouté (en attente) |
-| 6 | **Traffic Secrets** (Russell Brunson) | Identifier le *Dream 100* et convertir le trafic organique/payant en audience possédée | 🆕 Ajouté (en attente) |
-| 7 | **Built to Sell** (John Warrillow) | Standardiser le service en méthode répétable et vendable | ⏸️ En pause |
-| 8 | **E-myth** (Michael E. Gerber) | Documenter et systématiser les processus | ⏳ À venir |
+> **Principe de fonctionnement :** à chaque phase, on applique **1 seul livre pilote** (Règle n°4), on s'autorise uniquement des **emprunts chirurgicaux** ciblés dans les autres livres (sans les lire en entier), et on ne passe à la phase suivante qu'après avoir validé le **critère de sortie** sur le terrain.
+
+| Phase & Statut | Objectif | Livre(s) pilote(s) | Emprunts chirurgicaux autorisés | Critère de sortie |
+| :--- | :--- | :--- | :--- | :--- |
+| **Phase 1 — Validation éclair**<br>🟢 En cours | Prouver que des gens paient **avant** de créer les audios | **The Right It** (Ch. 4, 5, 6) | • *Alex Myatt* : IVOC + règle RIOA<br>• *Traffic Secrets* (Secret #2) : **Dream 100** pour repérer où est le petit `y`<br>• *DotCom Secrets* (Secret #2) : **Value Ladder** pour choisir 1 seul prix (`10 $` ou `47 €`) | **Prétotype testé** sur un petit `y` avec vraies preuves d'engagement (*Skin in the Game*) |
+| **Phase 2 — Offre, Message & MVP**<br>⏳ À venir | Vendre et livrer une V1 irrésistible aux premiers acheteurs | **100M d'Offres** → **Alex Myatt** → **Lean Startup** | • *DotCom Secrets* (Sections 1 & 4) : **1 seul tunnel Frontend simple** (page de vente + capture email) pour encaisser et livrer le MVP | Premières ventes répétables + MVP (*Protocole de l'Iceberg*) validé et amélioré avec les premiers clients |
+| **Phase 3 — Trafic & Échelle de valeur**<br>⏳ À venir | Faire couler un flux régulier de prospects et augmenter le panier moyen | **Traffic Secrets** (Sections 1–3) + **DotCom Secrets** (Sections 2–4) | — *(Exploitation complète : Dream 100 organique puis payant, liste email possédée, séquences Soap Opera / Daily Seinfeld, marches Middle/Backend avec les autres axes Ho'oponopono)* | Acquisition régulière et rentable + liste email active |
+| **Phase 4 — Standardisation & Systèmes**<br>⏸️ En pause / À venir | Transformer le business en machine répétable et délégable | **Built to Sell** → **E-myth** | — | Méthode packagée et processus documentés |
 
 ---
 

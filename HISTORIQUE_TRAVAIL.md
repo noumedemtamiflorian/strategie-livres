@@ -6,16 +6,41 @@
 
 ---
 
-## 🗺️ 1. L'Écosystème des 8 Livres (Notre Feuille de Route)
+## 🗺️ 1. Plan Général de Travail en 4 Phases (L'Écosystème des 8 Livres)
 
-1. **Étape 1 — Valider le marché en 48h avant de créer ([The Right It](./The%20Right%20It%20(Alberto%20Savoia).md))** : Formuler une hypothèse chiffrée (`XYZ`), cibler un petit groupe accessible (`Hypozooming`), et tester avec un **Prétotype** pour obtenir de vraies preuves d'achat (*Skin in the Game* / *YODA*) avant de construire quoi que ce soit. *(Différence avec Lean Startup : The Right It valide l'envie d'acheter AVANT de créer le produit ; Lean Startup améliore le produit APRÈS avoir validé la demande).*
-2. **Étape 2 — Construire une Offre Grand Slam ([100M d'Offres](./100M%20d'Offres%20Comment%20Faire%20des%20Offres%20Tellement%20Bonnes%20que%20les%20Gens%20Auront%20l'Impression%20d'%C3%8Atre%20Stupides%20de%20Dire%20Non.md))** : Transformer le besoin validé en une offre irrésistible.
-3. **Étape 3 — Écrire pour vendre ([Les Fondamentaux de l'Écriture Persuasive par Alex Myatt](./Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md))** : Utiliser la recherche **IVOC Data** (voix du client) pour rédiger l'offre et les messages de vente.
-4. **Étape 4 — Livrer et améliorer le MVP ([Lean Startup](./Lean%20Startup%20Adoptez%20linnovation%20continue%20(Eric%20Ries).md))** : Boucle Construire → Mesurer → Apprendre avec les premiers acheteurs.
-5. **Étape 5 — Bâtir l'Échelle de Valeur & les Tunnels de Vente ([DotCom Secrets](./DotCom_Secrets.md))** : Structurer la *Value Ladder* (offre d'entrée *Frontend/SLO* → offres *Middle/Backend*), l'architecture des tunnels (*Funnelology*) et les séquences email (*Attractive Character*, *Soap Opera*, *Daily Seinfeld*) pour maximiser les conversions.
-6. **Étape 6 — Remplir les tunnels avec des clients rêvés ([Traffic Secrets](./Traffic_Secrets.md))** : Identifier où se rassemblent déjà les clients idéaux (*Dream 100*), capter leur attention en organique (*Work Your Way In*) puis en payant (*Buy Your Way In*), et convertir ce trafic en audience possédée (liste email).
-7. **Étape 7 — Standardiser le service en produit ([Built to Sell](./Built%20to%20Sell%20Turn%20Your%20Business%20Into%20One%20You%20Can%20Sell%20(John%20Warrillow).md))** : Sortir du sur-mesure en créant une méthode répétable.
-8. **Étape 8 — Systématiser ([E-myth](./E-myth%20%20Le%20mythe%20de%20lentrepreneur%20revisit%C3%A9%20(Michael%20E.%20Gerber).md))** : Documenter les processus.
+> **Règle d'orchestration (anti-dispersion) :** chaque phase possède **1 livre pilote** (ou une séquence stricte), des **emprunts chirurgicaux** ponctuels autorisés dans les autres livres sans lecture complète, et un **critère de sortie terrain** obligatoire avant de passer à la phase suivante.
+
+1. **Phase 1 — Validation éclair *(En cours)***
+   * **Objectif :** Prouver que des clients paient **avant** de produire les audios.
+   * **Livre pilote :** **[The Right It](./The%20Right%20It%20(Alberto%20Savoia).md)** (Ch. 4, 5, 6) — Formuler une hypothèse chiffrée (`XYZ`), cibler un petit groupe accessible (`Hypozooming`), et tester avec un **Prétotype** pour obtenir de vraies preuves d'achat (*Skin in the Game* / *YODA*) avant de construire quoi que ce soit. *(Différence avec Lean Startup : The Right It valide l'envie d'acheter AVANT de créer le produit ; Lean Startup améliore le produit APRÈS avoir validé la demande).*
+   * **Emprunts chirurgicaux autorisés :**
+     * [Les Fondamentaux de l'Écriture Persuasive par Alex Myatt](./Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) : recherche **IVOC Data** + règle **RIOA** (Un Lecteur, Une Idée, Une Offre, Une Action).
+     * [Traffic Secrets](./Traffic_Secrets.md) (Secret #2) : **Dream 100** pour repérer concrètement où se rassemble le petit `y`.
+     * [DotCom Secrets](./DotCom_Secrets.md) (Secret #2) : **Value Ladder** pour choisir 1 seul prix de test (`10 $` Frontend ou `47 €` Core).
+   * **Critère de sortie :** Prétotype testé sur un petit `y` avec vraies preuves d'engagement (*Skin in the Game*).
+
+2. **Phase 2 — Offre, Message & MVP *(À venir)***
+   * **Objectif :** Transformer le besoin validé en offre irrésistible, vendre et livrer une V1 aux premiers acheteurs.
+   * **Livres pilotes (en séquence) :**
+     * **[100M d'Offres](./100M%20d'Offres%20Comment%20Faire%20des%20Offres%20Tellement%20Bonnes%20que%20les%20Gens%20Auront%20l'Impression%20d'%C3%8Atre%20Stupides%20de%20Dire%20Non.md)** : construire l'Offre Grand Slam irrésistible.
+     * **[Les Fondamentaux de l'Écriture Persuasive par Alex Myatt](./Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md)** : rédiger l'offre et les messages de vente à partir de l'IVOC Data.
+     * **[Lean Startup](./Lean%20Startup%20Adoptez%20linnovation%20continue%20(Eric%20Ries).md)** : livrer le MVP et itérer via la boucle *Construire → Mesurer → Apprendre*.
+   * **Emprunt chirurgical autorisé :** [DotCom Secrets](./DotCom_Secrets.md) (Sections 1 & 4) — mettre en place **1 seul tunnel Frontend simple** (page de vente + capture email) pour encaisser et livrer le MVP.
+   * **Critère de sortie :** Premières ventes répétables + MVP (*Protocole de l'Iceberg*) validé et amélioré avec les premiers clients.
+
+3. **Phase 3 — Trafic & Échelle de valeur *(À venir)***
+   * **Objectif :** Faire couler un flux régulier de prospects et augmenter le panier moyen.
+   * **Livres pilotes :**
+     * **[Traffic Secrets](./Traffic_Secrets.md)** (Sections 1–3) : infiltrer le *Dream 100* en organique (*Work Your Way In*) puis en payant (*Buy Your Way In*) et transformer ce trafic en audience possédée (liste email).
+     * **[DotCom Secrets](./DotCom_Secrets.md)** (Sections 2–4) : déployer la *Value Ladder* complète (*Frontend/SLO* → *Middle/Backend* avec les autres axes Ho'oponopono), la *Funnelology* et les séquences email (*Attractive Character*, *Soap Opera*, *Daily Seinfeld*).
+   * **Critère de sortie :** Acquisition régulière et rentable + liste email active.
+
+4. **Phase 4 — Standardisation & Systèmes *(En pause / À venir)***
+   * **Objectif :** Transformer le business en machine répétable et délégable.
+   * **Livres pilotes :**
+     * **[Built to Sell](./Built%20to%20Sell%20Turn%20Your%20Business%20Into%20One%20You%20Can%20Sell%20(John%20Warrillow).md)** : standardiser l'offre en méthode répétable et vendable.
+     * **[E-myth](./E-myth%20%20Le%20mythe%20de%20lentrepreneur%20revisit%C3%A9%20(Michael%20E.%20Gerber).md)** : documenter et systématiser les processus.
+   * **Critère de sortie :** Méthode packagée et processus documentés.
 
 ---
 
@@ -56,6 +81,10 @@
   * *Dream 100* (*Traffic Secrets*) : aide à repérer où se regroupent déjà les prospects pour définir le petit `y` de l'*Hypozooming*.
 * **Garde-fou maintenu (Règle n°4) :** Ne pas basculer sur la lecture de ces 2 livres maintenant ; rester verrouillé sur *The Right It* (Chapitres 4 & 5) jusqu'au premier test Prétotype terrain.
 * **Accès mobile GitHub préparé :** Création d'un dépôt Git local léger et 100 % lisible sur téléphone avec [README.md](./README.md), [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md), [JOURNAL_DISCUSSIONS.md](./JOURNAL_DISCUSSIONS.md) et [.gitignore](./.gitignore) (excluant les 8 livres complets et les fichiers Excel bruts).
+
+### 📅 Session du 27/11/2026
+* **Refonte du plan général (4 Phases) :** Passage de la liste linéaire 1→8 à un plan en **4 Phases** (*Validation éclair* → *Offre, Message & MVP* → *Trafic & Échelle de valeur* → *Standardisation & Systèmes*) intégrant [DotCom Secrets](./DotCom_Secrets.md) et [Traffic Secrets](./Traffic_Secrets.md) sans casser la **Règle n°4**.
+* **Règle d'exécution activée :** 1 livre pilote par phase + emprunts chirurgicaux autorisés dès la Phase 1 (*Dream 100* pour `y`, *Value Ladder* pour le prix de test `Z`, IVOC/RIOA) + critère de sortie terrain obligatoire avant de changer de phase.
 
 ---
 
