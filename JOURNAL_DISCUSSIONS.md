@@ -56,7 +56,7 @@
 
 ### 2. Mise en place de l'accès mobile sur GitHub
 * **Besoin exprimé :** pouvoir consulter toute l'avancée, les synthèses et les éléments de discussion depuis son téléphone via GitHub.
-* **Architecture retenue :** dépôt privé léger contenant uniquement les fichiers de suivi Markdown (`README.md`, `HISTORIQUE_TRAVAIL.md`, `SUIVI_LECTURES.md`, `SYNTHESE_IVOC_OFFRE.md`, `JOURNAL_DISCUSSIONS.md`), avec exclusion des 8 livres complets et des `.xlsx` bruts via `.gitignore`.
+* **Architecture retenue :** dépôt public léger contenant uniquement les fichiers de suivi Markdown (`README.md`, `HISTORIQUE_TRAVAIL.md`, `SUIVI_LECTURES.md`, `SYNTHESE_IVOC_OFFRE.md`, `JOURNAL_DISCUSSIONS.md`), avec exclusion des 8 livres complets et des `.xlsx` bruts via `.gitignore`.
 
 ---
 

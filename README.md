@@ -44,4 +44,4 @@
 
 ---
 
-> ℹ️ *Note : les 8 livres complets (`.md`) et les 2 classeurs Excel bruts (`.xlsx`) sont volontairement conservés en local uniquement (exclus via `.gitignore`) afin de garder ce dépôt léger, privé et parfaitement lisible sur téléphone.*
+> ℹ️ *Note : les 8 livres complets (`.md`) et les 2 classeurs Excel bruts (`.xlsx`) sont volontairement conservés en local uniquement (exclus via `.gitignore`) afin de garder ce dépôt léger et parfaitement lisible sur téléphone.*
