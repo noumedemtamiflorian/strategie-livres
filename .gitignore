@@ -1,18 +1,3 @@
-# Livres complets (conservés en local uniquement)
-100M*.md
-Built to Sell*.md
-DotCom_Secrets.md
-E-myth*.md
-Lean Startup*.md
-Les Fondamentaux*.md
-The Right It*.md
-Traffic_Secrets.md
-
-# Fichiers Excel bruts (remplacés par SYNTHESE_IVOC_OFFRE.md)
-IVOC DATA + OFFRES/
-*.xlsx
-*.xls
-
 # Fichiers système / temporaires
 .DS_Store
 Thumbs.db
