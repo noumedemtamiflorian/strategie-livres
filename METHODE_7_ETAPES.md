@@ -13,6 +13,7 @@
    * **The Right It vs Lean Startup :** *The Right It* (Étape 3) prouve que le marché veut **acheter AVANT** de construire le produit ; *Lean Startup* (Étape 4) améliore le produit **APRÈS** validation de la demande via l'usage réel.
    * **Traffic Secrets vs 100M Leads :** *Traffic Secrets* donne la **stratégie d'audience** (*Dream 100*, trafic organique/payant vers une liste possédée) ; *100M Leads* donne l'**exécution opérationnelle et les chiffres** (*Lead Magnets*, *Core Four*, règle *More/Better/New*, ratio *LTGP:CAC*, puis *Lead Getters*).
    * **E-Myth (Parties I–II vs Partie III) :** Parties I–II + Ch. 12–13 posent la **posture initiale** (Étape 0) ; Partie III sert à **documenter les systèmes** une fois le modèle rentable (Étape 6).
+5. **Cours avant action & validation transparente :** Avant d'engager une étape, on commence toujours par un mini-cours tiré des livres de l'étape pour maîtriser les concepts ; et avant toute validation d'un livrable, ses décisions clés sont résumées directement dans la discussion.
 
 ---
 

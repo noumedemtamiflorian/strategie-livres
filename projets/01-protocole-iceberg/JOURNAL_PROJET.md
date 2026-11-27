@@ -41,3 +41,31 @@
   * **Hypothèse XYZ ébauchée :** *« Au moins 5 % des visiteurs francophones intéressés par la Loi d'Attraction et confrontés à un blocage financier qui consultent la page de présentation passeront à l'action (Skin in the Game) pour obtenir le Protocole de l'Iceberg — Spécial Blocage Financier (Audio SOS 5 min + Scanner PDF 2 pages) au prix de 9 € / 10 $ / 6 000 FCFA. »*
 * **Décision du 27/11/2026 (après-midi) :**
   * L'objectif n'étant **pas d'aller vite** mais de bâtir un **modèle solide et réutilisable** sur n'importe quelle idée grâce aux **9 livres**, ce projet est mis en pause proprement ici le temps de poser l'**Étape 0 (`CHARTE_FONDATEUR.md`)** et de lister/évaluer toutes les idées dans [`../../BANQUE_IDEES.md`](../../BANQUE_IDEES.md).
+
+---
+
+## 📅 Session du 28/11/2026 — Étape 1 validée ✅, Cours Étape 2 & Atelier 2.1 verrouillé
+
+### 1. Activation du Projet Pilote #01 & Règle Pédagogique
+* **Projet retenu :** après réévaluation des **16 idées** dans [`../../BANQUE_IDEES.md`](../../BANQUE_IDEES.md) face à [`../../CHARTE_FONDATEUR.md`](../../CHARTE_FONDATEUR.md) (Informaticien · Palier 1 : `200 000 FCFA/mois` · Palier 2 : `700 000 FCFA/mois`), **#01 — Le Protocole de l'Iceberg (`24/25`)** est activé comme **Projet Pilote n°1**.
+* **Règle permanente ajoutée à [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) :** toujours délivrer un **mini-cours tiré des livres avant chaque étape** et résumer les décisions clés directement dans le chat avant validation.
+
+### 2. Étape 1 ([01_DOSSIER_MARCHE.md](./01_DOSSIER_MARCHE.md)) — ✅ Validée
+* **Cours assimilé :** *Starving Crowd* (`$100M Offers` Sec. II), *IVOC / 5 niveaux de conscience / RIOA* (*Alex Myatt*), *Dream 100* (*Traffic Secrets* Secrets #1–2).
+* **Décisions clés verrouillées :**
+  * **Pouvoir d'achat :** cibler des pratiquants LOA actifs qui ont un revenu et plafonnent (exclure la précarité extrême sans moyens).
+  * **Niveau de conscience :** **Niveau 3 (*Solution Aware*)** → ne pas réexpliquer la Loi d'Attraction, attaquer directement sur « pourquoi les affirmations/visualisations bloquent ».
+  * **Concurrence & conformité :** espace libre entre livres théoriques (`15–25 €`) et formations lourdes (`40–150 €`) ; zéro promesse d'argent magique en pub (conforme Meta/TikTok).
+  * **Carte *Dream 100* :** auteurs, créateurs FR, groupes/hashtags et 12 recherches exactes répertoriés.
+
+### 3. Étape 2 ([02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md)) — 🟢 En cours
+* **Cours assimilé :** *Équation de la Valeur*, *Problems → Solutions → Trim & Stack*, *Bonus / Garantie / Rareté / Naming MAGIC* (`$100M Offers` Sec. III–IV), *Value Ladder* (*DotCom Secrets* Secret #2), et *Lead Magnet en 7 étapes* (`$100M Leads` Sec. II).
+* **Atelier 2.1 verrouillé ✅ (*Value Ladder* & Posture) :**
+  * **Posture :** **Praticien / Chercheur honnête** (11 ans d'étude LOA/Ho'oponopono, zéro posture de gourou riche) sur **Option A (Contre-croyances sur l'argent)** — avec Option B (Paix/Clarté générale LOA) en plan B si blocage.
+  * **Marche 0 (*Lead Magnet* gratuit) :** Guide concret des grandes contre-croyances liées à l'argent avec **exemples de manifestations réelles dans la vie** + **1 audio d'essai de 5 min** sur la croyance n°1 pour ressentir l'effet.
+  * **Marche 1 (*Frontend* payant) :** Pack d'audios courts *Plug & Play* prêts à écouter ciblant les autres contre-croyances révélées par le Guide (Ho'oponopono guidé sobre, sans jargon mystique).
+  * **Marche 2 (*Core* futur) :** Coffret complet multi-axes (*Relations, Sérénité/Angoisse, Environnement, boucles longues*).
+
+### ⏭️ Où reprendre à la prochaine session
+1. Valider ou ajuster les **4 leviers de l'Atelier 2.2 (*Équation de la Valeur*)** proposés en discussion.
+2. Dérouler les **Ateliers 2.3 (*Trim & Stack*), 2.4 (*Bonus / Garantie / Prix*) et 2.5 (*Naming MAGIC*)** pour boucler l'Étape 2 avant d'ouvrir le cours de l'**Étape 3 (*The Right It*)**.

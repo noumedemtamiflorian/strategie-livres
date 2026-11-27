@@ -6,7 +6,7 @@
 
 ## 📍 Où on en est maintenant
 * **Étape 0 ([CHARTE_FONDATEUR.md](./CHARTE_FONDATEUR.md)) :** ✅ **Validée** *(Informaticien · Palier 1 : 200 000 FCFA/mois · Palier 2 : 700 000 FCFA/mois à 2 ans)*.
-* **Projet Pilote Actif (#01) :** [Le Protocole de l'Iceberg](./projets/01-protocole-iceberg/README.md) (`24/25` dans [BANQUE_IDEES.md](./BANQUE_IDEES.md)) → **Étape 1 en cours** dans [01_DOSSIER_MARCHE.md](./projets/01-protocole-iceberg/01_DOSSIER_MARCHE.md).
+* **Projet Pilote Actif (#01) :** [Le Protocole de l'Iceberg](./projets/01-protocole-iceberg/README.md) (`24/25` dans [BANQUE_IDEES.md](./BANQUE_IDEES.md)) → **Étape 1 ✅ Validée** · **Étape 2 en cours** ([02_OFFRE_GRAND_SLAM.md](./projets/01-protocole-iceberg/02_OFFRE_GRAND_SLAM.md)).
 * **Règle d'or anti-dispersion :**
   1. Toutes tes idées sont capturées et filtrées dans [BANQUE_IDEES.md](./BANQUE_IDEES.md).
   2. **Un seul projet actif à la fois** parcourt les Étapes 1 → 6 afin de valider et perfectionner le modèle dans la vraie vie.
@@ -39,4 +39,4 @@
 ### 📁 Projets (dossiers isolés dans `projets/`)
 | # | Projet | Étape actuelle | Statut | Dossier |
 | :---: | :--- | :--- | :--- | :--- |
-| **01** | **Le Protocole de l'Iceberg** *(LOA / Ho'oponopono)* | Étape 1 — Dossier Marché | 🟢 **Projet Pilote Actif** | [projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md) |
+| **01** | **Le Protocole de l'Iceberg** *(LOA / Ho'oponopono)* | Étape 2 — Offre sur papier *(Étape 1 ✅)* | 🟢 **Projet Pilote Actif** | [projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md) |

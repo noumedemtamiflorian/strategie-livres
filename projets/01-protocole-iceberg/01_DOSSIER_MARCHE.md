@@ -2,19 +2,19 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [$100M Offers](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II) + [Alex Myatt](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (Recherche / IVOC / RIOA) + [Traffic Secrets](../../bibliotheque/Traffic_Secrets.md) (Secrets #1–2)  
-> **Statut :** 🟢 **En cours (Pré-rempli à valider & compléter : Sections 5 & 6)**  
+> **Statut :** ✅ **Validée le 28/11/2026**  
 > **Critère de sortie :** 1 lecteur précis, 1 douleur urgente vérifiée par de vraies citations (*IVOC*), 1 carte *Dream 100* (10–20 lieux précis) + analyse concurrence.
 
 ---
 
 ## 1. Validation du Marché (*$100M Offers*, Sec. II — *Starving Crowd*)
 
-| Critère | Constat & preuves terrain | Note (/5) |
-| :--- | :--- | :---: |
-| **Massive Pain** (Douleur urgente) | Frustration intense face aux méthodes LOA classiques qui « ne marchent pas », fatigue face aux livres longs/exercices sur 28 jours, et stress face au blocage financier (voir [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md)). | **4/5** |
-| **Purchasing Power** (Pouvoir d'achat) | ⚠️ **Point de vigilance clé :** Le marché LOA achète livres, audios et formations, **à condition** de ne PAS cibler les personnes en précarité extrême sans revenus, mais des **pratiquants actifs (salariés, indépendants, entrepreneurs) qui gagnent déjà leur vie et se sentent plafonnés/bloqués financièrement**. | **4/5** |
-| **Easy to Target** (Facile à cibler) | Public très regroupé par centres d'intérêt (chaînes YouTube LOA/Ho'oponopono, TikTok, groupes Facebook, lecteurs Amazon). | **5/5** |
-| **Growing** (Marché en croissance) | Demande soutenue en francophonie pour les formats audio courts, pratiques et anti-blabla. | **4/5** |
+| Critère                                | Constat & preuves terrain                                                                                                                                                                                                                                                                                              | Note (/5) |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------: |
+| **Massive Pain** (Douleur urgente)     | Frustration intense face aux méthodes LOA classiques qui « ne marchent pas », fatigue face aux livres longs/exercices sur 28 jours, et stress face au blocage financier (voir [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md)).                                                                                     |  **4/5**  |
+| **Purchasing Power** (Pouvoir d'achat) | ⚠️ **Point de vigilance clé :** Le marché LOA achète livres, audios et formations, **à condition** de ne PAS cibler les personnes en précarité extrême sans revenus, mais des **pratiquants actifs (salariés, indépendants, entrepreneurs) qui gagnent déjà leur vie et se sentent plafonnés/bloqués financièrement**. |  **4/5**  |
+| **Easy to Target** (Facile à cibler)   | Public très regroupé par centres d'intérêt (chaînes YouTube LOA/Ho'oponopono, TikTok, groupes Facebook, lecteurs Amazon).                                                                                                                                                                                              |  **5/5**  |
+| **Growing** (Marché en croissance)     | Demande soutenue en francophonie pour les formats audio courts, pratiques et anti-blabla.                                                                                                                                                                                                                              |  **4/5**  |
 
 ---
 
@@ -53,36 +53,50 @@
 
 ---
 
-## 5. Concurrence & Positionnement Différentiel — *⏳ À compléter*
+## 5. Concurrence & Positionnement Différentiel
 
 * **Brèches déjà prouvées par les avis Amazon (IVOC) :**
-  * Trop de théorie / livres de 300 pages impossibles à finir.
+  * Trop de théorie / livres de 200–300 pages impossibles à finir.
   * Programmes punitifs sur 28 jours (*la moindre journée ratée crée de la culpabilité*).
   * Marketing « gourou / Dubaï / poudre aux yeux » qui déclenche immédiatement la méfiance.
 * **Notre angle différentiel :** Approche sobre (« clinique / minimaliste »), **Zéro Lecture / Zéro Effort** (audios SOS de 5 min + diagnostic 2 pages), admission honnête des échecs de la LOA classique.
-* **⏳ À compléter ensemble (3 à 5 concurrents francophones réels) :**
 
-| Concurrent / Créateur / Livre | Ce qu'il vend & à quel prix | Ce que les clients aiment | Sa faiblesse / brèche |
+| Catégorie concurrente (Francophonie) | Acteurs / Exemples & Prix | Ce que les clients aiment | Faiblesse / Brèche exploitable |
 | :--- | :--- | :--- | :--- |
-| 1. *(À lister)* | | | |
-| 2. *(À lister)* | | | |
-| 3. *(À lister)* | | | |
+| **1. Livres grand public LOA** *(15–25 €)* | *Rhonda Byrne* (*Le Secret*, *La Magie* — cité dans les IVOC bruts) | Élan initial, espoir, vulgarisation accessible | Jugé trop superficiel (*« reste en surface »*), trop commercial, exercices quotidiens abandonnés |
+| **2. Livres référence Ho'oponopono & Relation à l'argent** *(15–25 €)* | *Joe Vitale* (*Zéro Limite*), *Dr Luc Bodin & Maria-Elisa Hurtado-Graciet*, *Christian Junod* (*Ce que l'argent dit de vous*) | Profondeur, crédibilité, approche rationnelle et psychologique | Format livre/théorie long (200+ pages), pas un outil SOS immédiat à écouter dans les oreilles |
+| **3. Formations e-learning LOA / Ho'oponopono** *(40–150 €)* | Programmes type *Olivier Madelrieux* (Académie Spirituelle), *Slavica Bogdanov*, formations praticien Ho'oponopono (~59 €) | Promesse de structure et d'audios guidés | Heures de vidéos + cahiers lourds à consommer ; taux d'abandon élevé |
+| **4. Contenus gratuits YouTube/TikTok (0 €) & Coachings premium** *(200–1 000 €+)* | Méditations 432/528 Hz, *méthode 369*, *Neville Goddard / Joe Dispenza FR*, coachings d'abondance | Gratuits accessibles ou suivi humain haut de gamme | Gratuits = éparpillés sans diagnostic personnalisé ; coachings = trop chers pour un prospect sceptique |
+
+* **⚠️ Garde-fou légal & conformité publicitaire (Meta / TikTok / droit de la consommation) :**
+  Ne **jamais** faire de promesse d'enrichissement magique (« gagnez X € grâce à cet audio ») ni de promesse médicale. Garder un positionnement 100 % sain et conforme sur le **nettoyage des blocages et croyances limitantes face à l'argent, la clarté mentale et la sérénité financière** (en parfaite cohérence avec l'angle IVOC *« Déblocage des Opportunités »* et le format *« clinique / anti-gourou »*).
 
 ---
 
-## 6. Carte *Dream 100* (*Traffic Secrets*, Secrets #1–2) — *⏳ À compléter*
+## 6. Carte *Dream 100* (*Traffic Secrets*, Secrets #1–2)
 
 > *Rappel de Russell Brunson :* le trafic existe déjà — il faut repérer les endroits précis où notre *Dream Customer* se rassemble déjà, par **centres d'intérêt** et par **recherche**.
 
-### A. Congrégations par Centres d'Intérêt *(objectif : 10–20 noms précis francophones)*
-* **Chaînes YouTube (LOA / Ho'oponopono / Subconscient / Abondance) :**
-  1. *(À compléter)*
-* **Comptes TikTok / Instagram :**
-  1. *(À compléter)*
-* **Groupes Facebook / Communautés / Newsletters / Auteurs de référence :**
-  1. *(À compléter)*
+### A. Congrégations par Centres d'Intérêt *(Francophonie)*
+* **Auteurs & figures de référence suivis par la cible :**
+  * *Rhonda Byrne*, *Joe Vitale*, *Dr Luc Bodin*, *Maria-Elisa Hurtado-Graciet*, *Christian Junod* (relation à l'argent), *Joe Dispenza (FR)*, *Neville Goddard (FR)*, *Abraham Hicks (FR)*, *Bob Proctor (FR)*, *Slavica Bogdanov*.
+* **Chaînes YouTube & créateurs FR :**
+  * *Olivier Madelrieux* (Académie Spirituelle), *David Laroche*, *Maxime Trijol*, chaînes spécialisées de méditations guidées Ho'oponopono / fréquences 432–528 Hz (*Echoes de l'Abondance Sacrée*, etc.), podcasts mindset & abondance (Spotify / Apple Podcasts).
+* **Hashtags, TikTok / Instagram & Groupes Facebook :**
+  * `#loidattraction`, `#hooponopono`, `#croyanceslimitantes`, `#abondancefinanciere`, `#loideassomption`, `#subconscient`
+  * Groupes Facebook francophones dédiés à la *Loi d'attraction*, à *Ho'oponopono*, à *Joe Dispenza / Neville Goddard FR* et à la *relation à l'argent*.
+* *(+ Tes propres créateurs, pages ou groupes locaux/africains/francophones favoris à ajouter ici si tu en suis d'autres.)*
 
 ### B. Congrégations par Recherche *(phrases exactes tapées sur YouTube, TikTok, Google, Amazon)*
-1. *(Ex. « pourquoi la loi d'attraction ne marche pas pour moi » — à compléter)*
-2. *(Ex. « ho'oponopono argent blocage »)*
-3. *(À compléter)*
+1. `pourquoi la loi d'attraction ne marche pas`
+2. `loi d'attraction argent blocage`
+3. `ho'oponopono argent abondance`
+4. `nettoyer croyances limitantes argent`
+5. `reprogrammer subconscient argent 5 minutes`
+6. `auto sabotage financier subconscient`
+7. `affirmations positives ne fonctionnent pas`
+8. `ho'oponopono nettoyage mémoires`
+9. `comment lever ses blocages financiers`
+10. `méthode 369 loi d'attraction avis`
+11. `joe vitale zero limite résumé`
+12. `loi de l'assomption argent`
