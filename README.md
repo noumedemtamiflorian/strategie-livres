@@ -1,45 +1,42 @@
-# 🚀 Protocole de l'Iceberg — Tableau de Bord Stratégie Business
+# 🧭 Système d'Exploitation d'Entrepreneur — Modèle 7 Étapes (9 Livres)
 
-## 💡 L'Idée de Business en 3 Points
-1. **Expérience du fondateur :** 11 ans de pratique et d'étude de la Loi d'Attraction (visualisation créative, afformations, vision boards, affirmations, journal de gratitude, Ho'oponopono).
-2. **Constat / Problème identifié :** Les outils classiques de la Loi d'Attraction échouent dès que la personne porte une **contre-croyance inconsciente** opposée à ce qu'elle affirme ou visualise (*les 90 % immergés de l'Iceberg*).
-3. **Mécanisme Unique (*Le Protocole de l'Iceberg*) :** Utiliser **Ho'oponopono** en format **Plug & Play (Zéro Lecture / Zéro Effort)** pour nettoyer les contre-croyances inconscientes qui bloquent les résultats.
+> **Principe fondamental :** Le **Système Général** (vision, méthode en 7 étapes, modèles vierges, bibliothèque) vit à la racine et sert pour **toutes** tes idées. Chaque business spécifique vit isolé dans [`projets/`](./projets/).
 
 ---
 
-## 📍 Où on en est
-* **Focus actuel :** Application pratique de **The Right It** (Chapitre 4 → Chapitre 5 : *Hypothèse XYZ*, *Hypozooming* et *Prétotype* avant de produire quoi que ce soit).
-* **Garde-fou actif (Règle n°4) :** Ne rien lire de nouveau tant que l'action en cours n'a pas été testée pendant **2 semaines** sur le terrain.
+## 📍 Où on en est maintenant
+* **Étape 0 ([CHARTE_FONDATEUR.md](./CHARTE_FONDATEUR.md)) :** ✅ **Validée** *(Informaticien · Palier 1 : 200 000 FCFA/mois · Palier 2 : 700 000 FCFA/mois à 2 ans)*.
+* **Projet Pilote Actif (#01) :** [Le Protocole de l'Iceberg](./projets/01-protocole-iceberg/README.md) (`24/25` dans [BANQUE_IDEES.md](./BANQUE_IDEES.md)) → **Étape 1 en cours** dans [01_DOSSIER_MARCHE.md](./projets/01-protocole-iceberg/01_DOSSIER_MARCHE.md).
+* **Règle d'or anti-dispersion :**
+  1. Toutes tes idées sont capturées et filtrées dans [BANQUE_IDEES.md](./BANQUE_IDEES.md).
+  2. **Un seul projet actif à la fois** parcourt les Étapes 1 → 6 afin de valider et perfectionner le modèle dans la vraie vie.
 
 ---
 
-## ✅ Prochaines actions (Les 3 décisions à trancher maintenant)
-- [ ] **1. Choisir UN SEUL angle / problème d'entrée** pour le premier test (Finance/Abondance bloquée **OU** Couple/Relations **OU** Angoisse/Blocage général de manifestation) — respect de la règle *RIOA* (Un Lecteur, Une Idée, Une Offre, Une Action).
-- [ ] **2. Trancher le prix unique du premier test (`Z`)** : par ex. `10 $ / 6 000 FCFA` (marche *Frontend*) ou `27 $ / 47 €`.
-- [ ] **3. Définir le petit `y` (*Hypozooming*)** où envoyer le Prétotype en 48h (en s'aidant du réflexe *Dream 100*).
-- [ ] **4. Passer au Chapitre 5 de *The Right It*** pour bâtir et lancer le Prétotype **sans enregistrer tous les audios d'avance**.
+## 🗺️ Vue d'ensemble du Modèle (7 Étapes — 9 Livres)
+
+| Étape | Portée | Objectif & Livrable | Livres mobilisés |
+| :--- | :--- | :--- | :--- |
+| **Étape 0 — Posture & Cap** | 🌐 Général | Définir ta vie idéale, tes critères, tes non-négociables → [CHARTE_FONDATEUR.md](./CHARTE_FONDATEUR.md) | *E-Myth* (Parties I–II, Ch. 12–13) + principe *Built to Sell* |
+| **Étape 1 — Marché & Client** | 📁 Projet | Choisir un marché solvable, récolter l'IVOC, cibler le *Dream 100* → [01_DOSSIER_MARCHE.md](./templates/01_DOSSIER_MARCHE.md) | *100M Offers* (Sec. II) + *Alex Myatt* (Recherche/IVOC/RIOA) + *Traffic Secrets* (#1–2) |
+| **Étape 2 — Offre sur papier** | 📁 Projet | Concevoir une *Offre Grand Slam* + *Value Ladder* + *Lead Magnet* → [02_OFFRE_GRAND_SLAM.md](./templates/02_OFFRE_GRAND_SLAM.md) | *100M Offers* (Sec. III–IV) + *DotCom Secrets* (#2) + *100M Leads* (Sec. II) |
+| **Étape 3 — Validation avant construction** | 📁 Projet | Valider l'envie d'acheter (*YODA*, *Skin in the Game*, *TRI Meter*) avant de produire → [03_JOURNAL_VALIDATION.md](./templates/03_JOURNAL_VALIDATION.md) | *The Right It* (Parties I–III) + *Alex Myatt* (clarté du message) |
+| **Étape 4 — MVP & 1er Tunnel** | 📁 Projet | Construire la V1, encaisser, livrer et prouver le résultat → [04_MVP_ET_TUNNEL.md](./templates/04_MVP_ET_TUNNEL.md) | *Lean Startup* + *DotCom Secrets* (Sec. 1 & 4) + *100M Leads* (Sec. III) |
+| **Étape 5 — Machine d'Acquisition** | 📁 Projet | Flux régulier de leads (*Core Four*, *LTGP:CAC*), audience possédée & emails → [05_MACHINE_ACQUISITION.md](./templates/05_MACHINE_ACQUISITION.md) | *100M Leads* (Sec. II–III) + *Traffic Secrets* + *DotCom Secrets* (Sec. 2) + *Alex Myatt* |
+| **Étape 6 — Systèmes & Délégation** | 📁 Projet | Standardiser, documenter et déléguer pour créer un actif indépendant → [06_SYSTEMES_ET_DELEGATION.md](./templates/06_SYSTEMES_ET_DELEGATION.md) | *Built to Sell* + *E-Myth* (Partie III) + *100M Leads* (Sec. IV — *Lead Getters*) |
 
 ---
 
-## 📂 Navigation rapide (100 % lisible sur téléphone)
-* [HISTORIQUE_TRAVAIL.md](./HISTORIQUE_TRAVAIL.md) — Plan général en 4 phases & journal condensé
-* [SUIVI_LECTURES.md](./SUIVI_LECTURES.md) — Livre pilote actif, emprunts chirurgicaux & Règle n°4
-* [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md) — Synthèse complète des 2 fichiers Excel IVOC Data (Loi d'Attraction & Ho'oponopono) + Laboratoire de l'Offre
-* [JOURNAL_DISCUSSIONS.md](./JOURNAL_DISCUSSIONS.md) — Archive détaillée des sessions, exercices corrigés, analyses et décisions
+## 📂 Navigation Rapide
 
----
+### 🌐 Système Général (à la racine)
+* [METHODE_7_ETAPES.md](./METHODE_7_ETAPES.md) — Manuel complet et réutilisable des 7 étapes + règle d'orchestration des 9 livres
+* [CHARTE_FONDATEUR.md](./CHARTE_FONDATEUR.md) — Ton Étape 0 globale *(valable pour tous tes projets)*
+* [BANQUE_IDEES.md](./BANQUE_IDEES.md) — Sas de capture et grille de notation (/25) pour toutes tes idées
+* [SUIVI_LECTURES.md](./SUIVI_LECTURES.md) — Carte des 9 livres dans [`bibliotheque/`](./bibliotheque/) et chapitres travaillés
+* [`templates/`](./templates/) — Les 6 modèles vierges à dupliquer pour chaque nouveau projet
 
-## 🗺️ Plan Général de Travail (4 Phases — 8 Livres)
-
-> **Principe de fonctionnement :** à chaque phase, on applique **1 seul livre pilote** (Règle n°4), on s'autorise uniquement des **emprunts chirurgicaux** ciblés dans les autres livres (sans les lire en entier), et on ne passe à la phase suivante qu'après avoir validé le **critère de sortie** sur le terrain.
-
-| Phase & Statut | Objectif | Livre(s) pilote(s) | Emprunts chirurgicaux autorisés | Critère de sortie |
-| :--- | :--- | :--- | :--- | :--- |
-| **Phase 1 — Validation éclair**<br>🟢 En cours | Prouver que des gens paient **avant** de créer les audios | **The Right It** (Ch. 4, 5, 6) | • *Alex Myatt* : IVOC + règle RIOA<br>• *Traffic Secrets* (Secret #2) : **Dream 100** pour repérer où est le petit `y`<br>• *DotCom Secrets* (Secret #2) : **Value Ladder** pour choisir 1 seul prix (`10 $` ou `47 €`) | **Prétotype testé** sur un petit `y` avec vraies preuves d'engagement (*Skin in the Game*) |
-| **Phase 2 — Offre, Message & MVP**<br>⏳ À venir | Vendre et livrer une V1 irrésistible aux premiers acheteurs | **100M d'Offres** → **Alex Myatt** → **Lean Startup** | • *DotCom Secrets* (Sections 1 & 4) : **1 seul tunnel Frontend simple** (page de vente + capture email) pour encaisser et livrer le MVP | Premières ventes répétables + MVP (*Protocole de l'Iceberg*) validé et amélioré avec les premiers clients |
-| **Phase 3 — Trafic & Échelle de valeur**<br>⏳ À venir | Faire couler un flux régulier de prospects et augmenter le panier moyen | **Traffic Secrets** (Sections 1–3) + **DotCom Secrets** (Sections 2–4) | — *(Exploitation complète : Dream 100 organique puis payant, liste email possédée, séquences Soap Opera / Daily Seinfeld, marches Middle/Backend avec les autres axes Ho'oponopono)* | Acquisition régulière et rentable + liste email active |
-| **Phase 4 — Standardisation & Systèmes**<br>⏸️ En pause / À venir | Transformer le business en machine répétable et délégable | **Built to Sell** → **E-myth** | — | Méthode packagée et processus documentés |
-
----
-
-> ℹ️ *Note : les 8 livres complets (`.md`) et les 2 classeurs Excel bruts (`.xlsx`) sont volontairement conservés en local uniquement (exclus via `.gitignore`) afin de garder ce dépôt léger et parfaitement lisible sur téléphone.*
+### 📁 Projets (dossiers isolés dans `projets/`)
+| # | Projet | Étape actuelle | Statut | Dossier |
+| :---: | :--- | :--- | :--- | :--- |
+| **01** | **Le Protocole de l'Iceberg** *(LOA / Ho'oponopono)* | Étape 1 — Dossier Marché | 🟢 **Projet Pilote Actif** | [projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md) |
