@@ -13,7 +13,8 @@
    * **The Right It vs Lean Startup :** *The Right It* (Étape 3) prouve que le marché veut **acheter AVANT** de construire le produit ; *Lean Startup* (Étape 4) améliore le produit **APRÈS** validation de la demande via l'usage réel.
    * **Traffic Secrets vs 100M Leads :** *Traffic Secrets* donne la **stratégie d'audience** (*Dream 100*, trafic organique/payant vers une liste possédée) ; *100M Leads* donne l'**exécution opérationnelle et les chiffres** (*Lead Magnets*, *Core Four*, règle *More/Better/New*, ratio *LTGP:CAC*, puis *Lead Getters*).
    * **E-Myth (Parties I–II vs Partie III) :** Parties I–II + Ch. 12–13 posent la **posture initiale** (Étape 0) ; Partie III sert à **documenter les systèmes** une fois le modèle rentable (Étape 6).
-5. **Cours avant action & validation transparente :** Avant d'engager une étape, on commence toujours par un mini-cours tiré des livres de l'étape pour maîtriser les concepts ; et avant toute validation d'un livrable, ses décisions clés sont résumées directement dans la discussion.
+5. **Cours avant action & validation transparente :** Avant d'engager une étape **et avant chaque nouveau concept, notion ou sous-atelier**, délivrer un mini-cours tiré des livres correspondants pour maîtriser les concepts ; et avant toute validation d'un livrable ou d'un sous-atelier, résumer les décisions clés directement dans la discussion pour validation.
+6. **Sauvegarde locale & synchronisation en ligne systématique :** Après chaque avancée, validation d'atelier ou mise à jour d'un fichier, enregistrer localement (fichiers + commit Git) **et pousser directement en ligne sur GitHub (`git push`)** via le `.env` local (toujours ignoré par Git et jamais versionné).
 
 ---
 

@@ -2,3 +2,8 @@
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Secrets / Variables d'environnement locales (NE JAMAIS COMMITTER)
+.env
+.env.*
+!.env.example
