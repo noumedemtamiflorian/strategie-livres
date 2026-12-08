@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Atelier 2.1 ✅ · Atelier 2.2 en cours**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.2 ✅ · Atelier 2.3 en cours**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -19,10 +19,15 @@
 ## 2. Équation de la Valeur (*$100M Offers*, Sec. III)
 $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçue de Réussite}}{\text{Délai} \times \text{Effort \& Sacrifice}}$$
 
-* **Résultat Rêvé (*Dream Outcome*) :** *(Ce que le client vit concrètement après)*
-* **Probabilité perçue de réussite :** *(Pourquoi ça marche mieux chez lui que ce qu'il a déjà essayé)*
-* **Réduction du délai :** *(Premier résultat / Quick Win en combien de minutes ou jours ?)*
-* **Réduction de l'effort & du sacrifice :** *(Ce qu'il n'a PLUS besoin de faire)*
+* **Résultat Rêvé (*Dream Outcome*) :** Faire tomber le « frein à main » inconscient sur l'argent (les contre-croyances de l'Iceberg) pour passer d'un plafond de verre frustrant et de l'auto-sabotage à une **clarté mentale calme, libérée de la culpabilité financière, où l'on saisit et garde les opportunités avec fluidité**.
+* **Probabilité perçue de réussite :**
+  * **Explication logique immédiate :** valide le vécu du prospect (pourquoi la « méthode Coué » / les affirmations forcées échouent quand les 90 % immergés contredisent les 10 % conscients).
+  * **Preuve vécue avant achat :** le *Lead Magnet* gratuit lui permet déjà de se reconnaître dans des manifestations concrètes et de ressentir l'apaisement sur **1 audio d'essai de 5 min au son propre et posé**.
+  * **Alignement total mots / contenant / preuves :** univers sobre, épuré et anti-gourou (zéro promesse criarde, zéro pavé de 50 pages qui contredirait la promesse « Zéro Lecture ») + **garantie claire** (à verrouiller à l'Atelier 2.4).
+* **Réduction du délai (*Time Delay* & *Fast Win*) :**
+  * **Quick Win en 5 minutes dès la 1re écoute :** soulagement émotionnel immédiat et baisse de la tension mentale autour de l'argent (avant même les effets progressifs sur les décisions et opportunités dans les jours/semaines suivants).
+  * **« Fast Beats Free » :** au lieu de fouiller des heures dans des vidéos YouTube longues et contradictoires, tout est ciblé et prêt à écouter tout de suite.
+* **Réduction de l'effort & du sacrifice :** **Zéro lecture** (fini les livres de 250 pages), **zéro rituel punitif sur 28 jours** (aucune culpabilité si on saute un jour), **zéro effort d'imagination ou de répétition forcée** — format *Plug & Play* de 5 min avec écouteurs (au réveil, dans les transports ou avant de dormir).
 
 ---
 

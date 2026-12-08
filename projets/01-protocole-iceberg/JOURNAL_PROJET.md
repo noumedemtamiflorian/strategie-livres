@@ -66,6 +66,15 @@
   * **Marche 1 (*Frontend* payant) :** Pack d'audios courts *Plug & Play* prêts à écouter ciblant les autres contre-croyances révélées par le Guide (Ho'oponopono guidé sobre, sans jargon mystique).
   * **Marche 2 (*Core* futur) :** Coffret complet multi-axes (*Relations, Sérénité/Angoisse, Environnement, boucles longues*).
 
-### ⏭️ Où reprendre à la prochaine session
-1. Valider ou ajuster les **4 leviers de l'Atelier 2.2 (*Équation de la Valeur*)** proposés en discussion.
-2. Dérouler les **Ateliers 2.3 (*Trim & Stack*), 2.4 (*Bonus / Garantie / Prix*) et 2.5 (*Naming MAGIC*)** pour boucler l'Étape 2 avant d'ouvrir le cours de l'**Étape 3 (*The Right It*)**.
+---
+
+## 📅 Session du 08/12/2026 — Sync GitHub (`.env`), Règles permanentes & Atelier 2.2 verrouillé ✅
+
+* **Infrastructure & règles :** stockage local sécurisé du token GitHub dans `.env` (ignoré par `.gitignore`, modèle `.env.example`), renforcement des règles permanentes dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) (mini-cours obligatoire avant chaque concept/notion/sous-atelier + sauvegarde locale et push GitHub systématiques).
+* **Atelier 2.2 verrouillé ✅ (*Équation de la Valeur* — `$100M Offers`, Ch. 6) :**
+  * Validation des 4 leviers dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) (*Résultat Rêvé*, *Probabilité Perçue de Réussite*, *Délai / Fast Win*, *Effort & Sacrifice*).
+  * Prise de conscience clé assimilée : la **Probabilité Perçue** repose sur l'**alignement à 3 niveaux** (mots + contenant/univers cohérent + preuves directes comme l'audio d'essai au son propre).
+
+### ⏭️ Où reprendre
+1. Dérouler et valider l'**Atelier 2.3 (*Problèmes → Solutions → Trim & Stack*)** dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+2. Poursuivre avec les **Ateliers 2.4 (*Bonus / Garantie / Rareté / Prix*)** et **2.5 (*Naming MAGIC*)** pour clôturer l'Étape 2 avant le cours de l'**Étape 3 (*The Right It*)**.
