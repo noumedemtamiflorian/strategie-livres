@@ -75,6 +75,20 @@
   * Validation des 4 leviers dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) (*Résultat Rêvé*, *Probabilité Perçue de Réussite*, *Délai / Fast Win*, *Effort & Sacrifice*).
   * Prise de conscience clé assimilée : la **Probabilité Perçue** repose sur l'**alignement à 3 niveaux** (mots + contenant/univers cohérent + preuves directes comme l'audio d'essai au son propre).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 08/12/2026)*
 1. Dérouler et valider l'**Atelier 2.3 (*Problèmes → Solutions → Trim & Stack*)** dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 2. Poursuivre avec les **Ateliers 2.4 (*Bonus / Garantie / Rareté / Prix*)** et **2.5 (*Naming MAGIC*)** pour clôturer l'Étape 2 avant le cours de l'**Étape 3 (*The Right It*)**.
+
+---
+
+## 📅 Session du 16/12/2026 — Règle #7 & Atelier 2.3 (2.3.A et 2.3.B validés ✅)
+
+* **Règle permanente #7 ajoutée dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) :** *Exhaustivité absolue & découpage étape par étape (zéro raccourci)* — traiter 100 % des cas (*Avant / Pendant / Après* × 4 filtres) en découpant en sous-étapes validées une par une dès que le volume est important.
+* **Atelier 2.3.A validé ✅ (*Dream Outcome* & Liste exhaustive des problèmes — `$100M Offers` Ch. 9, Steps #1–2) :**
+  * **20 obstacles chronologiques** inventoriés et validés sur la Marche 1 (*Frontend*) : **AV1→AV8** (*Avant l'achat* + *Juste après paiement / avant 1re écoute*), **PE1→PE4** (*Pendant les 5 min d'écoute*), **AP1→AP8** (*Les jours suivants* + *Dans la vraie vie à chaud*).
+* **Atelier 2.3.B validé ✅ (*Solutions « Comment… »* — `$100M Offers` Ch. 9, Step #3) :**
+  * Transformation intégrale des **20 obstacles** en **20 solutions « Comment… »** enregistrées dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+
+### ⏭️ Où reprendre
+1. Dérouler et valider le *Delivery Cube* (`$100M Offers` Ch. 10, Step #4) en 3 temps : **2.3.C1** (`AV1→AV8`), **2.3.C2** (`PE1→PE4`), **2.3.C3** (`AP1→AP8`).
+2. Boucler **2.3.D** (*Trim & Stack* — Step #5) dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md), puis enchaîner sur les **Ateliers 2.4** (*Bonus, Garantie, Rareté, Prix*) et **2.5** (*Naming MAGIC*).
