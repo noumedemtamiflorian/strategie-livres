@@ -95,13 +95,15 @@
 
 ---
 
-## 📅 Session du 17/12/2026 — Ateliers 2.3.C1 & 2.3.C2 validés ✅ (*Delivery Cube* : `AV1` → `PE4`)
+## 📅 Session du 17/12/2026 — Ateliers 2.3.C1, 2.3.C2 & 2.3.C3 validés ✅ (*Delivery Cube* : `AV1` → `AP8`)
 
 * **Atelier 2.3.C1 validé ✅ (*Delivery Cube* — `$100M Offers` Ch. 10, Step #4 — Phase AVANT) :**
   * Brainstorming divergent complet (1-à-1 / 10×, Petit groupe, 1-à-plusieurs lourd/tech vs léger 1/10e) sur les **8 solutions AVANT (`AV1` → `AV8`)**, enregistré dans la section `§3.1` de [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 * **Atelier 2.3.C2 validé ✅ (*Delivery Cube* — `$100M Offers` Ch. 10, Step #4 — Phase PENDANT) :**
   * Brainstorming divergent complet sur les **4 solutions PENDANT (`PE1` → `PE4`)**, enregistré dans la section `§3.1` de [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+* **Atelier 2.3.C3 validé ✅ (*Delivery Cube* — `$100M Offers` Ch. 10, Step #4 — Phase APRÈS) :**
+  * Brainstorming divergent complet sur les **8 solutions APRÈS (`AP1` → `AP8`)**, enregistré dans la section `§3.1` de [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
 ### ⏭️ Où reprendre
-1. Dérouler et valider **2.3.C3** (*Delivery Cube* sur `AP1` → `AP8`).
-2. Boucler **2.3.D** (*Trim & Stack* — Step #5) dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md), puis enchaîner sur les **Ateliers 2.4** (*Bonus, Garantie, Rareté, Prix*) et **2.5** (*Naming MAGIC*).
+1. Valider et enregistrer **2.3.D** (*Trim & Stack* — Step #5) pour clôturer l'**Atelier 2.3** dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+2. Enchaîner sur les **Ateliers 2.4** (*Bonus, Garantie, Rareté, Prix*) et **2.5** (*Naming MAGIC*).
