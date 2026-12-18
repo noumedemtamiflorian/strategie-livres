@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A Bonus)**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A Bonus ✅ · 2.4.B Garantie)**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -185,9 +185,12 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
 
 ## 4. Amélioration de l'Offre (*Enhancing Your Offer*, Sec. IV)
 * **Nom de l'offre (Formule MAGIC — Magnet, Avatar, Goal, Interval, Container) :**
-* **Bonus (ce qui lève les objections sans alourdir la production) :**
-  1. 
-  2. 
+* **Offre Cœur (ce que le client achète) :** Pack des 5 audios courts *Plug & Play* (5 min chacun) ciblant les grands blocages financiers + Audio de bienvenue (2 min) + Accès mobile-first en 1 clic + 2 emails bienveillants (J+5 & J+12).
+* **Bonus (ce qui lève les objections sans alourdir la production — 2.4.A ✅, 0 travail supplémentaire) :**
+  1. **Bonus #1 — La Carte de Tir & Mode d'Emploi « Zéro Rituel »** *(Fiche PDF recto-verso, 2 pages)* : tue l'hésitation au démarrage, le flou sur la durée et la peur de rater un jour — Valeur honnête justifiée : **5 000 FCFA / 7 €**.
+  2. **Bonus #2 — Le Kit d'Urgence « SOS Reset Financier »** *(Audio 5 min hors-ligne + Image Mémo 30 s)* : tue la panique à chaud à 14h devant une facture ou un devis — Valeur honnête justifiée : **6 000 FCFA / 9 €**.
+  3. **Bonus #3 — L'Audio « Anti-Sabotage & Les 7 Signes Concrets d'un Déblocage »** *(Audio 4 min + mini-liste)* : tue le découragement s'il n'y a pas de chèque surprise en 72h — Valeur honnête justifiée : **4 000 FCFA / 6 €**.
+  * *Total valeur des 3 Bonus seuls :* **15 000 FCFA / 22 €**.
 * **Garantie (Inversion du risque) :** *(Conditionnelle / Inconditionnelle / Anti-Bullshit)*
 * **Rareté / Urgence honnête :** *(Places fondateurs, tarif de lancement...)*
 * **Prix retenu pour le test & justification :**

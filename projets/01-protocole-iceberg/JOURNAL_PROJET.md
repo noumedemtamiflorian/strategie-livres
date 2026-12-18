@@ -106,6 +106,18 @@
 * **Atelier 2.3.D validé ✅ (*Trim & Stack* — Step #5) → Atelier 2.3 clôturé :**
   * Tri strict selon [CHARTE_FONDATEUR.md](../../CHARTE_FONDATEUR.md) + IVOC + *The Right It*, aboutissant à **6 éléments concrets V1** résolvant **19/20 problèmes directement** (+ `AV2` complété par l'audio d'essai du Lead Magnet et la Garantie à l'Atelier 2.4). Preuve 20/20 vérifiée et enregistrée dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 17/12/2026)*
 1. Dérouler l'**Atelier 2.4** en 4 mini-étapes simples : **2.4.A** (*Bonus* — Ch. 14) → **2.4.B** (*Garantie* — Ch. 15) → **2.4.C** (*Rareté & Urgence honnêtes* — Ch. 12–13) → **2.4.D** (*Prix de test*).
+2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
+
+---
+
+## 📅 Session du 18/12/2026 — Atelier 2.4.A validé ✅ (*Les 3 Bonus*)
+
+* **Clarification pédagogique validée :** notion de « brique » (*Bundle* — `$100M Offers` Ch. 10) et méthode de regroupement des 20 solutions en 6 éléments concrets selon le moment et la forme d'usage.
+* **Atelier 2.4.A validé ✅ (*Bonus* — `$100M Offers` Ch. 14) :**
+  * Présentation du coffret V1 en **Offre Cœur** (5 audios + audio d'accueil 2 min + accès mobile 1 clic + 2 emails) + **3 Bonus offerts** sans aucun travail supplémentaire (*Carte de Tir 2 pages* `5 000 FCFA / 7 €`, *Kit SOS Reset Financier* `6 000 FCFA / 9 €`, *Audio 7 Signes* `4 000 FCFA / 6 €` — Total Bonus : **15 000 FCFA / 22 €**), enregistrés dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+
+### ⏭️ Où reprendre
+1. Valider **2.4.B** (*Garantie* — Ch. 15), puis **2.4.C** (*Rareté & Urgence honnêtes* — Ch. 12–13) et **2.4.D** (*Prix de test*).
 2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
