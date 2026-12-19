@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A Bonus ✅ · 2.4.B Garantie)**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A–B ✅ · 2.4.C Rareté & Urgence)**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -191,7 +191,9 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
   2. **Bonus #2 — Le Kit d'Urgence « SOS Reset Financier »** *(Audio 5 min hors-ligne + Image Mémo 30 s)* : tue la panique à chaud à 14h devant une facture ou un devis — Valeur honnête justifiée : **6 000 FCFA / 9 €**.
   3. **Bonus #3 — L'Audio « Anti-Sabotage & Les 7 Signes Concrets d'un Déblocage »** *(Audio 4 min + mini-liste)* : tue le découragement s'il n'y a pas de chèque surprise en 72h — Valeur honnête justifiée : **4 000 FCFA / 6 €**.
   * *Total valeur des 3 Bonus seuls :* **15 000 FCFA / 22 €**.
-* **Garantie (Inversion du risque) :** *(Conditionnelle / Inconditionnelle / Anti-Bullshit)*
+* **Garantie (Inversion du risque — 2.4.B ✅) :** **La Garantie « Anti-Bullshit » (14 jours — Inconditionnelle, esprit satisfaction + empilement « tu gardes les fichiers »).**
+  > *« Je ne te demande pas de me croire sur parole : on ne juge un protocole qu'une fois à l'intérieur. Teste tout tranquillement sur ton téléphone pendant 14 jours. Si tu trouves que c'est du blabla de surface, du recyclé YouTube, ou que tu ne ressens aucun apaisement concret, envoie-moi un simple email : je te rembourse à 100 % sous 48 h, sans aucune question — et tu gardes même les fichiers. »*
+  *(100 % conforme au garde-fou légal : garantit le sérieux et l'apaisement ressenti, aucune promesse d'argent garanti.)*
 * **Rareté / Urgence honnête :** *(Places fondateurs, tarif de lancement...)*
 * **Prix retenu pour le test & justification :**
 

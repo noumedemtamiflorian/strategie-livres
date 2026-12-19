@@ -118,6 +118,18 @@
 * **Atelier 2.4.A validé ✅ (*Bonus* — `$100M Offers` Ch. 14) :**
   * Présentation du coffret V1 en **Offre Cœur** (5 audios + audio d'accueil 2 min + accès mobile 1 clic + 2 emails) + **3 Bonus offerts** sans aucun travail supplémentaire (*Carte de Tir 2 pages* `5 000 FCFA / 7 €`, *Kit SOS Reset Financier* `6 000 FCFA / 9 €`, *Audio 7 Signes* `4 000 FCFA / 6 €` — Total Bonus : **15 000 FCFA / 22 €**), enregistrés dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 18/12/2026)*
 1. Valider **2.4.B** (*Garantie* — Ch. 15), puis **2.4.C** (*Rareté & Urgence honnêtes* — Ch. 12–13) et **2.4.D** (*Prix de test*).
+2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
+
+---
+
+## 📅 Session du 19/12/2026 — Précision Règle #5 & Atelier 2.4.B validé ✅ (*Garantie 14 jours*)
+
+* **Règle #5 précisée dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) :** *« Le cours présente TOUTES les variantes du livre avec les exemples propres du livre, AVANT le cas pratique sur le projet. »*
+* **Atelier 2.4.B validé ✅ (*Garantie* — `$100M Offers` Ch. 15, passage au crible des 16 variantes) :**
+  * **Garantie Inconditionnelle « Anti-Bullshit » — 14 jours** (esprit satisfaction + empilement « tu gardes les fichiers », remboursement 100 % sous 48 h sur simple email, sans aucune promesse d'argent garanti), enregistrée dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+
+### ⏭️ Où reprendre
+1. Valider **2.4.C** (*Rareté & Urgence honnêtes* — `$100M Offers` Ch. 11–13), puis **2.4.D** (*Prix de test*).
 2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
