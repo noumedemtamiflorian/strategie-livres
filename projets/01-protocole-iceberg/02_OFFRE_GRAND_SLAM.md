@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A–B ✅ · 2.4.C1 Rareté ✅ · 2.4.C2 Urgence)**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A–C ✅ · 2.4.D Prix de test)**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -198,7 +198,9 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
   * **Rareté honnête (2.4.C1 ✅) :** **Zéro fausse rupture de stock** sur les MP3 et **zéro faux compteur**. Double levier 100 % réel :
     1. **Cohorte « Membres Fondateurs » plafonnée à 30 places** *(alignée sur l'objectif 10–30 premiers clients de l'Étape 4)* : donne accès au **tarif pilote Fondateur** + **mises à jour V2 offertes** en échange d'un court retour facultatif (100 % asynchrone) pour affiner le pack. Une fois les 30 places prises, la cohorte est annoncée **Complète**, le tarif pilote et le statut Fondateur **ne reviennent jamais**, et le pack passe au tarif standard.
     2. **Exclusivité réelle des 3 Bonus** (*Carte de Tir*, *Kit SOS Reset Financier*, *Audio 7 Signes*) : jamais vendus séparément ailleurs, réservés exclusivement aux acheteurs du coffret.
-  * **Urgence honnête (2.4.C2) :** *(À verrouiller — `$100M Offers` Ch. 13)*
+  * **Urgence honnête (2.4.C2 ✅) :** **Zéro faux compte à rebours**, **zéro fausse disparition du produit**, et aucune attente artificielle avant l'accès aux MP3.
+    1. **Phase Lancement Fondateurs (Étapes 3–4 — Méthode 3 Prix/Bonus + *Pro Tip* Hausse de prix) :** Le tarif pilote Fondateur + mises à jour V2 offertes s'arrêtent au **1er des deux termes atteint** : **30 places prises** *(Rareté 2.4.C1)* **OU clôture à date fixe de 7 jours** *(ex. fermeture dimanche 23h59)*. Annonce franche de la hausse vers le tarif standard par email **48 h et 4 h avant clôture** (*Clean Your Pipeline*).
+    2. **Régime continu post-lancement (Étapes 4–5) :** **Fenêtre de bienvenue réelle de 72 h** après téléchargement du Lead Magnet gratuit (gérée automatiquement par email, lien qui expire réellement), complétée à l'Étape 5 par des **temps forts saisonniers datés** (Méthode 2 : janvier, rentrée, fin d'année).
 * **Prix retenu pour le test & justification :**
 
 ---

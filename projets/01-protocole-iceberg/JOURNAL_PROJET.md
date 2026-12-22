@@ -136,12 +136,15 @@
 
 ---
 
-## 📅 Session du 22/12/2026 — Atelier 2.4.C1 validé ✅ (*Rareté honnête*)
+## 📅 Session du 22/12/2026 — Atelier 2.4.C clôturé ✅ (*Rareté & Urgence honnêtes*)
 
 * **Atelier 2.4.C1 validé ✅ (*Danse du Désir & Rareté* — `$100M Offers` Ch. 11–12, passage au crible des 3 familles & 9 variantes) :**
   * **Zéro fausse rupture de stock** sur les MP3 et **zéro faux compteur**.
-  * **Cohorte « Membres Fondateurs » plafonnée à 30 places** (tarif pilote + mises à jour V2 offertes contre retour facultatif asynchrone ; passage définitif au tarif standard une fois les 30 places remplies) + **exclusivité réelle des 3 Bonus** (non vendus séparément), enregistrés dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+  * **Cohorte « Membres Fondateurs » plafonnée à 30 places** (tarif pilote + mises à jour V2 offertes contre retour facultatif asynchrone ; passage définitif au tarif standard une fois les 30 places remplies) + **exclusivité réelle des 3 Bonus** (non vendus séparément).
+* **Atelier 2.4.C2 validé ✅ (*Urgence honnête* — `$100M Offers` Ch. 13, passage au crible des 4 méthodes & Pro Tips) :**
+  * **Phase Lancement Fondateurs (Étapes 3–4) :** double limite au 1er terme atteint (**30 places** OU **fenêtre fixe de 7 jours**, fermeture dimanche 23h59) + emails honnêtes **48 h et 4 h avant la hausse** vers le tarif standard (*Clean Your Pipeline*).
+  * **Régime continu (Étapes 4–5) :** fenêtre de bienvenue réelle de **72 h** post-Lead Magnet (expiration réelle) + temps forts saisonniers datés à l'Étape 5. Enregistré dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
 ### ⏭️ Où reprendre
-1. Valider **2.4.C2** (*Urgence honnête* — `$100M Offers` Ch. 13), puis **2.4.D** (*Prix de test*).
+1. Valider **2.4.D** (*Prix de test & justification*).
 2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
