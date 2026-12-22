@@ -130,6 +130,18 @@
 * **Atelier 2.4.B validé ✅ (*Garantie* — `$100M Offers` Ch. 15, passage au crible des 16 variantes) :**
   * **Garantie Inconditionnelle « Anti-Bullshit » — 14 jours** (esprit satisfaction + empilement « tu gardes les fichiers », remboursement 100 % sous 48 h sur simple email, sans aucune promesse d'argent garanti), enregistrée dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 19/12/2026)*
 1. Valider **2.4.C** (*Rareté & Urgence honnêtes* — `$100M Offers` Ch. 11–13), puis **2.4.D** (*Prix de test*).
+2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
+
+---
+
+## 📅 Session du 22/12/2026 — Atelier 2.4.C1 validé ✅ (*Rareté honnête*)
+
+* **Atelier 2.4.C1 validé ✅ (*Danse du Désir & Rareté* — `$100M Offers` Ch. 11–12, passage au crible des 3 familles & 9 variantes) :**
+  * **Zéro fausse rupture de stock** sur les MP3 et **zéro faux compteur**.
+  * **Cohorte « Membres Fondateurs » plafonnée à 30 places** (tarif pilote + mises à jour V2 offertes contre retour facultatif asynchrone ; passage définitif au tarif standard une fois les 30 places remplies) + **exclusivité réelle des 3 Bonus** (non vendus séparément), enregistrés dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+
+### ⏭️ Où reprendre
+1. Valider **2.4.C2** (*Urgence honnête* — `$100M Offers` Ch. 13), puis **2.4.D** (*Prix de test*).
 2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
