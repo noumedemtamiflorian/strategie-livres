@@ -136,15 +136,17 @@
 
 ---
 
-## 📅 Session du 22/12/2026 — Atelier 2.4.C clôturé ✅ (*Rareté & Urgence honnêtes*)
+## 📅 Session du 22/12/2026 — Atelier 2.4 clôturé ✅ (*Rareté, Urgence & Prix de test*)
 
 * **Atelier 2.4.C1 validé ✅ (*Danse du Désir & Rareté* — `$100M Offers` Ch. 11–12, passage au crible des 3 familles & 9 variantes) :**
   * **Zéro fausse rupture de stock** sur les MP3 et **zéro faux compteur**.
   * **Cohorte « Membres Fondateurs » plafonnée à 30 places** (tarif pilote + mises à jour V2 offertes contre retour facultatif asynchrone ; passage définitif au tarif standard une fois les 30 places remplies) + **exclusivité réelle des 3 Bonus** (non vendus séparément).
 * **Atelier 2.4.C2 validé ✅ (*Urgence honnête* — `$100M Offers` Ch. 13, passage au crible des 4 méthodes & Pro Tips) :**
   * **Phase Lancement Fondateurs (Étapes 3–4) :** double limite au 1er terme atteint (**30 places** OU **fenêtre fixe de 7 jours**, fermeture dimanche 23h59) + emails honnêtes **48 h et 4 h avant la hausse** vers le tarif standard (*Clean Your Pipeline*).
-  * **Régime continu (Étapes 4–5) :** fenêtre de bienvenue réelle de **72 h** post-Lead Magnet (expiration réelle) + temps forts saisonniers datés à l'Étape 5. Enregistré dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
+  * **Régime continu (Étapes 4–5) :** fenêtre de bienvenue réelle de **72 h** post-Lead Magnet (expiration réelle) + temps forts saisonniers datés à l'Étape 5.
+* **Atelier 2.4.D validé ✅ (*Prix de test & justification* — 5 Lois `$100M Offers` Ch. 4–5 & 14 + *Value Ladder* `DotCom Secrets` Secret #2) → Atelier 2.4 clôturé :**
+  * **Option 2 retenue :** **Tarif Pilote Fondateurs `6 000 FCFA / 9 €`** *(Bonus = 2,5× le prix, friction minimale pour les 30 premiers clients sans témoignages)* → **Tarif Standard `12 500 FCFA / 19 €`** *(Bonus = 1,2× le prix, ~16 ventes/mois pour le Palier 1, ajustable jusqu'à `15 000 FCFA / 22 €` après retours V1)*, enregistré dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
 ### ⏭️ Où reprendre
-1. Valider **2.4.D** (*Prix de test & justification*).
-2. Enchaîner avec l'**Atelier 2.5** (*Naming MAGIC* + confirmation des 5 sujets exacts d'audios) pour clôturer l'Étape 2 avant l'**Étape 3 (*The Right It*)**.
+1. Valider l'**Atelier 2.5.A** (*Naming MAGIC* — `$100M Offers` Ch. 16).
+2. Valider l'**Atelier 2.5.B** (*Confirmation des 5 sujets exacts d'audios & vérification finale*) pour clôturer l'**Étape 2** et engager l'**Étape 3 (*The Right It*)**.

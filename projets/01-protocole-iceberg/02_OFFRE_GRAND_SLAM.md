@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.3 ✅ · Atelier 2.4 en cours (2.4.A–C ✅ · 2.4.D Prix de test)**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.4 ✅ · Atelier 2.5 en cours (2.5.A Naming MAGIC · 2.5.B 5 sujets d'audios)**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -201,7 +201,13 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
   * **Urgence honnête (2.4.C2 ✅) :** **Zéro faux compte à rebours**, **zéro fausse disparition du produit**, et aucune attente artificielle avant l'accès aux MP3.
     1. **Phase Lancement Fondateurs (Étapes 3–4 — Méthode 3 Prix/Bonus + *Pro Tip* Hausse de prix) :** Le tarif pilote Fondateur + mises à jour V2 offertes s'arrêtent au **1er des deux termes atteint** : **30 places prises** *(Rareté 2.4.C1)* **OU clôture à date fixe de 7 jours** *(ex. fermeture dimanche 23h59)*. Annonce franche de la hausse vers le tarif standard par email **48 h et 4 h avant clôture** (*Clean Your Pipeline*).
     2. **Régime continu post-lancement (Étapes 4–5) :** **Fenêtre de bienvenue réelle de 72 h** après téléchargement du Lead Magnet gratuit (gérée automatiquement par email, lien qui expire réellement), complétée à l'Étape 5 par des **temps forts saisonniers datés** (Méthode 2 : janvier, rentrée, fin d'année).
-* **Prix retenu pour le test & justification :**
+* **Prix retenu pour le test & justification (2.4.D ✅ — Option 2) :**
+  * **Tarif Pilote « Membres Fondateurs » (30 places max ou 7 jours) :** **`6 000 FCFA / 9 €`** *(~`10 $`)*
+  * **Tarif Standard (après clôture de la Cohorte Fondateurs) :** **`12 500 FCFA / 19 €`** *(ajustable jusqu'à `15 000 FCFA / 22 €` après retours V1)*
+  * **Justification (5 Lois `$100M Offers` Ch. 4–5 & 14 + *Value Ladder* `DotCom Secrets` Secret #2) :**
+    * Respecte strictement le couloir tracé (`6 000 → 15 000 FCFA` / `9 → 22 €`) : jamais en mode braderie (`< 6 000 FCFA`) et toujours sous le plafond de valeur des 3 Bonus seuls (`15 000 FCFA / 22 €`).
+    * **Loi #5 (Bonus ≥ Prix) vérifiée sur les 2 paliers :** les 3 Bonus valent **2,5×** le Tarif Fondateurs et **1,2×** le Tarif Standard.
+    * **Déploiement pragmatique :** friction minimale pour décrocher rapidement nos 30 premiers testeurs sans témoignages (Étape 3 *The Right It* + Étape 4, accessible en Afrique francophone & diaspora), puis passage honnête au Tarif Standard (`12 500 FCFA / 19 €`, soit ~16 ventes/mois hors pub pour le Palier 1 de `200 000 FCFA/mois`) qui active pleinement le *Cercle Vertueux du Prix* tout en restant 2,5× à 5× sous la future Marche 2 *Core* (`47–97 €`).
 
 ---
 
