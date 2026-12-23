@@ -153,13 +153,17 @@
 
 ---
 
-## 📅 Session du 23/12/2026 — Atelier 2.5.A validé ✅ (*Naming MAGIC & formulation naturelle*)
+## 📅 Session du 23/12/2026 — Atelier 2.5 clôturé ✅ → **ÉTAPE 2 VALIDÉE ✅**
 
 * **Atelier 2.5.A validé ✅ (*Naming MAGIC* — `$100M Offers` Ch. 16, application lettre par lettre M → A → G → I → C) :**
   * **Offre Cœur (Marche 1) :** **Le Protocole de l'Iceberg : Reset Blocages d'Argent en 5 Min** — *Tarif de Lancement (30 premières commandes) — 5 Audios « Zéro Lecture » pour Déçus des Affirmations* *(Variantes B & C gardées en réserve pour tests/anti-fatigue)*.
   * **Lead Magnet (Marche 0) :** **Le Scanner de l'Iceberg (Gratuit) : Repérez en 3 Min les Contre-Croyances qui Bloquent Votre Argent + 1 Audio Reset de 5 Min**.
   * **3 Bonus MAGIC validés** et nettoyage de tout le document [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) pour remplacer « Cohorte / Membres Fondateurs » par la formulation naturelle **« Tarif de Lancement (30 premières commandes) »**.
+* **Atelier 2.5.B validé ✅ (*5 sujets exacts d'audios + Pont Lead Magnet* — `$100M Leads` Sec. II) → ÉTAPE 2 CLÔTURÉE ✅ :**
+  * **Audio Gratuit `#0` (*Le Scanner*) :** *La Peur du Manque & la Résistance aux Affirmations* (porte d'entrée, zéro doublon).
+  * **5 Audios Payants (`#1` → `#5`) :** `(1)` Syndrome de l'Imposteur, `(2)` Loyauté Familiale & Entourage (`AP6`), `(3)` Auto-Sabotage / Effet Panier Percé, `(4)` « Il Faut Souffrir pour Mériter son Argent », `(5)` Peur que l'Argent Change Qui On Est / Attire Jalousie & Problèmes.
+  * [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) officiellement **validé le 23/12/2026**, et [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) ouvert pour l'**Étape 3**.
 
 ### ⏭️ Où reprendre
-1. Valider l'**Atelier 2.5.B** (*Confirmation des 5 sujets exacts d'audios payants + Audio d'essai gratuit #0*) pour **clôturer officiellement l'Étape 2**.
-2. Engager le cours et les ateliers de l'**Étape 3 (*The Right It* — Validation avant construction)**.
+1. Démarrer l'**Étape 3 — Validation scientifique avant construction** ([03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md)) par l'**Atelier 3.1** : mini-cours *The Right It* (Parties I–II, Ch. 1–4 : Loi de l'échec du marché, les 4 Trolls de *Thoughtland*, *OPD* vs *YODA*, Hypothèse `XYZ` & *Hypozooming* `xyz`) + cas pratique sur notre offre verrouillée.
+2. Enchaîner avec **3.2** (*Les 8 Prétotypes* — Ch. 5), **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter* & 4 Tactiques — Ch. 6–7 + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict Go / Itérer / Stop*).

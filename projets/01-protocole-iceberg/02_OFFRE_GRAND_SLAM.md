@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.4 ✅ · Atelier 2.5 en cours (2.5.A Naming MAGIC ✅ · 2.5.B 5 sujets d'audios & clôture)**  
+> **Statut :** ✅ **Validée le 23/12/2026 — Ateliers 2.1 à 2.5 complets**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -179,7 +179,12 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
   5. **1 audio d'urgence « SOS Reset Financier » de 5 minutes** (hors-ligne, en favori) + **1 image mémo 30 secondes** (pour téléphone quand les écouteurs sont impossibles).
   6. **1 mini-audio de 4 minutes** (*Les 7 signes concrets d'un déblocage* pour éviter d'abandonner si pas de chèque en 72h).
 * **Preuve de couverture :** **19 / 20 problèmes** sont résolus directement par ces **6 éléments concrets**, et le **20e (`AV2` — méfiance avant achat)** est couvert par le duo **Audio d'essai gratuit (Lead Magnet)** + **Garantie « Anti-Bullshit » (Atelier 2.4)** + le **ton sobre du pack**.
-* **Note sur les 5 sujets d'audios financiers (à confirmer par le fondateur) :** *(1) Sentiment de ne pas mériter / Imposteur, (2) Loyauté familiale & Entourage (`AP6`), (3) Auto-sabotage dès que l'argent rentre, (4) « Il faut souffrir pour gagner sa vie », (5) Peur que l'argent change qui on est / attire jalousie.*
+* **Les 5 sujets exacts d'audios payants validés (2.5.B ✅ — zéro doublon avec l'Audio Gratuit `#0`) :**
+  1. **Audio `#1` — Syndrome de l'Imposteur / « Je ne mérite pas de gagner autant »** *(manifestations : baisser ses prix avant qu'on le demande, malaise à recevoir argent/compliments, minimiser ses compétences).*
+  2. **Audio `#2` — Loyauté Familiale & Entourage (`AP6`) / « Si je réussis, je trahis les miens »** *(manifestations : tension face aux remarques « c'est la crise » / « les riches sont égoïstes », peur de dépasser ses parents ou de devenir la banque de l'entourage).*
+  3. **Audio `#3` — Auto-Sabotage dès que l'Argent Rentre (« Effet Panier Percé »)** *(manifestations : dès qu'une prime ou un surplus arrive, panne imprévue ou dépense impulsive qui vide aussitôt le compte).*
+  4. **Audio `#4` — « Il Faut Souffrir / S'Épuiser pour Mériter son Argent »** *(manifestations : culpabilité quand un revenu vient facilement, croyance que seul l'effort pénible est honnête, fuite des opportunités simples).*
+  5. **Audio `#5` — Peur que l'Argent Change Qui On Est / Attire Jalousie & Problèmes** *(manifestations : peur de devenir arrogant, de perdre ses valeurs ou vrais amis, crainte d'attirer envie, critiques ou mauvais œil).*
 
 ---
 
@@ -216,8 +221,10 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
 
 ---
 
-## 5. Conception du *Lead Magnet* (*$100M Leads*, Sec. II)
+## 5. Conception du *Lead Magnet* (*$100M Leads*, Sec. II — 2.5.B ✅)
 * **Nom du Lead Magnet (2.5.A ✅ — Formule MAGIC) :** **Le Scanner de l'Iceberg (Gratuit) : Repérez en 3 Min les Contre-Croyances qui Bloquent Votre Argent + 1 Audio Reset de 5 Min**
-* **Problème étroit résolu gratuitement :** Identifier avec précision ses propres contre-croyances inconscientes sur l'argent grâce à des **exemples concrets de manifestations dans la vie réelle**, et ressentir immédiatement l'apaisement sur **1 première croyance**.
-* **Format :** **Guide PDF concret** *(liste des grandes contre-croyances financières + exemples réels)* + **1 Audio d'essai Plug & Play (5 min)** *(Type 1 Diagnostic + Type 2 Échantillon)*.
-* **Problème suivant qu'il révèle naturellement (pont vers l'offre payante) :** *« J'ai reconnu plusieurs autres contre-croyances dans le guide, et j'ai ressenti que l'audio fonctionne — mais répéter Ho'oponopono seul comme un perroquet ne tient pas : je veux le pack complet d'audios prêts à écouter pour nettoyer les autres blocages sans effort. »*
+* **Problème étroit résolu gratuitement :** Identifier avec précision ses propres contre-croyances inconscientes sur l'argent grâce à des **exemples concrets de manifestations dans la vie réelle**, et ressentir immédiatement l'apaisement sur **la porte d'entrée `#0`**.
+* **Format & Architecture 3 Types (`$100M Leads` Sec. II) :**
+  * **Guide PDF concret (*Type 1 — Diagnostic*) :** présente les **6 grandes contre-croyances financières** (`#0` + `#1` à `#5`) avec manifestations concrètes dans la vie réelle pour que le lecteur coche ses blocages.
+  * **Audio Gratuit `#0` de 5 min (*Type 2 — Échantillon* & *Type 3 — 1re étape sur 6*) :** **« La Peur du Manque & la Résistance aux Affirmations »** *(boule au ventre devant les fins de mois + voix intérieure sceptique qui rejette la méthode Coué — zéro doublon avec les 5 pistes payantes)*.
+* **Problème suivant qu'il révèle naturellement (pont vers l'offre payante) :** *« L'audio `#0` m'a apaisé en 5 min et prouve la qualité sobre du protocole, mais j'ai coché plusieurs des 5 racines profondes (`#1` à `#5`) dans le Scanner : je veux le pack complet d'audios prêts à écouter pour les nettoyer sans effort. »*

@@ -1,7 +1,8 @@
 # 🧪 Étape 3 — Journal de Validation (*The Right It*)
 
-> **Projet :** `[Nom du projet]`  
-> **Livres guides :** `The Right It` (Parties I–III) + `Alex Myatt` (clarté du message)  
+> **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
+> **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA)  
+> **Statut :** 🟢 **En cours — Ouvert le 23/12/2026 (Atelier 3.1 à lancer)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---

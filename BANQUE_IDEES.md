@@ -17,7 +17,7 @@
 
 ## 🏆 Top 5 — Meilleurs Candidats (Notes Révisées & Validées)
 
-1. **#01 — Le Protocole de l'Iceberg (LOA / Ho'oponopono) — `24/25`** *(5+4+5+5+5)* → **`🟢 Projet Pilote Actif (Étape 2)`**
+1. **#01 — Le Protocole de l'Iceberg (LOA / Ho'oponopono) — `24/25`** *(5+4+5+5+5)* → **`🟢 Projet Pilote Actif (Étape 3)`**
    * *Pourquoi c'est fort :* 100 % digital et asynchrone, marge ~95 %, 11 ans de légitimité personnelle, recherche **IVOC Data** déjà réalisée ([projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md)).
 2. **#02 — Sauvetage & Scaling pour « Vibe Coders » bloqués — `23/25`** *(4+5+5+4+5)*
    * *Pourquoi c'est une pépite tech :* marché en hyper-croissance (Cursor, Lovable, Bolt, Replit, v0...), douleur brûlante (site généré par IA bloqué sur BDD, auth, sécurité, paiement ou déploiement), clients internationaux payant en **€ / $** (1 à 2 packs standardisés suffisent pour dépasser le **Palier 1 de 200 000 FCFA/mois**), avantage **Informaticien** maximal.
@@ -34,7 +34,7 @@
 
 | # | Nom de l'idée | Problème résolu & cible | Align. (/5) | Marché (/5) | Accès (/5) | Standard. (/5) | Atout (/5) | Total (/25) | Statut | Dossier |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **01** | **Le Protocole de l'Iceberg** *(LOA / Ho'oponopono)* | Pratiquants LOA bloqués par des contre-croyances (audios 5 min + Scanner PDF) | 5 | 4 | 5 | 5 | 5 | **24/25** | 🟢 **Projet Pilote Actif (Étape 2)** | [projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md) |
+| **01** | **Le Protocole de l'Iceberg** *(LOA / Ho'oponopono)* | Pratiquants LOA bloqués par des contre-croyances (audios 5 min + Scanner PDF) | 5 | 4 | 5 | 5 | 5 | **24/25** | 🟢 **Projet Pilote Actif (Étape 3)** | [projets/01-protocole-iceberg](./projets/01-protocole-iceberg/README.md) |
 | **02** | **Sauvetage & Scaling « Vibe Coders »** *(n°13 utilisateur)* | Porteurs de projets bloqués après avoir généré une app/site via IA (sécurité, BDD, paiement, déploiement) | 4 | 5 | 5 | 4 | 5 | **23/25** | 🏆 En réserve (Top 5) | - |
 | **17** | **Antivirus & Pack « Zéro Virus » pour Secrétariats** *(déclencheur `.docm`)* | Secrétariats exposés aux clés USB clients (fichiers `.docx` transformés en `.docm` illisibles) : pack antivirus multi-postes + sécurisation USB/macros + renouvellement annuel | 4 | 4 | 5 | 4 | 5 | **22/25** | 🏆 En réserve (Top 5 — niche B2B de #03, packable avec #05 & #07) | - |
 | **03** | **Vente d'Antivirus en gros + install terrain/AnyDesk** *(n°5)* | Licences officielles en gros revendues au détail + fiche client pour renouvellement annuel + packs B2B | 4 | 4 | 4 | 5 | 5 | **22/25** | 🏆 En réserve (Top 5 — packable avec #07) | - |

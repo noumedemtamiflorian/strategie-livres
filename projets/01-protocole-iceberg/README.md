@@ -1,6 +1,6 @@
 # 🧊 Projet #01 — Le Protocole de l'Iceberg (Loi d'Attraction & Ho'oponopono)
 
-> **Statut :** 🟢 **Projet Pilote Actif — Étape 2 (Conception de l'Offre sur papier)**  
+> **Statut :** 🟢 **Projet Pilote Actif — Étape 3 (Validation scientifique avant construction)**  
 > **Score Banque d'Idées :** **`24/25`** (voir [BANQUE_IDEES.md](../../BANQUE_IDEES.md))
 
 ---
@@ -17,8 +17,8 @@
 | Étape | Document du projet | Statut |
 | :---: | :--- | :--- |
 | **Étape 1 — Marché, Client & Psychologie** | [01_DOSSIER_MARCHE.md](./01_DOSSIER_MARCHE.md) | ✅ **Validée le 28/11/2026** |
-| **Étape 2 — Conception de l'Offre sur papier** | [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) | 🟢 **En cours** *(Ateliers 2.1–2.4 ✅ · 2.5.A ✅ · Reprise à 2.5.B)* |
-| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | ⏳ À suivre |
+| **Étape 2 — Conception de l'Offre sur papier** | [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) | ✅ **Validée le 23/12/2026** |
+| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(Atelier 3.1 à démarrer)* |
 | **Étape 4 — MVP & 1er Tunnel** | [04_MVP_ET_TUNNEL.md](./04_MVP_ET_TUNNEL.md) | ⏳ À suivre |
 | **Étape 5 — Machine d'Acquisition** | [05_MACHINE_ACQUISITION.md](./05_MACHINE_ACQUISITION.md) | ⏳ À suivre |
 | **Étape 6 — Systèmes & Délégation** | [06_SYSTEMES_ET_DELEGATION.md](./06_SYSTEMES_ET_DELEGATION.md) | ⏳ À suivre |
