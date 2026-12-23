@@ -163,6 +163,7 @@
   * **Audio Gratuit `#0` (*Le Scanner*) :** *La Peur du Manque & la Résistance aux Affirmations* (porte d'entrée, zéro doublon).
   * **5 Audios Payants (`#1` → `#5`) :** `(1)` Syndrome de l'Imposteur, `(2)` Loyauté Familiale & Entourage (`AP6`), `(3)` Auto-Sabotage / Effet Panier Percé, `(4)` « Il Faut Souffrir pour Mériter son Argent », `(5)` Peur que l'Argent Change Qui On Est / Attire Jalousie & Problèmes.
   * [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) officiellement **validé le 23/12/2026**, et [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) ouvert pour l'**Étape 3**.
+* **Renommage garantie :** « Anti-Bullshit » remplacé par **« Garantie 14 Jours — Zéro Blabla, Zéro Risque »** dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
 ### ⏭️ Où reprendre
 1. Démarrer l'**Étape 3 — Validation scientifique avant construction** ([03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md)) par l'**Atelier 3.1** : mini-cours *The Right It* (Parties I–II, Ch. 1–4 : Loi de l'échec du marché, les 4 Trolls de *Thoughtland*, *OPD* vs *YODA*, Hypothèse `XYZ` & *Hypozooming* `xyz`) + cas pratique sur notre offre verrouillée.
