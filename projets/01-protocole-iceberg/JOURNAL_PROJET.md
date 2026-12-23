@@ -147,6 +147,19 @@
 * **Atelier 2.4.D validé ✅ (*Prix de test & justification* — 5 Lois `$100M Offers` Ch. 4–5 & 14 + *Value Ladder* `DotCom Secrets` Secret #2) → Atelier 2.4 clôturé :**
   * **Option 2 retenue :** **Tarif Pilote Fondateurs `6 000 FCFA / 9 €`** *(Bonus = 2,5× le prix, friction minimale pour les 30 premiers clients sans témoignages)* → **Tarif Standard `12 500 FCFA / 19 €`** *(Bonus = 1,2× le prix, ~16 ventes/mois pour le Palier 1, ajustable jusqu'à `15 000 FCFA / 22 €` après retours V1)*, enregistré dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 22/12/2026)*
 1. Valider l'**Atelier 2.5.A** (*Naming MAGIC* — `$100M Offers` Ch. 16).
 2. Valider l'**Atelier 2.5.B** (*Confirmation des 5 sujets exacts d'audios & vérification finale*) pour clôturer l'**Étape 2** et engager l'**Étape 3 (*The Right It*)**.
+
+---
+
+## 📅 Session du 23/12/2026 — Atelier 2.5.A validé ✅ (*Naming MAGIC & formulation naturelle*)
+
+* **Atelier 2.5.A validé ✅ (*Naming MAGIC* — `$100M Offers` Ch. 16, application lettre par lettre M → A → G → I → C) :**
+  * **Offre Cœur (Marche 1) :** **Le Protocole de l'Iceberg : Reset Blocages d'Argent en 5 Min** — *Tarif de Lancement (30 premières commandes) — 5 Audios « Zéro Lecture » pour Déçus des Affirmations* *(Variantes B & C gardées en réserve pour tests/anti-fatigue)*.
+  * **Lead Magnet (Marche 0) :** **Le Scanner de l'Iceberg (Gratuit) : Repérez en 3 Min les Contre-Croyances qui Bloquent Votre Argent + 1 Audio Reset de 5 Min**.
+  * **3 Bonus MAGIC validés** et nettoyage de tout le document [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) pour remplacer « Cohorte / Membres Fondateurs » par la formulation naturelle **« Tarif de Lancement (30 premières commandes) »**.
+
+### ⏭️ Où reprendre
+1. Valider l'**Atelier 2.5.B** (*Confirmation des 5 sujets exacts d'audios payants + Audio d'essai gratuit #0*) pour **clôturer officiellement l'Étape 2**.
+2. Engager le cours et les ateliers de l'**Étape 3 (*The Right It* — Validation avant construction)**.

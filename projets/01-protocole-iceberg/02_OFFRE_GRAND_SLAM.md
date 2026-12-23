@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`$100M Offers`](../../bibliotheque/100M%20Offers%20How%20To%20Make%20Offers%20So%20Good%20People%20Feel%20Stupid%20Saying%20No%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. III–IV) + [`DotCom Secrets`](../../bibliotheque/DotCom_Secrets.md) (Secret #2) + [`$100M Leads`](../../bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (Sec. II)  
-> **Statut :** 🟢 **En cours — Ateliers 2.1–2.4 ✅ · Atelier 2.5 en cours (2.5.A Naming MAGIC · 2.5.B 5 sujets d'audios)**  
+> **Statut :** 🟢 **En cours — Ateliers 2.1–2.4 ✅ · Atelier 2.5 en cours (2.5.A Naming MAGIC ✅ · 2.5.B 5 sujets d'audios & clôture)**  
 > **Règle :** On conçoit **toute** l'offre sur papier *avant* de la tester (Étape 3) et *avant* de la fabriquer (Étape 4).
 
 ---
@@ -184,34 +184,40 @@ $$\text{Valeur} = \frac{\text{Résultat Rêvé} \times \text{Probabilité Perçu
 ---
 
 ## 4. Amélioration de l'Offre (*Enhancing Your Offer*, Sec. IV)
-* **Nom de l'offre (Formule MAGIC — Magnet, Avatar, Goal, Interval, Container) :**
+* **Nom de l'offre (Formule MAGIC — 2.5.A ✅) :**
+  * **Nom principal :** **Le Protocole de l'Iceberg : Reset Blocages d'Argent en 5 Min**
+  * **Sous-titre :** *Tarif de Lancement (30 premières commandes) — 5 Audios « Zéro Lecture » pour Déçus des Affirmations*
+  * **Variantes gardées en réserve (tests Étape 3 / anti-fatigue Étape 5) :**
+    * *(B)* « Protocole Iceberg : 5 Minutes pour Couper l'Auto-Sabotage Financier »
+    * *(C)* « Reset Iceberg 5 Min : Libérez Vos Freins Inconscients à l'Argent »
 * **Offre Cœur (ce que le client achète) :** Pack des 5 audios courts *Plug & Play* (5 min chacun) ciblant les grands blocages financiers + Audio de bienvenue (2 min) + Accès mobile-first en 1 clic + 2 emails bienveillants (J+5 & J+12).
-* **Bonus (ce qui lève les objections sans alourdir la production — 2.4.A ✅, 0 travail supplémentaire) :**
-  1. **Bonus #1 — La Carte de Tir & Mode d'Emploi « Zéro Rituel »** *(Fiche PDF recto-verso, 2 pages)* : tue l'hésitation au démarrage, le flou sur la durée et la peur de rater un jour — Valeur honnête justifiée : **5 000 FCFA / 7 €**.
-  2. **Bonus #2 — Le Kit d'Urgence « SOS Reset Financier »** *(Audio 5 min hors-ligne + Image Mémo 30 s)* : tue la panique à chaud à 14h devant une facture ou un devis — Valeur honnête justifiée : **6 000 FCFA / 9 €**.
-  3. **Bonus #3 — L'Audio « Anti-Sabotage & Les 7 Signes Concrets d'un Déblocage »** *(Audio 4 min + mini-liste)* : tue le découragement s'il n'y a pas de chèque surprise en 72h — Valeur honnête justifiée : **4 000 FCFA / 6 €**.
+* **Bonus (ce qui lève les objections sans alourdir la production — 2.4.A & 2.5.A ✅, 0 travail supplémentaire) :**
+  1. **Bonus #1 — La Carte de Tir de l'Iceberg (2 Min) :** *Trouvez Votre Blocage Racine Sans Lire 200 Pages* *(Fiche PDF recto-verso, 2 pages)* : tue l'hésitation au démarrage, le flou sur la durée et la peur de rater un jour — Valeur honnête justifiée : **5 000 FCFA / 7 €**.
+  2. **Bonus #2 — Le Kit SOS « Reset Financier Immédiat » (5 Min) :** *Coupez la Panique Devant une Facture ou un Devis* *(Audio 5 min hors-ligne + Image Mémo 30 s)* : tue la panique à chaud à 14h devant une facture ou un devis — Valeur honnête justifiée : **6 000 FCFA / 9 €**.
+  3. **Bonus #3 — L'Audio « Anti-Sabotage : Les 7 Signes d'un Vrai Déblocage » (4 Min) :** *Savoir Que Ça Travaille Sans Attendre un Miracle en 72 h* *(Audio 4 min + mini-liste)* : tue le découragement s'il n'y a pas de chèque surprise en 72h — Valeur honnête justifiée : **4 000 FCFA / 6 €**.
   * *Total valeur des 3 Bonus seuls :* **15 000 FCFA / 22 €**.
 * **Garantie (Inversion du risque — 2.4.B ✅) :** **La Garantie « Anti-Bullshit » (14 jours — Inconditionnelle, esprit satisfaction + empilement « tu gardes les fichiers »).**
   > *« Je ne te demande pas de me croire sur parole : on ne juge un protocole qu'une fois à l'intérieur. Teste tout tranquillement sur ton téléphone pendant 14 jours. Si tu trouves que c'est du blabla de surface, du recyclé YouTube, ou que tu ne ressens aucun apaisement concret, envoie-moi un simple email : je te rembourse à 100 % sous 48 h, sans aucune question — et tu gardes même les fichiers. »*
   *(100 % conforme au garde-fou légal : garantit le sérieux et l'apaisement ressenti, aucune promesse d'argent garanti.)*
 * **Rareté / Urgence honnête :**
   * **Rareté honnête (2.4.C1 ✅) :** **Zéro fausse rupture de stock** sur les MP3 et **zéro faux compteur**. Double levier 100 % réel :
-    1. **Cohorte « Membres Fondateurs » plafonnée à 30 places** *(alignée sur l'objectif 10–30 premiers clients de l'Étape 4)* : donne accès au **tarif pilote Fondateur** + **mises à jour V2 offertes** en échange d'un court retour facultatif (100 % asynchrone) pour affiner le pack. Une fois les 30 places prises, la cohorte est annoncée **Complète**, le tarif pilote et le statut Fondateur **ne reviennent jamais**, et le pack passe au tarif standard.
+    1. **Offre de Lancement plafonnée aux 30 premières commandes** *(alignée sur l'objectif 10–30 premiers clients de l'Étape 4)* : donne accès au **Tarif de Lancement** + **mises à jour V2 offertes** *(avec un court questionnaire factuel facultatif à J+7–14, 100 % asynchrone, pour affiner le pack sans récompenser les avis positifs)*. Une fois les 30 premières commandes passées, la vague de lancement est annoncée **Complète**, le Tarif de Lancement **ne revient jamais**, et le pack passe au tarif standard.
     2. **Exclusivité réelle des 3 Bonus** (*Carte de Tir*, *Kit SOS Reset Financier*, *Audio 7 Signes*) : jamais vendus séparément ailleurs, réservés exclusivement aux acheteurs du coffret.
   * **Urgence honnête (2.4.C2 ✅) :** **Zéro faux compte à rebours**, **zéro fausse disparition du produit**, et aucune attente artificielle avant l'accès aux MP3.
-    1. **Phase Lancement Fondateurs (Étapes 3–4 — Méthode 3 Prix/Bonus + *Pro Tip* Hausse de prix) :** Le tarif pilote Fondateur + mises à jour V2 offertes s'arrêtent au **1er des deux termes atteint** : **30 places prises** *(Rareté 2.4.C1)* **OU clôture à date fixe de 7 jours** *(ex. fermeture dimanche 23h59)*. Annonce franche de la hausse vers le tarif standard par email **48 h et 4 h avant clôture** (*Clean Your Pipeline*).
+    1. **Phase Tarif de Lancement (Étapes 3–4 — Méthode 3 Prix/Bonus + *Pro Tip* Hausse de prix) :** Le Tarif de Lancement + mises à jour V2 offertes s'arrêtent au **1er des deux termes atteint** : **30 premières commandes** *(Rareté 2.4.C1)* **OU clôture à date fixe de 7 jours** *(ex. fermeture dimanche 23h59)*. Annonce franche de la hausse vers le tarif standard par email **48 h et 4 h avant clôture** (*Clean Your Pipeline*).
     2. **Régime continu post-lancement (Étapes 4–5) :** **Fenêtre de bienvenue réelle de 72 h** après téléchargement du Lead Magnet gratuit (gérée automatiquement par email, lien qui expire réellement), complétée à l'Étape 5 par des **temps forts saisonniers datés** (Méthode 2 : janvier, rentrée, fin d'année).
 * **Prix retenu pour le test & justification (2.4.D ✅ — Option 2) :**
-  * **Tarif Pilote « Membres Fondateurs » (30 places max ou 7 jours) :** **`6 000 FCFA / 9 €`** *(~`10 $`)*
-  * **Tarif Standard (après clôture de la Cohorte Fondateurs) :** **`12 500 FCFA / 19 €`** *(ajustable jusqu'à `15 000 FCFA / 22 €` après retours V1)*
+  * **Tarif de Lancement (30 premières commandes max ou 7 jours) :** **`6 000 FCFA / 9 €`** *(~`10 $`)*
+  * **Tarif Standard (après clôture de l'Offre de Lancement) :** **`12 500 FCFA / 19 €`** *(ajustable jusqu'à `15 000 FCFA / 22 €` après retours V1)*
   * **Justification (5 Lois `$100M Offers` Ch. 4–5 & 14 + *Value Ladder* `DotCom Secrets` Secret #2) :**
     * Respecte strictement le couloir tracé (`6 000 → 15 000 FCFA` / `9 → 22 €`) : jamais en mode braderie (`< 6 000 FCFA`) et toujours sous le plafond de valeur des 3 Bonus seuls (`15 000 FCFA / 22 €`).
-    * **Loi #5 (Bonus ≥ Prix) vérifiée sur les 2 paliers :** les 3 Bonus valent **2,5×** le Tarif Fondateurs et **1,2×** le Tarif Standard.
+    * **Loi #5 (Bonus ≥ Prix) vérifiée sur les 2 paliers :** les 3 Bonus valent **2,5×** le Tarif de Lancement et **1,2×** le Tarif Standard.
     * **Déploiement pragmatique :** friction minimale pour décrocher rapidement nos 30 premiers testeurs sans témoignages (Étape 3 *The Right It* + Étape 4, accessible en Afrique francophone & diaspora), puis passage honnête au Tarif Standard (`12 500 FCFA / 19 €`, soit ~16 ventes/mois hors pub pour le Palier 1 de `200 000 FCFA/mois`) qui active pleinement le *Cercle Vertueux du Prix* tout en restant 2,5× à 5× sous la future Marche 2 *Core* (`47–97 €`).
 
 ---
 
 ## 5. Conception du *Lead Magnet* (*$100M Leads*, Sec. II)
+* **Nom du Lead Magnet (2.5.A ✅ — Formule MAGIC) :** **Le Scanner de l'Iceberg (Gratuit) : Repérez en 3 Min les Contre-Croyances qui Bloquent Votre Argent + 1 Audio Reset de 5 Min**
 * **Problème étroit résolu gratuitement :** Identifier avec précision ses propres contre-croyances inconscientes sur l'argent grâce à des **exemples concrets de manifestations dans la vie réelle**, et ressentir immédiatement l'apaisement sur **1 première croyance**.
 * **Format :** **Guide PDF concret** *(liste des grandes contre-croyances financières + exemples réels)* + **1 Audio d'essai Plug & Play (5 min)** *(Type 1 Diagnostic + Type 2 Échantillon)*.
 * **Problème suivant qu'il révèle naturellement (pont vers l'offre payante) :** *« J'ai reconnu plusieurs autres contre-croyances dans le guide, et j'ai ressenti que l'audio fonctionne — mais répéter Ho'oponopono seul comme un perroquet ne tient pas : je veux le pack complet d'audios prêts à écouter pour nettoyer les autres blocages sans effort. »*
