@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA)  
-> **Statut :** 🟢 **En cours — Atelier 3.1 ✅ · Atelier 3.2 en cours (3.2.A Prétotypes 1–4 · 3.2.B Prétotypes 5–8 + choix final)**  
+> **Statut :** 🟢 **En cours — Atelier 3.1 ✅ · Atelier 3.2 en cours (3.2.A ✅ · 3.2.B Prétotypes 5–8 + choix final)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -12,7 +12,7 @@
 * **Mon Hypothèse `XYZ` principale (Achat — Marche 1) :**
   > *« Au moins **5 %** des visiteurs francophones ciblés (intéressés par la Loi d'Attraction / Ho'oponopono et confrontés à un blocage financier) qui consultent la page de présentation — ou **10 %** de ceux qui ont reçu le Scanner gratuit — passeront à l'action concrète de commande pour obtenir **Le Protocole de l'Iceberg : Reset Blocages d'Argent en 5 Min** au **Tarif de Lancement de `6 000 FCFA / 9 €`**. »*
 * **Seuil complémentaire d'attrait (Gratuit — Marche 0 *Le Scanner*) :**
-  > *« Au moins **20 %** des visiteurs ciblés qui arrivent sur la page du *Scanner de l'Iceberg* laisseront leur email ou leur numéro WhatsApp pour recevoir le PDF des 6 blocages + l'Audio Reset gratuit `#0`. »*
+  > *« Au moins **20 %** des visiteurs ciblés qui arrivent sur la page du *Scanner de l'Iceberg* laisseront leur **numéro WhatsApp (canal prioritaire Afrique)** ou leur **email (Europe / Diaspora)** pour recevoir le PDF des 6 blocages + l'Audio Reset gratuit `#0`. »*
 
 ---
 
