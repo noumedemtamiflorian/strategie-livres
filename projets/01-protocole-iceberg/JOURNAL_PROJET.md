@@ -171,11 +171,12 @@
 
 ---
 
-## 📅 Session du 24/12/2026 — Règle #8 (Style digeste) & Atelier 3.1.A validé ✅
+## 📅 Session du 24/12/2026 — Règle #8 & Atelier 3.1 clôturé ✅ (*Fondations, Hypothèse XYZ & Hypozooming*)
 
 * **Règle permanente #8 ajoutée dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) et [`../../GEMINI.md`](../../GEMINI.md) :** *Style pédagogique toujours simple, digeste et progressif (« comme autour d'un café »)* — français naturel, une idée à la fois, zéro jargon non traduit ni tableau trop dense.
 * **Atelier 3.1.A validé ✅ (*Fondations de `The Right It`* — Ch. 1 à 3) :** Loi de l'échec du marché (80–90 %), les 3 causes FLOP (Prémisse = ennemi n°1), *Thoughtland* & les 4 pièges humains (Faux Positifs / Faux Négatifs), différence *OPD* (nos 226 avis Amazon) vs *YODA* (tes propres données récentes), et engagement de ne pas produire encore les 8 audios complets avant validation terrain.
+* **Atelier 3.1.B validé ✅ (*Hypothèse XYZ & Hypozooming* — Ch. 4) → Atelier 3.1 clôturé :** Hypothèse `XYZ` chiffrée (≥ 20 % *Scanner* gratuit · ≥ 5 % visiteurs directs ou ≥ 10 % inscrits *Scanner* en commande au Tarif de Lancement `6 000 FCFA / 9 €`) + 3 terrains d'*Hypozooming* (`y1` Groupes Facebook `0 FCFA`, `y2` Vidéos courtes TikTok/Reels `0 FCFA`, `y3` Micro-pub Facebook `10 000–15 000 FCFA`), enregistrés dans [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
 
 ### ⏭️ Où reprendre
-1. Valider l'**Atelier 3.1.B** (*Hypothèse `XYZ` & Hypozooming `xyz`* — Ch. 4) dans [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
-2. Enchaîner avec **3.2** (*Les 8 Prétotypes* — Ch. 5), **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter*, 4 Tactiques + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict final*).
+1. Valider **3.2.A** (*Prétotypes 1 à 4* — Ch. 5) puis **3.2.B** (*Prétotypes 5 à 8 + 2 bonus & choix de nos 3 expériences concrètes*).
+2. Enchaîner avec **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter*, 4 Tactiques + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict final*).

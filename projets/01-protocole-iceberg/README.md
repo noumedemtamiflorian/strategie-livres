@@ -18,7 +18,7 @@
 | :---: | :--- | :--- |
 | **Étape 1 — Marché, Client & Psychologie** | [01_DOSSIER_MARCHE.md](./01_DOSSIER_MARCHE.md) | ✅ **Validée le 28/11/2026** |
 | **Étape 2 — Conception de l'Offre sur papier** | [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) | ✅ **Validée le 23/12/2026** |
-| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(3.1.A ✅ · Reprise à 3.1.B)* |
+| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(3.1 ✅ · Reprise à 3.2.A)* |
 | **Étape 4 — MVP & 1er Tunnel** | [04_MVP_ET_TUNNEL.md](./04_MVP_ET_TUNNEL.md) | ⏳ À suivre |
 | **Étape 5 — Machine d'Acquisition** | [05_MACHINE_ACQUISITION.md](./05_MACHINE_ACQUISITION.md) | ⏳ À suivre |
 | **Étape 6 — Systèmes & Délégation** | [06_SYSTEMES_ET_DELEGATION.md](./06_SYSTEMES_ET_DELEGATION.md) | ⏳ À suivre |
