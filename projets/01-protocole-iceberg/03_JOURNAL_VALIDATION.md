@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA)  
-> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A Caliper & TRI Meter · 3.3.B 4 Tactiques & Messages RIOA)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A ✅ · 3.3.B 4 Tactiques · 3.3.C Messages RIOA)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -31,12 +31,20 @@
 
 ---
 
-## 3. Barème *Skin-in-the-Game Caliper* (Ch. 6)
-* Vues, likes, commentaires, compliments (« super idée ! ») : **0 point**
-* Email validé (donné consciemment pour être contacté sur l'offre) : **1 point**
-* Numéro WhatsApp / téléphone validé : **10 points**
-* Temps engagé (ex. démo/appel 15–30 min) : **1 pt / minute**
-* Acompte / Précommande / Achat réel : **1 pt / $ (ou €)** *(ou barème fixe défini)*
+## 3. Barème *Skin-in-the-Game Caliper* & Grille *TRI Meter* (Ch. 6) — Validé en 3.3.A ✅
+* **Barème de points sur mesure (adapté WhatsApp Afrique + Mode A `6 000 FCFA / 9 €`) :**
+  * Vues (Facebook, TikTok/Reels), likes, commentaires (*« Intéressé »*, *« Amen »*), partages, compliments d'amis, faux contacts : **0 point** *(détecteur de faux succès)*
+  * Vrai email validé laissé pour recevoir *Le Scanner* gratuit *(Marche 0 — Europe / Diaspora)* : **1 point**
+  * Vrai message WhatsApp envoyé pour recevoir *Le Scanner* gratuit *(Marche 0 — Afrique francophone)* : **10 points**
+  * Réservation sur la *Fausse Porte généreuse* — clic sur *« Commander à `6 000 FCFA / 9 €` »* **+** envoi volontaire *« JE RÉSERVE »* sur WhatsApp *(ou confirmation email)* : **30 points**
+  * Vrai paiement encaissé de `6 000 FCFA / 9 €` *(Mobile Money MTN/Orange ou carte — dès l'ouverture des ventes)* : **100 points**
+* **Grille de lecture du *TRI Meter* (base ~100 visiteurs ciblés par expérience) :**
+  * **Très probable (~90 %) :** **10 réservations ou plus** (≥ 10 %) + fort attrait *Scanner* (≥ 25–30 demandes).
+  * **Probable (~70 %) :** **5 à 9 réservations** (5 % à 9 %) + ~20 demandes *Scanner* *(ou ≥ 10 % des inscrits Scanner qui réservent)*.
+  * **Peu probable (~30 %) :** **2 à 4 réservations** (2 % à 4 %) → petit signal réel : ne pas jeter, ajuster 1 levier et re-tester.
+  * **Très peu probable (~10 %) :** **0 ou 1 réservation** (0 % à 1 %) → le marché dit non à cette version.
+  * **50/50 (~50 % — biaisé / à refaire) :** expérience polluée *(post supprimé trop tôt, pub hors cible, clics de proches)* → écarter sans se mentir et refaire proprement.
+* **Règle de décision finale sur les 3 expériences :** **GO** si ≥ **2 expériences sur 3** sont en *Probable / Très probable* (sans biais) · **AJUSTER** si *Peu probable / 50/50* · **STOP / CHANGER D'IDÉE** si les 3 terrains restent en *Très peu probable* après ajustement.
 
 ---
 
