@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA)  
-> **Statut :** 🟢 **En cours — Atelier 3.1 ✅ · Atelier 3.2 en cours (3.2.A ✅ · 3.2.B Prétotypes 5–8 + choix final)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A Caliper & TRI Meter · 3.3.B 4 Tactiques & Messages RIOA)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -16,14 +16,18 @@
 
 ---
 
-## 2. Hypozooming (`xyz`) & Choix des Prétotypes (Ch. 5)
-*(Terrains `y1`–`y3` validés en 3.1.B ✅ · Prétotypes à associer en 3.2.B.)*
+## 2. Hypozooming (`xyz`) & Choix des Prétotypes (Ch. 5) — Validé en 3.2.B ✅
+*(Terrains `y1`–`y3` validés en 3.1.B ✅ · Prétotypes & Mode A validés en 3.2.B ✅.)*
 
 | # | Petit `y` (*Hypozooming*) | Prétotype utilisé | Hypothèse `xyz` attendue | Date & Coût |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | **Groupes Facebook** francophones LOA / Ho'oponopono *(≥ 100 visiteurs via 2–3 posts utiles sobres)* | *(À choisir en 3.2.B)* | ≥ **20 %** demandes du *Scanner* (≥ 20) · ≥ **5 %** intentions de commande à `6 000 FCFA / 9 €` (≥ 5) | `0 FCFA` *(Date à fixer)* |
-| **2** | **Vidéos courtes organiques** TikTok / Reels / Shorts *(≥ 100 visiteurs via 3–5 vidéos voix off/texte)* | *(À choisir en 3.2.B)* | ≥ **20 %** demandes du *Scanner* (≥ 20) · ≥ **5 %** intentions de commande à `6 000 FCFA / 9 €` (≥ 5) | `0 FCFA` *(Date à fixer)* |
-| **3** | **Micro-pub Facebook/Instagram** ciblée LOA / Joe Vitale / Rhonda Byrne *(100–200 visiteurs)* | *(À choisir en 3.2.B)* | ≥ **5 %** visiteurs directs *(ou ≥ **10 %** inscrits Scanner)* en intention de commande à `6 000 FCFA / 9 €` | `10 000–15 000 FCFA` *(3–5 j)* |
+| **1** | **Groupes Facebook** francophones LOA / Ho'oponopono *(≥ 100 visiteurs via 2–3 posts utiles sobres)* | **L'Infiltré** + **La Bouchée** *(WhatsApp/Email)* + **Fausse Porte généreuse (Mode A)** | ≥ **20 %** demandes du *Scanner* (≥ 20) · ≥ **5 %** intentions de commande à `6 000 FCFA / 9 €` (≥ 5) | `0 FCFA` *(Date à fixer)* |
+| **2** | **Vidéos courtes organiques** TikTok / Reels / Shorts *(≥ 100 visiteurs via 3–5 vidéos voix off/texte)* | **Prétotype Vidéo** + **La Bouchée** *(WhatsApp/Email)* + **Fausse Porte généreuse (Mode A)** | ≥ **20 %** demandes du *Scanner* (≥ 20) · ≥ **5 %** intentions de commande à `6 000 FCFA / 9 €` (≥ 5) | `0 FCFA` *(Date à fixer)* |
+| **3** | **Micro-pub Facebook/Instagram** ciblée LOA / Joe Vitale / Rhonda Byrne *(100–200 visiteurs)* | **Aventure d'un Soir (7 j)** + **La Bouchée** *(WhatsApp/Email)* + **Fausse Porte généreuse (Mode A)** | ≥ **5 %** visiteurs directs *(ou ≥ **10 %** inscrits Scanner)* en intention de commande à `6 000 FCFA / 9 €` | `10 000–15 000 FCFA` *(3–5 j)* |
+
+* **Kit léger commun construit une seule fois (avant d'enregistrer les 5 pistes payantes ni les 3 bonus) :**
+  * **La Bouchée (*Morsel*) :** PDF 2 pages *Le Scanner de l'Iceberg* + **1 seul Audio Gratuit `#0` de 5 min**, livrés via **WhatsApp (prioritaire Afrique)** ou **Email (option Europe / Diaspora)**.
+  * **Mode A — La Fausse Porte généreuse (*Fake Door*) :** derrière le bouton *« Commander — Tarif de Lancement `6 000 FCFA / 9 €` »*, on compte le clic de commande puis on affiche un message 100 % honnête : *« La 1re édition sort dans quelques jours — envoie-moi **JE RÉSERVE** sur WhatsApp (ou laisse ton email) pour bloquer ta place parmi les 30 premières commandes à `6 000 FCFA / 9 €`, et reçois tout de suite ton Audio Reset n°0 offert. »*
 
 ---
 

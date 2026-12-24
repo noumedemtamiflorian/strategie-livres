@@ -171,13 +171,14 @@
 
 ---
 
-## 📅 Session du 24/12/2026 — Règle #8 & Atelier 3.1 clôturé ✅ (*Fondations, Hypothèse XYZ & Hypozooming*)
+## 📅 Session du 24/12/2026 — Règle #8 & Ateliers 3.1–3.2 clôturés ✅ (*Fondations, XYZ, Hypozooming & Prétotypes*)
 
 * **Règle permanente #8 ajoutée dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) et [`../../GEMINI.md`](../../GEMINI.md) :** *Style pédagogique toujours simple, digeste et progressif (« comme autour d'un café »)* — français naturel, une idée à la fois, zéro jargon non traduit ni tableau trop dense.
 * **Atelier 3.1.A validé ✅ (*Fondations de `The Right It`* — Ch. 1 à 3) :** Loi de l'échec du marché (80–90 %), les 3 causes FLOP (Prémisse = ennemi n°1), *Thoughtland* & les 4 pièges humains (Faux Positifs / Faux Négatifs), différence *OPD* (nos 226 avis Amazon) vs *YODA* (tes propres données récentes), et engagement de ne pas produire encore les 8 audios complets avant validation terrain.
 * **Atelier 3.1.B validé ✅ (*Hypothèse XYZ & Hypozooming* — Ch. 4) → Atelier 3.1 clôturé :** Hypothèse `XYZ` chiffrée (≥ 20 % *Scanner* gratuit · ≥ 5 % visiteurs directs ou ≥ 10 % inscrits *Scanner* en commande au Tarif de Lancement `6 000 FCFA / 9 €`) + 3 terrains d'*Hypozooming* (`y1` Groupes Facebook `0 FCFA`, `y2` Vidéos courtes TikTok/Reels `0 FCFA`, `y3` Micro-pub Facebook `10 000–15 000 FCFA`), enregistrés dans [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
 * **Atelier 3.2.A validé ✅ (*Prétotypes #1 à #4* — Ch. 5) + adaptation terrain Afrique :** passage en **WhatsApp prioritaire** *(Afrique francophone, 10 pts Skin in the Game)* avec option **Email** *(Europe/Diaspora)* dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) et [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
+* **Atelier 3.2.B validé ✅ (*Prétotypes #5 à #8 + 2 bonus & choix final* — Ch. 5) → Atelier 3.2 clôturé :** **Choix A** retenu — kit léger unique (**La Bouchée** : PDF *Le Scanner* + 1 seul Audio Gratuit `#0` via WhatsApp/Email + **Fausse Porte généreuse** derrière le bouton `6 000 FCFA / 9 €` avec envoi *« JE RÉSERVE »* sur WhatsApp) décliné sur les 3 expériences (`y1` *Infiltré*, `y2` *Prétotype Vidéo*, `y3` *Aventure d'un Soir 7 j*), enregistré dans [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
 
 ### ⏭️ Où reprendre
-1. Valider **3.2.B** (*Prétotypes #5 à #8 + 2 bonus & choix de nos 3 expériences concrètes*).
-2. Enchaîner avec **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter*, 4 Tactiques + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict final*).
+1. Valider **3.3.A** (*Skin-in-the-Game Caliper* & *TRI Meter* — Ch. 6) puis **3.3.B** (*Les 4 Tactiques* — Ch. 7 + *Alex Myatt* RIOA pour rédiger nos textes/pages de test).
+2. Enchaîner avec **3.4** (*Expériences terrain, saisie des YODA & verdict final Go / Itérer / Stop*).
