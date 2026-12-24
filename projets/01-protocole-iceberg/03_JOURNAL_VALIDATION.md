@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA)  
-> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A ✅ · 3.3.B 4 Tactiques · 3.3.C Messages RIOA)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A–B ✅ · 3.3.C1 Page & WhatsApp RIOA · 3.3.C2 Posts & Vidéos)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -45,6 +45,17 @@
   * **Très peu probable (~10 %) :** **0 ou 1 réservation** (0 % à 1 %) → le marché dit non à cette version.
   * **50/50 (~50 % — biaisé / à refaire) :** expérience polluée *(post supprimé trop tôt, pub hors cible, clics de proches)* → écarter sans se mentir et refaire proprement.
 * **Règle de décision finale sur les 3 expériences :** **GO** si ≥ **2 expériences sur 3** sont en *Probable / Très probable* (sans biais) · **AJUSTER** si *Peu probable / 50/50* · **STOP / CHANGER D'IDÉE** si les 3 terrains restent en *Très peu probable* après ajustement.
+
+### Plan tactique de lancement & d'ajustement (Ch. 7) — Validé en 3.3.B ✅
+* **Quartier local (*Distance jusqu'aux Données*) :** groupes Facebook francophones LOA/Ho'oponopono + WhatsApp déjà sur le téléphone (**3 étapes** : post/vidéo → mini-page → clic WhatsApp ou email).
+* **Ordre de lancement (*Heures* & *FCFA jusqu'aux Données* — `0 FCFA` d'abord) :**
+  1. **Test n°1 :** Groupes Facebook (`y1`, **`0 FCFA`**, premières données en `24–48 h`).
+  2. **Test n°2 :** 3–5 vidéos courtes TikTok/Reels/Shorts (`y2`, **`0 FCFA`**, voix off/texte le week-end).
+  3. **Test n°3 (en dernier seulement) :** Micro-pub Facebook/Instagram (`y3`, **`10 000–15 000 FCFA`** sur 3–5 j, après les enseignements des 2 tests gratuits).
+* **Petits ajustements (*Tweaks*) & Plan B (*Flip It*) préparés à froid :**
+  * *Ajustement 1 (accroche) :* si peu de clics sur le post → tester une accroche plus directe sur la frustration des affirmations qui bloquent.
+  * *Ajustement 2 (page / prix) :* si ≥ 20 % prennent *Le Scanner* mais peu réservent à `6 000 FCFA` → clarifier la présentation des 5 audios ou tester un palier autour de `4 500 FCFA`.
+  * *Renversement (Flip It — Plan B) :* si l'angle « argent » coince malgré 2 ajustements → basculer sur l'**Option B** (Paix intérieure & anti-angoisse en 5 min avec Ho'oponopono, même format audio court *Zéro Lecture*).
 
 ---
 
