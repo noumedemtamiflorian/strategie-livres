@@ -19,7 +19,8 @@ Après chaque avancée, validation d'atelier, mise à jour de règle ou modifica
    ```
 
 ## 3. Respect strict de `METHODE_7_ETAPES.md`
-Toujours appliquer les 7 règles de fonctionnement définies dans `METHODE_7_ETAPES.md`, notamment :
+Toujours appliquer les 8 règles de fonctionnement définies dans `METHODE_7_ETAPES.md`, notamment :
 - Une seule étape active et un seul projet actif à la fois.
 - **Mini-cours + cas pratique détaillé étape par étape** sur le projet actif avant chaque nouveau concept, notion ou sous-atelier, suivi d'une validation transparente avant enregistrement.
 - **Exhaustivité absolue (zéro raccourci)** : découper en sous-étapes validées une par une plutôt que d'abréger.
+- **Explications toujours simples, digestes et progressives (« comme autour d'un café »)** : français clair et naturel, une idée à la fois, exemples concrets, traduction immédiate de tout terme anglais ou acronyme, zéro tableau trop dense ni jargon intimidant.

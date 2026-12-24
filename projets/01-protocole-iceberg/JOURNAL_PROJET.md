@@ -165,6 +165,17 @@
   * [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) officiellement **validé le 23/12/2026**, et [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) ouvert pour l'**Étape 3**.
 * **Renommage garantie :** « Anti-Bullshit » remplacé par **« Garantie 14 Jours — Zéro Blabla, Zéro Risque »** dans [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md).
 
-### ⏭️ Où reprendre
+### ⏭️ Où reprendre *(au 23/12/2026)*
 1. Démarrer l'**Étape 3 — Validation scientifique avant construction** ([03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md)) par l'**Atelier 3.1** : mini-cours *The Right It* (Parties I–II, Ch. 1–4 : Loi de l'échec du marché, les 4 Trolls de *Thoughtland*, *OPD* vs *YODA*, Hypothèse `XYZ` & *Hypozooming* `xyz`) + cas pratique sur notre offre verrouillée.
 2. Enchaîner avec **3.2** (*Les 8 Prétotypes* — Ch. 5), **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter* & 4 Tactiques — Ch. 6–7 + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict Go / Itérer / Stop*).
+
+---
+
+## 📅 Session du 24/12/2026 — Règle #8 (Style digeste) & Atelier 3.1.A validé ✅
+
+* **Règle permanente #8 ajoutée dans [`../../METHODE_7_ETAPES.md`](../../METHODE_7_ETAPES.md) et [`../../GEMINI.md`](../../GEMINI.md) :** *Style pédagogique toujours simple, digeste et progressif (« comme autour d'un café »)* — français naturel, une idée à la fois, zéro jargon non traduit ni tableau trop dense.
+* **Atelier 3.1.A validé ✅ (*Fondations de `The Right It`* — Ch. 1 à 3) :** Loi de l'échec du marché (80–90 %), les 3 causes FLOP (Prémisse = ennemi n°1), *Thoughtland* & les 4 pièges humains (Faux Positifs / Faux Négatifs), différence *OPD* (nos 226 avis Amazon) vs *YODA* (tes propres données récentes), et engagement de ne pas produire encore les 8 audios complets avant validation terrain.
+
+### ⏭️ Où reprendre
+1. Valider l'**Atelier 3.1.B** (*Hypothèse `XYZ` & Hypozooming `xyz`* — Ch. 4) dans [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md).
+2. Enchaîner avec **3.2** (*Les 8 Prétotypes* — Ch. 5), **3.3** (*Skin-in-the-Game Caliper*, *TRI Meter*, 4 Tactiques + *Alex Myatt* RIOA) et **3.4** (*Expériences terrain & verdict final*).
