@@ -92,9 +92,42 @@
 
 ---
 
-## 2. Page A — Public Froid (Niveaux 3–4) — *Problem-Solution Lead* (*Great Leads*, Ch. 6)
+## 2. Page A — Public Froid (Niveaux 3–4) — *Problem-Solution Lead* (*Great Leads*, Ch. 6) — ✅ Validée
 
-⏳ *En cours de validation.*
+* **Méthode appliquée :** ***Problem-Solution Lead* (*Great Leads*, Ch. 6 — Variante 5 *Instruction / Nommer le problème*)** + **RIOA (*Alex Myatt*)**
+  * *Lecteur exact (R) :* un inconnu francophone (Niveau 3–4) qui connaît la Loi d'Attraction / les affirmations, sent que ça bloque sur l'argent, manque de temps et se méfie des « vendeurs de rêve ».
+  * *Idée unique (I) :* si tes affirmations d'argent sonnent faux, ce sont tes 90 % cachés (*« l'Effet Iceberg »*) qui freinent — repère en 3 min quelle contre-croyance te bloque et teste un nettoyage sobre de 5 min.
+  * *Offre (O) :* ton WhatsApp *(ou email)* contre **Le Scanner de l'Iceberg (PDF 2 pages des 6 blocages)** + **l'Audio Reset gratuit `#0` (5 min)**.
+  * *Action unique (A) :* un seul bouton *(recevoir gratuitement sur WhatsApp, avec un petit lien discret par email)*.
+* **4 variantes de titres gardées en réserve *(tests / ajustements Étape 3–5)* :**
+  * *Variante 1 (Si ceci, alors cela) :* « Si tes affirmations d'argent sonnent faux dans ta tête, voici comment repérer et apaiser le vrai blocage en 5 minutes. »
+  * *Variante 2 (Inversion) :* « Profite enfin de la Loi d'Attraction sur l'argent — sans te forcer à réciter des phrases auxquelles ton cerveau ne croit pas. »
+  * *Variante 3 (Identification) :* « Pour toi qui connais déjà la Loi d'Attraction — mais qui satures des gros livres et des affirmations d'argent qui bloquent. »
+  * *Variante 4 (Question « ces ») :* « As-tu une de CES 6 contre-croyances invisibles qui bloquent ton argent malgré tes affirmations ? »
+
+### Texte complet de la Page A *(Variante 5 retenue)*
+
+> **[1. TITRE — Variante 5 : nommer le problème + « laquelle »]**
+> **Les 6 contre-croyances de « l'Effet Iceberg » qui sabotent ton argent — laquelle te freine aujourd'hui ?**
+>
+> **[2. EMPATHIE — réveiller la vraie douleur profonde (tirée des IVOC)]**
+> Tu connais cette gêne silencieuse : répéter *« j'attire l'abondance »* devant ton miroir ou dans ton cahier… pendant qu'au fond de toi, une boule au ventre ou une petite voix répond tout bas : *« C'est faux… et regarde la réalité. »*
+>
+> Et quand tu cherches une vraie solution, tu tombes presque toujours sur un livre de 250 pages que tu abandonnes à la page 40, ou sur un défi *« pompes de gratitude »* sur 28 jours qui devient vite lourd — jusqu'à te demander si c'est toi qui fais quelque chose de travers.
+>
+> **[3. ESPOIR + EXPLICATION — sans traîner dans le négatif]**
+> Rassure-toi : tu ne fais pas mal. Ton cerveau sait simplement quand tu essaies de lui imposer une idée qu'il ne croit pas.
+>
+> La méthode Coué ne touche que les **10 % conscients** de ton esprit, alors que les **90 % cachés sous l'eau** — comme un iceberg — gardent le pied collé sur le frein. Forcer encore plus crée juste de la fatigue. Ce qui apaise vraiment, c'est d'abord de **repérer quelle contre-croyance précise freine chez toi**, puis de la nettoyer en douceur en 5 minutes calmes, sans rien lire et sans devoir *« y croire de force »*.
+>
+> **[4. L'OFFRE GRATUITE — répond exactement à la promesse du titre]**
+> **Reçois gratuitement ton kit de départ en 1 clic :**
+> * **Le Scanner de l'Iceberg (PDF ultra-court de 2 pages) :** les **6 grandes contre-croyances d'argent**, avec des signes concrets de la vraie vie à cocher en **3 minutes** *(zéro théorie de surface)*.
+> * **L'Audio Reset gratuit `#0` (5 min) — *« La Peur du Manque & la Résistance aux Affirmations »* :** un protocole Ho'oponopono sobre et discret à écouter avec tes écouteurs *(même fatigué, même sceptique — zéro jargon mystique)*.
+>
+> **[5. UNE SEULE ACTION (RIOA — 100 % « tu »)]**
+> **[ Bouton unique : Recevoir mon Scanner + l'Audio gratuit sur WhatsApp ]**
+> *(Tu préfères le recevoir par email ? Clique ici — envoi immédiat, 100 % gratuit.)*
 
 ---
 

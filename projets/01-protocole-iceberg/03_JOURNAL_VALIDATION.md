@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA) + [`Great Leads`](../../bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (appui léger accroches Direct vs Indirect)  
-> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A–B ✅ · Page B Promise Lead Niveau 2 ✅ · Page A Problem-Solution en cours)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A–B ✅ · Pages A & B ✅ · 3.3.C2 Posts, Vidéos & Micro-pub en cours)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -60,7 +60,8 @@
 ### Architecture des messages de test (*Alex Myatt* RIOA + *Great Leads*) — En cours (3.3.C)
 * **Ton officiel validé :** **100 % tutoiement (« tu »)** · zéro promesse d'argent magique · 1 niveau de conscience + 1 seule action par écran.
 * **Page B (Public Niveau 2 — après écoute de l'Audio `#0` & lecture du *Scanner*) — Validée ✅ :** construite en ***Promise Lead* (*Great Leads* Ch. 5)** *(promesse originale & crédible règle Diehard + preuve vécue sur l'Audio `#0` + 5 audios + 3 Bonus + Garantie 14 Jours + raison honnête des 30 commandes + écran Fausse Porte « JE RÉSERVE »)* — texte complet dans [03_TEXTES_TEST.md](./03_TEXTES_TEST.md).
-* **Page A (Public Froid Niveaux 3–4 — *Problem-Solution Lead*, Ch. 6)** & **Posts Facebook / Scripts Vidéos / Micro-pub** : en cours de construction étape par étape.
+* **Page A (Public Froid Niveaux 3–4 — arrivée Facebook / TikTok) — Validée ✅ :** construite en ***Problem-Solution Lead* (*Great Leads* Ch. 6 — Variante 5 « Effet Iceberg »)** *(empathie IVOC + mécanisme 10 % / 90 % + cadeau Scanner PDF 2 pages & Audio `#0` + bouton unique WhatsApp / lien discret Email)* — texte complet dans [03_TEXTES_TEST.md](./03_TEXTES_TEST.md).
+* **Posts Facebook, Scripts Vidéos TikTok/Reels & Micro-pub (*Great Leads* Ch. 6–9) :** en cours de construction étape par étape (3.3.C2).
 
 ---
 
