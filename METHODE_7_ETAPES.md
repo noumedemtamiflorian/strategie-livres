@@ -1,6 +1,6 @@
-# 📘 Méthode Réutilisable en 7 Étapes (Écosystème des 9 Livres)
+# 📘 Méthode Réutilisable en 7 Étapes (Écosystème des 11 Livres)
 
-> **But de ce manuel :** Disposer d'un **Système d'Exploitation d'Entrepreneur** unique, rigoureux et applicable à **n'importe quelle idée de business**, sans jamais mélanger les concepts des 9 livres ni brûler les étapes.
+> **But de ce manuel :** Disposer d'un **Système d'Exploitation d'Entrepreneur** unique, rigoureux et applicable à **n'importe quelle idée de business**, sans jamais mélanger les concepts des 11 livres ni brûler les étapes.
 
 ---
 
@@ -13,6 +13,7 @@
    * **The Right It vs Lean Startup :** *The Right It* (Étape 3) prouve que le marché veut **acheter AVANT** de construire le produit ; *Lean Startup* (Étape 4) améliore le produit **APRÈS** validation de la demande via l'usage réel.
    * **Traffic Secrets vs 100M Leads :** *Traffic Secrets* donne la **stratégie d'audience** (*Dream 100*, trafic organique/payant vers une liste possédée) ; *100M Leads* donne l'**exécution opérationnelle et les chiffres** (*Lead Magnets*, *Core Four*, règle *More/Better/New*, ratio *LTGP:CAC*, puis *Lead Getters*).
    * **E-Myth (Parties I–II vs Partie III) :** Parties I–II + Ch. 12–13 posent la **posture initiale** (Étape 0) ; Partie III sert à **documenter les systèmes** une fois le modèle rentable (Étape 6).
+   * **Alex Myatt vs Great Leads vs The Architecture of Persuasion vs DotCom Secrets :** *Alex Myatt* fournit la **matière première et la clarté** (recherche *IVOC*, 5 niveaux de conscience, règle *RIOA*) ; *Great Leads* donne les **6 types d'accroches** selon le niveau de conscience du lecteur ; *The Architecture of Persuasion* structure l'**argumentaire complet d'une page/lettre de vente** (5 éléments essentiels) ; *DotCom Secrets* orchestre l'**architecture du tunnel** (enchaînement des pages, séquences emails, *Value Ladder*).
 5. **Cours + cas pratique détaillé étape par étape & validation transparente :** Avant d'engager une étape **et avant chaque nouveau concept, notion ou sous-atelier**, délivrer un mini-cours tiré des livres correspondants **et l'illustrer concrètement étape par étape en prenant notre projet actif comme cas pratique détaillé** (montrer le raisonnement exact qui fait passer de chaque principe théorique aux choix concrets, sans sauter directement à un tableau final) ; **le cours présente TOUTES les variantes du livre avec les exemples propres du livre, AVANT le cas pratique sur le projet** ; puis, avant toute validation d'un livrable ou d'un sous-atelier, résumer les décisions clés directement dans la discussion pour validation.
 6. **Synchronisation Git systématique (`git pull` en début de séance + `git push` après chaque avancée) :**
    * **En début de chaque séance (obligatoire avant de répondre ou reprendre) :** exécuter d'abord un `git pull` dans le dépôt `strategie-livres` pour récupérer les dernières avancées depuis GitHub (autres appareils), puis consulter `README.md`, `SUIVI_LECTURES.md`, le `JOURNAL_PROJET.md` et le livrable actif afin de faire un point exact sur où on en est.
@@ -61,6 +62,7 @@
 * **Livres mobilisés :**
   * [The Right It](./bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) — Parties I, II & III (*Hypothèse XYZ*, *Hypozooming*, les *8 Prétotypes*, *Skin-in-the-Game Caliper*, *TRI Meter* sur 3 à 5 expériences).
   * [Alex Myatt](./bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) — Règle *RIOA* et clarté des pages/messages de test.
+  * [Great Leads](./bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) — Appui léger uniquement : choisir le bon angle d'accroche (*Direct vs Indirect*) pour les messages/pages de test sans alourdir les prétotypes.
 * **Template à copier :** [`templates/03_JOURNAL_VALIDATION.md`](./templates/03_JOURNAL_VALIDATION.md)
 * **Critère de passage :** 3 à 5 expériences menées et notées sur le *TRI Meter* avec un verdict clair (**Go**, **Ajuster l'offre/angle**, ou **Stop / Changer de projet**).
 
@@ -72,6 +74,8 @@
   * [Lean Startup](./bibliotheque/Lean%20Startup%20Adoptez%20linnovation%20continue%20(Eric%20Ries).md) — *MVP*, boucle *Construire → Mesurer → Apprendre*, comptabilité de l'innovation, décider de *pivoter ou persévérer*.
   * [DotCom Secrets](./bibliotheque/DotCom_Secrets.md) — Sections 1 & 4 : **1 seul tunnel simple** pour vendre et livrer proprement.
   * [100M Leads](./bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) — Section III (#1 *Warm Outreach* ou canal le plus direct) pour décrocher et accompagner les 10–30 premiers clients.
+  * [Great Leads](./bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) — *Rule of One* et choix parmi les 6 types de *leads* pour ouvrir la première page de vente du MVP.
+  * [The Architecture of Persuasion](./bibliotheque/The%20Architecture%20of%20Persuasion%20How%20to%20Write%20Well-Constructed%20Sales%20Letters%20(Michael%20Masterson)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) — Ch. 1–6 : structurer la première page/lettre de vente complète autour des 5 éléments essentiels (*Teaser, Headline & Lead, Sales Argument, Close*).
 * **Template à copier :** [`templates/04_MVP_ET_TUNNEL.md`](./templates/04_MVP_ET_TUNNEL.md)
 * **Critère de passage :** Produit V1 livré, retours terrain intégrés, premiers clients ayant obtenu le résultat promis + premiers témoignages vérifiables.
 
@@ -84,6 +88,7 @@
   * [Traffic Secrets](./bibliotheque/Traffic_Secrets.md) — Sections 1–3 (*Dream 100* organique puis payant, conversion vers le trafic possédé).
   * [DotCom Secrets](./bibliotheque/DotCom_Secrets.md) — Sections 2–4 (*Attractive Character*, *Soap Opera Sequence*, *Daily Seinfeld*, nouvelles marches *Middle/Backend* de la *Value Ladder*).
   * [Alex Myatt](./bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) — Optimisation du copywriting sur pages, pubs et emails.
+  * [Great Leads](./bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) & [The Architecture of Persuasion](./bibliotheque/The%20Architecture%20of%20Persuasion%20How%20to%20Write%20Well-Constructed%20Sales%20Letters%20(Michael%20Masterson)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) — Décliner et tester de nouveaux angles d'accroches (pubs, emails, pages d'entrée) et optimiser la conversion des pages de vente.
 * **Template à copier :** [`templates/05_MACHINE_ACQUISITION.md`](./templates/05_MACHINE_ACQUISITION.md)
 * **Critère de passage :** Au moins 1 canal d'acquisition rentable et mesuré (**LTGP ≥ 3 × CAC**), liste email active avec séquences en place.
 

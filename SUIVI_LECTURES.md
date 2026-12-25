@@ -1,10 +1,10 @@
-# 📚 Suivi de Mes Lectures Actionnables (9 Livres)
+# 📚 Suivi de Mes Lectures Actionnables (11 Livres)
 
-> **Principe :** On ne lit pas les 9 livres d'un bloc. À chaque étape de [METHODE_7_ETAPES.md](./METHODE_7_ETAPES.md), on n'ouvre que les chapitres exacts nécessaires pour produire le livrable de l'étape.
+> **Principe :** On ne lit pas les 11 livres d'un bloc. À chaque étape de [METHODE_7_ETAPES.md](./METHODE_7_ETAPES.md), on n'ouvre que les chapitres exacts nécessaires pour produire le livrable de l'étape.
 
 ---
 
-## 🗺️ Carte des 9 Livres dans le Système
+## 🗺️ Carte des 11 Livres dans le Système
 
 | # | Livre (dans `./bibliotheque/`) | Étape(s) | Chapitres / Sections clés | Statut |
 | :---: | :--- | :--- | :--- | :--- |
@@ -17,6 +17,8 @@
 | **7** | [Traffic Secrets (Russell Brunson)](./bibliotheque/Traffic_Secrets.md) | **Étape 1** *(Dream 100)*<br>**Étape 5** *(Trafic)* | **Étape 1 :** Secrets #1–2<br>**Étape 5 :** Sections 1–3 *(Dream 100 organique/payant, trafic possédé)* | ✅ **Étape 1 validée** *(Dream 100 · Reprise en Étape 5)* |
 | **8** | [$100M Leads (Alex Hormozi)](./bibliotheque/100M%20Leads%20How%20to%20Get%20Strangers%20To%20Want%20To%20Buy%20Your%20Stuff%20(Alex%20Hormozi)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) | **Étapes 2, 4, 5 & 6** | **Étape 2 :** Sec. II *(Lead Magnets)*<br>**Étape 4–5 :** Sec. III *(Core Four, LTGP:CAC)*<br>**Étape 6 :** Sec. IV *(Lead Getters)* | ✅ **Étape 2 validée** *(Sec. II Lead Magnet · Reprise en Étapes 4–6)* |
 | **9** | [Built to Sell (John Warrillow)](./bibliotheque/Built%20to%20Sell%20Turn%20Your%20Business%20Into%20One%20You%20Can%20Sell%20(John%20Warrillow).md) | **Étape 0** *(Principe)*<br>**Étape 6** *(Actif)* | Standardiser une offre phare, méthode répétable, autonomie du fondateur | ⏸️ Principe en Étape 0 · Application complète en Étape 6 |
+| **10** | [Great Leads (Michael Masterson & John Forde)](./bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) | **Étapes 3 (léger), 4 & 5** *(Accroches / Leads)* | *Rule of One* (One Big Idea), *5 niveaux de conscience* (Direct vs Indirect), *6 types de leads* (Offer, Promise, Problem-Solution, Big Secret, Proclamation, Story) | 📖 Déjà lu · Appui léger en Étape 3, application complète en Étapes 4–5 |
+| **11** | [The Architecture of Persuasion (Michael Masterson)](./bibliotheque/The%20Architecture%20of%20Persuasion%20How%20to%20Write%20Well-Constructed%20Sales%20Letters%20(Michael%20Masterson)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) | **Étapes 4 & 5** *(Pages de vente)* | Ch. 1–6 : *5 éléments essentiels d'une lettre de vente* (*Envelope Teaser*, *Headline & Lead*, *Sales Argument*, *Close*, *House of Persuasion*) | 📖 Déjà lu · À ouvrir en Étape 4 (puis Étape 5) |
 
 ---
 
