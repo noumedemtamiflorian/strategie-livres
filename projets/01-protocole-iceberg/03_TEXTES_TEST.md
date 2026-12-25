@@ -115,15 +115,17 @@
 >
 > Et quand tu cherches une vraie solution, tu tombes presque toujours sur un livre de 250 pages que tu abandonnes à la page 40, ou sur un défi *« pompes de gratitude »* sur 28 jours qui devient vite lourd — jusqu'à te demander si c'est toi qui fais quelque chose de travers.
 >
-> **[3. ESPOIR + EXPLICATION — sans traîner dans le négatif]**
+> **[3. ESPOIR + EXPLICATION — retirer d'abord la croyance, puis présenter Ho'oponopono]**
 > Rassure-toi : tu ne fais pas mal. Ton cerveau sait simplement quand tu essaies de lui imposer une idée qu'il ne croit pas.
 >
-> La méthode Coué ne touche que les **10 % conscients** de ton esprit, alors que les **90 % cachés sous l'eau** — comme un iceberg — gardent le pied collé sur le frein. Forcer encore plus crée juste de la fatigue. Ce qui apaise vraiment, c'est d'abord de **repérer quelle contre-croyance précise freine chez toi**, puis de la nettoyer en douceur en 5 minutes calmes, sans rien lire et sans devoir *« y croire de force »*.
+> La méthode Coué ne touche que les **10 % conscients** de ton esprit, alors que les **90 % cachés sous l'eau** — comme un iceberg — gardent le pied collé sur le frein. Avant d'ajouter de nouvelles phrases positives par-dessus, **il faut d'abord retirer la contre-croyance qui bloque en dessous.**
+>
+> Pour faire ce nettoyage en douceur — sans lire un livre de 250 pages et sans devoir *« y croire de force »* — il existe une méthode de nettoyage intérieur très simple appelée **Ho'oponopono**, dont le rôle est justement d'effacer calmement les vieilles mémoires qui résistent. Adaptée en **audio court de 5 minutes**, tu écoutes simplement avec tes écouteurs.
 >
 > **[4. L'OFFRE GRATUITE — répond exactement à la promesse du titre]**
 > **Reçois gratuitement ton kit de départ en 1 clic :**
 > * **Le Scanner de l'Iceberg (PDF ultra-court de 2 pages) :** les **6 grandes contre-croyances d'argent**, avec des signes concrets de la vraie vie à cocher en **3 minutes** *(zéro théorie de surface)*.
-> * **L'Audio Reset gratuit `#0` (5 min) — *« La Peur du Manque & la Résistance aux Affirmations »* :** un protocole Ho'oponopono sobre et discret à écouter avec tes écouteurs *(même fatigué, même sceptique — zéro jargon mystique)*.
+> * **L'Audio Reset gratuit `#0` (5 min) — *« La Peur du Manque & la Résistance aux Affirmations »* :** ton premier audio de nettoyage Ho'oponopono, sobre et discret, à écouter avec tes écouteurs *(même fatigué, même sceptique — zéro jargon mystique)*.
 >
 > **[5. UNE SEULE ACTION (RIOA — 100 % « tu »)]**
 > **[ Bouton unique : Recevoir mon Scanner + l'Audio gratuit sur WhatsApp ]**
@@ -131,6 +133,77 @@
 
 ---
 
-## 3. Posts Facebook, Scripts Vidéos TikTok / Reels & Micro-pub
+## 3. Textes d'Acquisition pour nos 3 Expériences (3.3.C2 — *Great Leads* Ch. 6–9)
 
-⏳ *À valider juste après Page A.*
+### 3.1 Expérience n°1 : Les 2 Posts Groupes Facebook (`0 FCFA`) + Passerelle WhatsApp — ✅ Validée
+
+#### Post A — *Problem-Solution Lead* (*Great Leads*, Ch. 6 — Question « Oui ! »)
+
+> **[1. ACCROCHE AVANT « VOIR PLUS » — Question qui force le « Oui ! » + vécu IVOC]**
+> Est-ce que tu connais ce moment un peu gênant où tu répètes *« j'attire l'abondance »* ou *« l'argent vient facilement à moi »*… et où ton propre cerveau te répond tout bas : *« Arrête de te mentir, regarde la réalité »* ?
+>
+> **[2. EMPATHIE PROFONDE — montrer que tu comprends vraiment sa fatigue]**
+> Pendant longtemps, on finit par croire que si ça bloque sur l'argent, c'est qu'on ne répète pas assez fort ou qu'on manque de « foi ».
+> Alors on essaie d'en faire encore plus : un nouveau livre de 250 pages qu'on peine à finir après la page 40, un cahier de gratitude chaque soir, un défi de 28 jours qu'on abandonne en culpabilisant dès qu'on rate deux soirs…
+> Et au fond, ça fatigue plus que ça ne libère.
+>
+> **[3. L'ESPOIR + LE MÉCANISME — nommer le problème : « l'Effet Iceberg »]**
+> En réalité, tu ne fais rien de travers.
+> Les affirmations classiques travaillent sur les **10 % conscients** de ton esprit. Mais sous la surface, les **90 % cachés** — comme un iceberg — portent souvent une contre-croyance silencieuse qui garde le pied sur le frein :
+> * la peur du manque qui déclenche une boule au ventre devant les factures ;
+> * le réflexe du *« panier percé »* (dès qu'un surplus arrive, une panne ou une dépense imprévue le vide) ;
+> * ou cette vieille idée héritée qu'il faut forcément souffrir pour mériter son argent.
+>
+> Tant que tu ne repères pas **quelle contre-croyance précise** freine chez toi, forcer des phrases positives en surface crée juste une guerre dans ta tête.
+>
+> **[4. LA SOLUTION EXPLIQUÉE LOGIQUEMENT — d'abord retirer la croyance, puis présenter Ho'oponopono]**
+> Avant d'essayer d'ajouter de nouvelles pensées positives par-dessus, il y a une étape qu'on oublie presque toujours : **il faut d'abord retirer la contre-croyance qui bloque en dessous.** Sinon, c'est comme appuyer sur l'accélérateur sans jamais desserrer le frein à main.
+>
+> Et pour retirer ces blocages en douceur — sans lire un livre de 250 pages, sans défi de 28 jours et sans lutter contre ton mental — il existe une méthode de nettoyage intérieur très simple qui s'appelle **Ho'oponopono**. Contrairement aux affirmations classiques, elle ne t'oblige pas à « te convaincre de force » : elle sert justement à **effacer calmement les vieilles mémoires qui résistent**. Adaptée en **audio court de 5 minutes** avec des écouteurs, tu écoutes simplement, même si tu doutes encore.
+>
+> J'ai mis les **6 contre-croyances d'argent les plus fréquentes** sur une petite fiche PDF de **2 pages** (*Le Scanner de l'Iceberg*) avec **1 audio d'essai gratuit de 5 minutes** sur la peur du manque, pour que tu puisses déjà ressentir la différence par toi-même.
+>
+> **[5. UNE SEULE ACTION — 100 % respectueuse des admins Facebook]**
+> Je ne mets pas de lien ici pour respecter les règles du groupe : si tu veux recevoir la fiche + l'audio gratuitement, écris simplement **« SCANNER »** en commentaire *(ou envoie-moi un message privé)* et je te le partage avec plaisir.
+
+#### Post B — *Story Lead* personnel (*Great Leads*, Ch. 9)
+
+> **[1. ACCROCHE AVANT « VOIR PLUS » — Démarrer en plein conflit réel]**
+> Pendant des années, j'ai presque tout essayé en Loi d'Attraction : affirmations, visualisation, vision board, journal de gratitude, afformations, Ho'oponopono…
+> Et pourtant, sur un sujet précis — **l'argent** — j'avais l'impression de conduire avec le pied sur l'accélérateur **et** le frein à main serré en même temps.
+>
+> **[2. LE MUR — le lecteur s'identifie immédiatement]**
+> Tu connais peut-être cette sensation : tu comprends très bien la théorie, tu lis les livres, tu fais tes exercices sérieusement… mais dès qu'une opportunité financière ou une petite rentrée arrive, quelque chose en toi se crispe ou tout repart aussi vite que c'est venu.
+>
+> Le pire ? Quand tu cherches de l'aide, on te dit soit d'en faire encore plus *(des pages d'écriture chaque matin pendant 28 jours)*, soit on te vend du rêve avec de grandes promesses qui sonnent faux.
+>
+> **[3. LE DÉCLIC — d'abord retirer la croyance, puis Ho'oponopono expliqué simplement]**
+> Ce qui m'a vraiment débloqué après 11 ans de pratique et d'étude, c'est une logique toute simple : **l'esprit fonctionne comme un iceberg.**
+> Si tes **90 % immergés** associent l'argent au danger, à la culpabilité ou à la peur de trahir tes proches, tes **10 % conscients** peuvent répéter mille affirmations par jour… le frein reste serré.
+>
+> J'ai compris qu'il fallait arrêter de *rajouter* des pensées positives par-dessus, et commencer par **retirer la croyance qui freine en dessous**. Pour faire ce nettoyage sans lutte mentale ni livre de 250 pages, je me suis concentré sur une méthode très simple appelée **Ho'oponopono** — dont le rôle n'est pas de forcer ton cerveau, mais justement **d'effacer en douceur les blocages cachés**. Je l'ai adaptée en **audios courts et sobres de 5 minutes**, sans jargon mystique, à écouter tranquillement avec des écouteurs *(même fatigué, même sans y croire de force)*.
+>
+> **[4. LE FIL D'OR + CADEAU GRATUIT]**
+> Pour aider ceux qui vivent exactement ce blocage silencieux, j'ai résumé les **6 contre-croyances d'argent** que je retrouve le plus souvent sur une fiche toute simple de **2 pages**, accompagnée d'un **premier audio de 5 minutes** offert.
+>
+> **[5. UNE SEULE ACTION]**
+> Si tu as envie de jeter un œil aux 6 blocages et de tester l'audio tranquillement chez toi, écris simplement **« ICEBERG »** en commentaire *(ou écris-moi en privé)* et je te l'envoie gratuitement.
+
+#### Passerelle Commentaire (`0 pt`) → Message privé Messenger → Page A / WhatsApp (`10 pts`)
+
+* **Réponse publique sous son commentaire :**
+  > Merci [Prénom] ! Je viens de t'envoyer l'accès en message privé *(pense à vérifier tes invitations de messages si besoin)* 😊
+* **Message privé Messenger :**
+  > Salut [Prénom] ! Comme promis, voici le lien pour recevoir tout de suite ton Scanner (PDF 2 pages) + ton Audio Reset gratuit de 5 min sur WhatsApp *(ou par email si tu préfères)* : *[lien Page A]*. Dis-moi si tu te reconnais dans un des 6 blocages !
+
+---
+
+### 3.2 Expérience n°2 : Les 3 Scripts Vidéos TikTok / Reels / Shorts (`0 FCFA`)
+
+⏳ *En cours de validation.*
+
+---
+
+### 3.3 Expérience n°3 : La Micro-pub Facebook / Instagram (`10 000–15 000 FCFA`)
+
+⏳ *À valider après les vidéos.*
