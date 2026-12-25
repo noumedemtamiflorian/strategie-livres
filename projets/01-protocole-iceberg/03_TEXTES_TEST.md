@@ -120,7 +120,7 @@
 >
 > La méthode Coué ne touche que les **10 % conscients** de ton esprit, alors que les **90 % cachés sous l'eau** — comme un iceberg — gardent le pied collé sur le frein. Avant d'ajouter de nouvelles phrases positives par-dessus, **il faut d'abord retirer la contre-croyance qui bloque en dessous.**
 >
-> Pour faire ce nettoyage en douceur — sans lire un livre de 250 pages et sans devoir *« y croire de force »* — il existe une méthode de nettoyage intérieur très simple appelée **Ho'oponopono**, dont le rôle est justement d'effacer calmement les vieilles mémoires qui résistent. Adaptée en **audio court de 5 minutes**, tu écoutes simplement avec tes écouteurs.
+> Pour faire ce nettoyage en douceur — sans lire un livre de 250 pages et sans devoir *« y croire de force »* — il existe une méthode de nettoyage intérieur très simple appelée **Ho'oponopono**, dont le rôle est justement d'effacer calmement les vieilles mémoires qui résistent. Mise en format **audio court de 5 minutes**, tu écoutes simplement avec tes écouteurs.
 >
 > **[4. L'OFFRE GRATUITE — répond exactement à la promesse du titre]**
 > **Reçois gratuitement ton kit de départ en 1 clic :**
@@ -159,7 +159,7 @@
 > **[4. LA SOLUTION EXPLIQUÉE LOGIQUEMENT — d'abord retirer la croyance, puis présenter Ho'oponopono]**
 > Avant d'essayer d'ajouter de nouvelles pensées positives par-dessus, il y a une étape qu'on oublie presque toujours : **il faut d'abord retirer la contre-croyance qui bloque en dessous.** Sinon, c'est comme appuyer sur l'accélérateur sans jamais desserrer le frein à main.
 >
-> Et pour retirer ces blocages en douceur — sans lire un livre de 250 pages, sans défi de 28 jours et sans lutter contre ton mental — il existe une méthode de nettoyage intérieur très simple qui s'appelle **Ho'oponopono**. Contrairement aux affirmations classiques, elle ne t'oblige pas à « te convaincre de force » : elle sert justement à **effacer calmement les vieilles mémoires qui résistent**. Adaptée en **audio court de 5 minutes** avec des écouteurs, tu écoutes simplement, même si tu doutes encore.
+> Et pour retirer ces blocages en douceur — sans lire un livre de 250 pages, sans défi de 28 jours et sans lutter contre ton mental — il existe une méthode de nettoyage intérieur très simple qui s'appelle **Ho'oponopono**. Contrairement aux affirmations classiques, elle ne t'oblige pas à « te convaincre de force » : elle sert justement à **effacer calmement les vieilles mémoires qui résistent**. Mise en format **audio court de 5 minutes** avec des écouteurs, tu écoutes simplement, même si tu doutes encore.
 >
 > J'ai mis les **6 contre-croyances d'argent les plus fréquentes** sur une petite fiche PDF de **2 pages** (*Le Scanner de l'Iceberg*) avec **1 audio d'essai gratuit de 5 minutes** sur la peur du manque, pour que tu puisses déjà ressentir la différence par toi-même.
 >
@@ -181,7 +181,7 @@
 > Ce qui m'a vraiment débloqué après 11 ans de pratique et d'étude, c'est une logique toute simple : **l'esprit fonctionne comme un iceberg.**
 > Si tes **90 % immergés** associent l'argent au danger, à la culpabilité ou à la peur de trahir tes proches, tes **10 % conscients** peuvent répéter mille affirmations par jour… le frein reste serré.
 >
-> J'ai compris qu'il fallait arrêter de *rajouter* des pensées positives par-dessus, et commencer par **retirer la croyance qui freine en dessous**. Pour faire ce nettoyage sans lutte mentale ni livre de 250 pages, je me suis concentré sur une méthode très simple appelée **Ho'oponopono** — dont le rôle n'est pas de forcer ton cerveau, mais justement **d'effacer en douceur les blocages cachés**. Je l'ai adaptée en **audios courts et sobres de 5 minutes**, sans jargon mystique, à écouter tranquillement avec des écouteurs *(même fatigué, même sans y croire de force)*.
+> J'ai compris qu'il fallait arrêter de *rajouter* des pensées positives par-dessus, et commencer par **retirer la croyance qui freine en dessous**. Pour faire ce nettoyage sans lutte mentale ni livre de 250 pages, je me suis concentré sur une méthode très simple appelée **Ho'oponopono** — dont le rôle n'est pas de forcer ton cerveau, mais justement **d'effacer en douceur les blocages cachés**. Je ne l'ai pas inventée : je l'ai simplement mise en format **audios courts et sobres de 5 minutes**, sans jargon mystique, à écouter tranquillement avec des écouteurs *(même fatigué, même sans y croire de force)*.
 >
 > **[4. LE FIL D'OR + CADEAU GRATUIT]**
 > Pour aider ceux qui vivent exactement ce blocage silencieux, j'ai résumé les **6 contre-croyances d'argent** que je retrouve le plus souvent sur une fiche toute simple de **2 pages**, accompagnée d'un **premier audio de 5 minutes** offert.
@@ -198,9 +198,64 @@
 
 ---
 
-### 3.2 Expérience n°2 : Les 3 Scripts Vidéos TikTok / Reels / Shorts (`0 FCFA`)
+### 3.2 Expérience n°2 : Les 3 Scripts Vidéos TikTok / Reels / Shorts (`0 FCFA`) — ✅ Validée
 
-⏳ *En cours de validation.*
+#### Vidéo #1 — *Story Lead* (*Great Leads*, Ch. 9 · **Joe Vitale** · ~75–80 s)
+* **Mécanique du livre :** conflit réel marquant → paradoxe qui intrigue → déclic des contre-croyances → principe « retirer la croyance » + Ho'oponopono *(existant, posture humble)* → 1 seule action.
+* **Visuel simple (`0 FCFA`, sans visage) :** clips calmes libres de droits *(rue la nuit, puis carnet/bureau sobre, puis image discrète d'iceberg)* + gros sous-titres dynamiques bien lisibles.
+
+* **`0–8 s` — [Accroche : en plein conflit réel]**
+  * *Texte écran :* `Sans-abri à Dallas… puis star du film « Le Secret ».`
+  * *Voix off :* « À la fin des années 1970, un homme dormait dans les rues de Dallas, sans un sou en poche, avant de galérer pendant des années dans la pauvreté à Houston. Pourtant, quelques années plus tard, cet homme est devenu l'une des figures mondiales du film *Le Secret* et l'auteur de dizaines de best-sellers. »
+* **`8–25 s` — [Le nom + le paradoxe qui réveille l'attention]**
+  * *Texte écran :* `Son nom : Joe Vitale.`
+  * *Voix off :* « Son nom, c'est **Joe Vitale**. Et ce qu'il a fini par révéler après des années à enseigner la Loi d'Attraction a pris beaucoup de gens par surprise. Il a expliqué pourquoi tant de personnes répètent des affirmations d'argent chaque matin… sans voir le moindre changement concret dans leur vie. »
+* **`25–48 s` — [Le déclic : les « contre-intentions » / l'Effet Iceberg]**
+  * *Texte écran :* `Le « secret manquant » : les contre-croyances.`
+  * *Voix off :* « Joe Vitale appelle ça **les contre-intentions** — nos contre-croyances cachées. Il donne un exemple très parlant : si en surface tu répètes *« je veux attirer l'argent »*, mais qu'au fond de toi ton inconscient croit que l'argent corrompt, rend mauvais ou attire les problèmes… cette croyance cachée met automatiquement son **veto** à tout ce que tu affirmes. C'est exactement comme un iceberg : les **10 %** au-dessus de l'eau poussent vers l'avant, pendant que les **90 %** cachés dessous gardent le pied sur le frein. »
+* **`48–68 s` — [Retirer la croyance → Ho'oponopono (humble) → format audio 5 min]**
+  * *Texte écran :* `D'abord RETIRER le blocage → Ho'oponopono (Zéro Limite)`
+  * *Voix off :* « Donc avant de rajouter de nouvelles phrases positives par-dessus, il faut d'abord **retirer la croyance qui bloque en dessous**. Et c'est justement ce que Joe Vitale a popularisé dans son livre *Zéro Limite* après sa rencontre avec le Dr Hew Len : une méthode hawaïenne très simple appelée **Ho'oponopono**, qui existe depuis longtemps pour nettoyer et effacer ces vieilles mémoires sans forcer ton cerveau. Le seul souci aujourd'hui, c'est qu'entre les gros livres de 250 pages et les vidéos longues, presque personne ne sait comment pratiquer quand on manque de temps. Je n'ai pas inventé Ho'oponopono : je l'ai simplement mis en **audios courts de 5 minutes**, calmes et sobres, à écouter avec tes écouteurs. »
+* **`68–80 s` — [1 seule action RIOA]**
+  * *Texte écran :* `Lien en bio → Scanner 2 pages + Audio 5 min (Gratuit)`
+  * *Voix off :* « Pour t'aider à voir concrètement ce qui freine chez toi, j'ai résumé les **6 contre-croyances d'argent** les plus fréquentes sur une fiche gratuite de **2 pages** + **1 premier audio d'essai de 5 minutes**. Clique sur le lien en bio pour tout recevoir sur WhatsApp. »
+
+#### Vidéo #2 — *Big Secret Lead* (*« Le Sac de Velours »*, Ch. 7 · 1 problème : l'Effet Panier Percé · ~65–70 s)
+* **Mécanique du livre (les 4 règles du Ch. 7) :** secret intrigant + bénéfique dès les 1res secondes → scène ultra-concrète où le spectateur se reconnaît → dire **ce que ce N'EST PAS** → **ne PAS dévoiler la liste des 6 blocages dans la vidéo** *(révélation dans *Le Scanner* gratuit !)*.
+* **Visuel simple :** fond sombre épuré ou clip discret *(téléphone, facture, carnet)* + sous-titres contrastés.
+
+* **`0–6 s` — [Titre secret + bénéfice]**
+  * *Texte écran :* `Le « frein invisible » qui vide ton compte…`
+  * *Voix off :* « Il existe un mécanisme invisible qui vide ton compte presque chaque fois qu'une bonne rentrée d'argent arrive dans ta vie. »
+* **`6–24 s` — [Scène vivante du quotidien — empathie]**
+  * *Texte écran :* `Une prime arrive… et pile là, un imprévu tombe.`
+  * *Voix off :* « Observe bien si tu as déjà vécu ce scénario. Tu travailles dur, tu mets un peu de côté, ou tu reçois enfin une prime, un client ou un remboursement que tu attendais. Tu te dis : *« Enfin, je vais pouvoir respirer ce mois-ci. »* Et bizarrement, dans les jours qui suivent… la voiture ou la moto tombe en panne, le téléphone lâche, une facture imprévue ou un souci familial surgit — et pile la somme que tu venais de gagner disparaît. »
+* **`24–42 s` — [Ce que le secret N'EST PAS + indices sans tout révéler]**
+  * *Texte écran :* `Ni malchance… ni manque d'efforts.`
+  * *Voix off :* « On appelle souvent ça la poisse. Mais laisse-moi te dire ce que ce n'est **pas** : ce n'est pas un manque d'intelligence. Ce n'est pas un manque d'efforts. Et ce n'est pas parce que tu ne répètes pas assez d'affirmations positives devant ton miroir. En réalité, c'est l'une des **6 contre-croyances cachées** de ce que j'appelle *l'Effet Iceberg* : un programme silencieux qui ramène automatiquement ton argent au niveau auquel ton inconscient est « habitué ». »
+* **`42–56 s` — [Principe « retirer la croyance » sans révéler la liste]**
+  * *Texte écran :* `Tant qu'elle reste dessous, le frein reste serré.`
+  * *Voix off :* « Tant que tu ne repères pas cette croyance précise pour la **retirer en dessous** — au lieu d'essayer de la recouvrir avec des phrases positives — le même scénario recommence mois après mois. »
+* **`56–70 s` — [Révélation dans le cadeau — 1 seule action RIOA]**
+  * *Texte écran :* `Lien en bio → Les 6 blocages (2 pages) + Audio 5 min (Gratuit)`
+  * *Voix off :* « Impossible de détailler les 6 contre-croyances en une minute, alors je les ai résumées sur une fiche PDF toute simple de **2 pages**, avec **1 premier audio calme de 5 minutes** pour déjà tester le nettoyage en douceur. Clique sur le lien en bio pour les recevoir gratuitement sur WhatsApp. »
+
+#### Vidéo #3 — *Proclamation Lead* (*Great Leads*, Ch. 8 · 1 problème : résistance aux affirmations & fatigue des 250 pages · ~65–70 s)
+* **Mécanique du livre (les 4 règles du Ch. 8) :** proclamation contre-intuitive forte → justification logique vécue (IVOC) → pont logique en 3 temps *(retirer la croyance → Ho'oponopono existant expliqué simplement → format audio 5 min)* → 1 seule action.
+* **Visuel simple :** fond calme minimaliste / iceberg épuré + sous-titres nets.
+
+* **`0–6 s` — [Proclamation contre-intuitive]**
+  * *Texte écran :* `Répéter « j'attire l'abondance » peut BLOQUER ton argent.`
+  * *Voix off :* « Répéter *« j'attire l'abondance »* ou *« je suis riche »* devant ton miroir peut parfois bloquer encore plus ton argent. »
+* **`6–26 s` — [Justification logique immédiate — vécu IVOC]**
+  * *Texte écran :* `Ton cerveau sait quand tu lui mens.`
+  * *Voix off :* « Pourquoi ? Parce que ton cerveau n'est pas naïf : il sait très bien quand tu essaies de lui imposer une idée à laquelle il ne croit pas. Si tes **10 % conscients** récitent une phrase positive, mais que les **90 % cachés sous l'eau** portent une peur du manque ou la boule au ventre devant les fins de mois, tu crées juste une tension intérieure. Et quand tu cherches une vraie solution, on te propose un livre de 250 pages que tu abandonnes à la page 40, ou un défi de 28 jours impossible à tenir avec ton travail. »
+* **`26–50 s` — [Retirer la croyance → Ho'oponopono (humble, existant) → format 5 min]**
+  * *Texte écran :* `Ne recouvre pas le blocage : RETIRE-LE.`
+  * *Voix off :* « Avant d'ajouter des phrases positives par-dessus, il faut d'abord **retirer la contre-croyance qui résiste en dessous**. Pour ça, il existe une méthode hawaïenne très simple qui s'appelle **Ho'oponopono** — que beaucoup ont découverte grâce à Joe Vitale dans *Zéro Limite*. Contrairement aux affirmations classiques, elle ne te demande pas de te convaincre de force : elle sert justement à **nettoyer et effacer en douceur** les vieilles mémoires qui freinent. Je ne l'ai pas inventée : je l'ai simplement mise en format **audio court de 5 minutes**, sobre et discret, à écouter passivement avec tes écouteurs. »
+* **`50–65 s` — [Bénéfice concret + 1 seule action RIOA]**
+  * *Texte écran :* `Lien en bio → Scanner 2 pages + Audio #0 (Gratuit)`
+  * *Voix off :* « Si tu veux d'abord repérer quelle contre-croyance freine chez toi sur une fiche de **2 pages**, puis tester gratuitement le premier audio de **5 minutes** sur la peur du manque, clique sur le lien en bio pour tout recevoir sur WhatsApp. »
 
 ---
 
