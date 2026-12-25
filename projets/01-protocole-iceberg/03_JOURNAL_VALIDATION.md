@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA) + [`Great Leads`](../../bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (appui léger accroches Direct vs Indirect)  
-> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A–B ✅ · 3.3.C1 ✅ · 3.3.C2 Posts & Vidéos avec Great Leads)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.2 ✅ · Atelier 3.3 en cours (3.3.A–B ✅ · Page B Promise Lead Niveau 2 ✅ · Page A Problem-Solution en cours)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -57,10 +57,10 @@
   * *Ajustement 2 (page / prix) :* si ≥ 20 % prennent *Le Scanner* mais peu réservent à `6 000 FCFA` → clarifier la présentation des 5 audios ou tester un palier autour de `4 500 FCFA`.
   * *Renversement (Flip It — Plan B) :* si l'angle « argent » coince malgré 2 ajustements → basculer sur l'**Option B** (Paix intérieure & anti-angoisse en 5 min avec Ho'oponopono, même format audio court *Zéro Lecture*).
 
-### Architecture des messages de test (RIOA — Alex Myatt) — Validée en 3.3.C1 ✅
-* **Fiche RIOA :** **1 Lecteur** (francophone connaissant LOA/Ho'oponopono, bloqué sur l'argent, fatigué des longs livres/gourous) · **1 Idée** (les 90 % inconscients de l'Iceberg résistent aux affirmations ; des audios courts de 5 min nettoient ces contre-croyances sans lecture ni effort) · **1 Action par écran**.
-* **2 mini-pages séparées :** **Page A (Gratuite — Marche 0)** pour *Le Scanner de l'Iceberg* (PDF 2 pages + Audio `#0` 5 min) avec bouton principal **WhatsApp** *(+ lien discret Email)* ; **Page B (Payante — Marche 1)** pour *Le Protocole de l'Iceberg* à **`6 000 FCFA / 9 €`** *(30 premières commandes, 3 Bonus, Garantie 14 Jours — Zéro Blabla, Zéro Risque)* ouvrant l'écran honnête de la **Fausse Porte généreuse** (*« JE RÉSERVE »* sur WhatsApp/Email + PDF & Audio `#0` offerts).
-* **2 messages WhatsApp prêts :** livraison immédiate du *Scanner* (avec pont sobre vers Page B) + confirmation de réservation *« JE RÉSERVE »* (zéro paiement avant sortie + envoi immédiat du *Scanner* offert).
+### Architecture des messages de test (*Alex Myatt* RIOA + *Great Leads*) — En cours (3.3.C)
+* **Ton officiel validé :** **100 % tutoiement (« tu »)** · zéro promesse d'argent magique · 1 niveau de conscience + 1 seule action par écran.
+* **Page B (Public Niveau 2 — après écoute de l'Audio `#0` & lecture du *Scanner*) — Validée ✅ :** construite en ***Promise Lead* (*Great Leads* Ch. 5)** *(promesse originale & crédible règle Diehard + preuve vécue sur l'Audio `#0` + 5 audios + 3 Bonus + Garantie 14 Jours + raison honnête des 30 commandes + écran Fausse Porte « JE RÉSERVE »)* — texte complet dans [03_TEXTES_TEST.md](./03_TEXTES_TEST.md).
+* **Page A (Public Froid Niveaux 3–4 — *Problem-Solution Lead*, Ch. 6)** & **Posts Facebook / Scripts Vidéos / Micro-pub** : en cours de construction étape par étape.
 
 ---
 
