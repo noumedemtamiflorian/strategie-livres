@@ -259,6 +259,76 @@
 
 ---
 
-### 3.3 Expérience n°3 : La Micro-pub Facebook / Instagram (`10 000–15 000 FCFA`)
+### 3.3 Expérience n°3 : La Micro-pub Facebook / Instagram (`10 000–15 000 FCFA`) — ✅ Validée
 
-⏳ *À valider après les vidéos.*
+* **Règle anti-piège validée (*The Right It*, Ch. 7 + [`CHARTE_FONDATEUR.md`](../../CHARTE_FONDATEUR.md)) :**
+  * **Motion design léger & sobre (`0 FCFA`, 1 à 2 h max par vidéo) :** fond sombre épuré, iceberg animé, mots-clés nets, voix off calme et **gros sous-titres dès la 1re seconde** *(son coupé par défaut sur Facebook/Instagram)*. Zéro prestataire payant, zéro sur-production.
+  * **Recyclage zéro double travail :** la **Pub B** réutilise directement la **Vidéo #1 (Joe Vitale)** validée en `3.2` ; la **Pub A** peut aussi être publiée gratuitement en organique sur TikTok / Reels.
+  * **Option scientifique facultative (*YODA*) :** possibilité d'ajouter 1 simple image fixe de l'Iceberg *(5 min sur Canva)* dans la même campagne pour laisser les vraies données comparer vidéo motion design vs image fixe.
+
+#### Pub A — *Problem-Solution Lead* (*Great Leads*, Ch. 6 · Animation « Effet Iceberg »)
+
+* **Mini-storyboard Vidéo Motion Design léger (`45–50 s` · format `4:5` ou `9:16` · sous-titres obligatoires) :**
+  * **`0–5 s` — [Choc visuel immédiat]**
+    * *Animation :* un iceberg simple vu de côté ; en haut, une petite barre verte (`10 %` : *« J'attire l'abondance »*), puis la caméra plonge d'un coup sous l'eau sombre où apparaît une énorme masse rouge (`90 %` : *« Contre-croyances »*).
+    * *Voix off :* « Si répéter des affirmations d'argent te donne l'impression de te mentir… regarde ce qui se passe vraiment sous la surface. »
+  * **`5–18 s` — [Empathie vécue]**
+    * *Animation :* 3 étiquettes simples s'allument sur la partie sous l'eau (`Peur du manque` · `Panier percé` · `Culpabilité`), avec une icône de frein à main serré.
+    * *Voix off :* « Tes affirmations ne touchent que les **10 % conscients** de ton esprit. Mais si tes **90 % cachés** associent l'argent à la peur, au manque ou à la culpabilité, c'est comme conduire avec le frein à main serré : plus tu forces en surface, plus ton mental résiste. »
+  * **`18–36 s` — [Retirer la croyance → Ho'oponopono simple & humble → format 5 min]**
+    * *Animation :* le frein à main se desserre, l'eau sombre s'éclaircit doucement, puis apparaît une icône d'écouteurs avec `5 min`.
+    * *Voix off :* « Avant de rajouter de nouvelles phrases positives par-dessus, il faut d'abord **retirer la contre-croyance qui bloque en dessous**. Pour ça, il existe une méthode hawaïenne très simple appelée **Ho'oponopono**, qui sert justement à effacer ces vieilles mémoires sans forcer ton cerveau et sans lire un livre de 250 pages. Je ne l'ai pas inventée : je l'ai simplement mise en **audios courts de 5 minutes**, calmes et discrets, à écouter avec tes écouteurs. »
+  * **`36–50 s` — [Cadeau gratuit + 1 seule action]**
+    * *Animation :* aperçu propre du PDF 2 pages *Le Scanner de l'Iceberg* + badge *Audio `#0` (5 min)* + flèche vers le bas (`En savoir plus`).
+    * *Voix off :* « Pour repérer laquelle des **6 contre-croyances d'argent** freine chez toi, reçois gratuitement ma fiche de **2 pages** + **1 premier audio d'essai de 5 minutes** sur WhatsApp. Clique sur *En savoir plus* juste en dessous. »
+
+* **Texte principal Meta (au-dessus de la vidéo) :**
+  > Tu répètes *« j'attire l'abondance »*… et une petite voix te répond tout bas : *« C'est faux »* ?
+  >
+  > Le problème, ce n'est pas toi — c'est **« l'Effet Iceberg »**.
+  >
+  > Tes affirmations positives ne touchent que les **10 % conscients** de ton esprit. Pendant ce temps, les **90 % cachés sous l'eau** gardent souvent le pied sur le frein : peur du manque, réflexe du « panier percé », culpabilité ou peur de changer si tu gagnes plus.
+  >
+  > Avant d'ajouter de nouvelles phrases positives par-dessus, **il faut d'abord retirer la contre-croyance qui bloque en dessous.**
+  >
+  > Pour faire ce nettoyage calmement — sans livre de 250 pages et sans défi épuisant de 28 jours — il existe une méthode hawaïenne très simple appelée **Ho'oponopono**, dont le rôle est justement d'effacer en douceur ces vieilles résistances. Je ne l'ai pas inventée : je l'ai simplement mise en **audios courts de 5 minutes** à écouter tranquillement avec tes écouteurs *(même fatigué, même sceptique)*.
+  >
+  > 🎁 **Reçois gratuitement ton kit de départ en 1 clic :**
+  > ✅ **Le Scanner de l'Iceberg (PDF 2 pages)** : les 6 contre-croyances d'argent à repérer en 3 min.
+  > ✅ **L'Audio Reset gratuit `#0` (5 min)** : ton premier nettoyage calme sur la peur du manque.
+  >
+  > 👇 Clique sur **« En savoir plus »** pour tout recevoir tout de suite sur WhatsApp *(ou par email)*.
+
+* **Titre sous la vidéo (*Headline*) :** `Les 6 blocages d'argent de « l'Effet Iceberg » (PDF 2 pages + Audio 5 min gratuits)`
+* **Description :** `Envoi immédiat sur WhatsApp ou email · Zéro lecture · Zéro blabla.`
+* **Bouton Meta :** `En savoir plus` → envoie sur **Page A**.
+
+#### Pub B — *Story Lead* (*Great Leads*, Ch. 9 · Histoire **Joe Vitale**)
+
+* **Vidéo Motion Design léger (`70–80 s`) :** réutilisation directe de la **Vidéo #1 (Joe Vitale)** déjà validée en section `3.2` *(textes animés + schéma Iceberg `10 % / 90 %` + mot `VETO` + icône écouteurs `5 min`)* — remplacer uniquement la dernière phrase par : *« Clique sur En savoir plus juste en dessous pour tout recevoir sur WhatsApp. »*
+* **Texte principal Meta (au-dessus de la vidéo) :**
+  > Sans-abri à Dallas… puis l'une des figures du film *Le Secret* : ce que Joe Vitale a découvert sur nos blocages d'argent surprend presque tout le monde.
+  >
+  > Après des années à enseigner la Loi d'Attraction, Joe Vitale a expliqué pourquoi tant de personnes répètent des affirmations d'argent chaque matin sans voir de vrai changement.
+  >
+  > Il appelle ça **les contre-intentions** — nos contre-croyances cachées. Si tes **10 % conscients** veulent attirer l'abondance, mais que tes **90 % cachés** associent l'argent à la peur, au manque ou aux problèmes, cette partie cachée met son **veto**.
+  >
+  > Avant d'ajouter de nouvelles phrases positives par-dessus, il faut d'abord **retirer la croyance qui freine en dessous**. C'est exactement ce que Joe Vitale a popularisé dans *Zéro Limite* grâce au **Ho'oponopono** : une méthode hawaïenne très simple pour nettoyer ces vieilles mémoires sans forcer ton cerveau.
+  >
+  > Je ne l'ai pas inventée : je l'ai simplement mise en format **audio court de 5 minutes**, sobre et discret, pour ceux qui n'ont pas le temps de lire un livre de 250 pages.
+  >
+  > 🎁 **Teste par toi-même gratuitement :**
+  > ✅ **Le Scanner de l'Iceberg (PDF 2 pages)** : les 6 contre-croyances d'argent les plus fréquentes.
+  > ✅ **L'Audio Reset gratuit `#0` (5 min)** : pour ressentir la différence dès aujourd'hui.
+  >
+  > 👇 Clique sur **« En savoir plus »** pour tout recevoir sur WhatsApp *(ou par email)*.
+
+* **Titre sous la vidéo (*Headline*) :** `Ce que Joe Vitale a compris sur les blocages d'argent (Scanner + Audio gratuits)`
+* **Description :** `Reçois gratuitement la fiche 2 pages + l'audio 5 min sur WhatsApp ou email.`
+* **Bouton Meta :** `En savoir plus` → envoie sur **Page A**.
+
+#### Réglages simples & sécurité Meta Ads
+* **Ordre de lancement :** uniquement en **3e position**, après avoir observé les résultats gratuits des Groupes Facebook (Exp. #1) et des Vidéos courtes (Exp. #2).
+* **Budget & durée :** `10 000 à 15 000 FCFA` au total sur **3 à 5 jours** *(pour viser `100` à `200` visiteurs ciblés sur Page A)*.
+* **Ciblage :** public francophone intéressé par *Loi d'Attraction*, *Développement personnel*, *Rhonda Byrne / Le Secret*, *Joe Vitale*, *Ho'oponopono*.
+* **Sécurité anti-blocage Meta :** zéro promesse d'argent garanti ou rapide, et zéro ciblage personnel accusateur *(ne jamais écrire « tu es endetté » ; parler de « blocages d'argent » et « contre-croyances »)*.
