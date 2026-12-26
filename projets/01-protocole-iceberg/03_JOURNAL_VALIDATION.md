@@ -2,7 +2,7 @@
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
 > **Livres guides :** [`The Right It`](../../bibliotheque/The%20Right%20It%20(Alberto%20Savoia).md) (Parties I–III) + [`Alex Myatt`](../../bibliotheque/Les%20Fondamentaux%20de%20l'%C3%89criture%20Persuasive%20par%20Alex%20Myatt.md) (clarté du message / RIOA) + [`Great Leads`](../../bibliotheque/Great%20Leads%20The%20Six%20Easiest%20Ways%20to%20Start%20Any%20Sales%20Message%20(Michael%20Masterson,%20John%20Forde)%20(z-library.sk,%201lib.sk,%20z-lib.sk).md) (appui léger accroches Direct vs Indirect)  
-> **Statut :** 🟢 **En cours — Ateliers 3.1–3.3 ✅ · Reprise à l'Atelier 3.4 (Terrain & verdict)**  
+> **Statut :** 🟢 **En cours — Ateliers 3.1–3.3 ✅ · Atelier 3.4 en cours (Option 3 : 3.4.A Scanner 2 pages ✅ · 3.4.B Audio #0 en cours)**  
 > **Règle d'or :** Zéro opinion (*Thoughtland*), zéro donnée d'autrui (*OPD*) — uniquement **tes propres données (*YODA*)** avec du **Skin in the Game**, sur **3 à 5 expériences** minimum.
 
 ---
@@ -63,6 +63,7 @@
 * **Page A (Public Froid Niveaux 3–4 — arrivée Facebook / TikTok) — Validée ✅ :** construite en ***Problem-Solution Lead* (*Great Leads* Ch. 6 — Variante 5 « Effet Iceberg »)** *(empathie IVOC + mécanisme 10 % / 90 % + cadeau Scanner PDF 2 pages & Audio `#0` + bouton unique WhatsApp / lien discret Email)* — texte complet dans [03_TEXTES_TEST.md](./03_TEXTES_TEST.md).
 * **Règle logique clé retenue (tous canaux) :** toujours expliquer d'abord qu'il faut **retirer la contre-croyance qui bloque en dessous** avant d'introduire **Ho'oponopono** simplement et humblement comme une méthode hawaïenne existante (jamais « créée » ni « adaptée » par nous, simplement mise en format audio court de 5 min).
 * **3.3.C2 (1/3, 2/3 & 3/3) — Validées ✅ → Atelier 3.3 clôturé ✅ :** Exp. #1 (2 Posts FB + passerelle Messenger → WhatsApp), Exp. #2 (3 scripts vidéos 65–80 s) & Exp. #3 (Micro-pub Meta en vidéo motion design léger 1–2 h max : Pub A Effet Iceberg + Pub B Story Joe Vitale recyclée + option facultative test image YODA), enregistrées dans [03_TEXTES_TEST.md](./03_TEXTES_TEST.md).
+* **Atelier 3.4 (Option 3 — Mini-Bouchée avant tests terrain) :** **3.4.A Validée ✅** — texte complet du PDF 2 pages *Le Scanner de l'Iceberg* (18 cases + diagnostic) enregistré dans [03_SCANNER_ICEBERG.md](./03_SCANNER_ICEBERG.md) · **En cours :** 3.4.B (script complet Audio Reset gratuit `#0` de 5 min), puis 3.4.C (assemblage kit + mini-pages A/B & WhatsApp) et lancement terrain.
 
 ---
 

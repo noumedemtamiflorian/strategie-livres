@@ -18,7 +18,7 @@
 | :---: | :--- | :--- |
 | **Étape 1 — Marché, Client & Psychologie** | [01_DOSSIER_MARCHE.md](./01_DOSSIER_MARCHE.md) | ✅ **Validée le 28/11/2026** |
 | **Étape 2 — Conception de l'Offre sur papier** | [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) | ✅ **Validée le 23/12/2026** |
-| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(Ateliers 3.1–3.3 ✅ · Reprise à 3.4)* |
+| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(Ateliers 3.1–3.3 ✅ · 3.4.A Scanner ✅ · 3.4.B Audio #0 en cours)* |
 | **Étape 4 — MVP & 1er Tunnel** | [04_MVP_ET_TUNNEL.md](./04_MVP_ET_TUNNEL.md) | ⏳ À suivre |
 | **Étape 5 — Machine d'Acquisition** | [05_MACHINE_ACQUISITION.md](./05_MACHINE_ACQUISITION.md) | ⏳ À suivre |
 | **Étape 6 — Systèmes & Délégation** | [06_SYSTEMES_ET_DELEGATION.md](./06_SYSTEMES_ET_DELEGATION.md) | ⏳ À suivre |
@@ -28,5 +28,6 @@
 ## 📂 Ressources & Archives propres au Projet
 * [SYNTHESE_IVOC_OFFRE.md](./SYNTHESE_IVOC_OFFRE.md) — Synthèse IVOC Data (Loi d'Attraction 226 citations + Ho'oponopono) & Laboratoire de l'Offre
 * [03_TEXTES_TEST.md](./03_TEXTES_TEST.md) — Textes de test validés pour l'Étape 3 (Pages A/B, WhatsApp, posts, scripts vidéos et micro-pub Meta)
+* [03_SCANNER_ICEBERG.md](./03_SCANNER_ICEBERG.md) — Lead Magnet gratuit validé : PDF 2 pages « Le Scanner de l'Iceberg » (18 cases + diagnostic)
 * [JOURNAL_PROJET.md](./JOURNAL_PROJET.md) — Archive des réflexions, exercices et hypothèses passées
 * `./data/` — Classeurs Excel bruts (`IVOC DATA - LOA - FIRST OFFRE.xlsx` et `IVOC DATA HOPONOPONO.xlsx`)
