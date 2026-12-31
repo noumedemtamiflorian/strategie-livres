@@ -10,10 +10,10 @@
 ## 1. Page B — Public Niveau 2 (*Conscient du produit* — après *Le Scanner* + Audio `#0`) — ✅ Validée
 
 * **Méthode appliquée :** ***Promise Lead* (*Great Leads*, Ch. 5)** + **RIOA (*Alex Myatt*)**
-  * *Lecteur exact (R) :* une personne qui vient d'écouter l'Audio `#0` gratuit et de parcourir *Le Scanner* de 2 pages sur WhatsApp — elle trouve l'approche sérieuse mais hésite encore à franchir le pas payant (`6 000 FCFA / 9 €`).
+  * *Lecteur exact (R) :* une personne qui vient d'écouter l'Audio `#0` gratuit et de parcourir *Le Scanner* de 2 pages sur WhatsApp — elle trouve l'approche sérieuse mais hésite encore à franchir le pas payant (`6 000 FCFA`).
   * *Idée unique (I) :* l'Audio `#0` a apaisé la peur du manque ; pour faire tomber durablement le frein à main sur l'argent, il faut nettoyer les **5 autres racines** cochées dans *Le Scanner* — toujours en 5 minutes, sans lecture ni défi de 28 jours.
-  * *Offre (O) :* 5 audios de 5 min + audio d'accueil 2 min + accès mobile 1 clic + 3 Bonus (`15 000 FCFA / 22 €`) + Garantie 14 Jours — Zéro Blabla, Zéro Risque, au Tarif de Lancement de **`6 000 FCFA / 9 €`** *(30 premières commandes ou 7 jours)*.
-  * *Action unique (A) :* cliquer sur **« Commander le Pack Complet — 6 000 FCFA / 9 € »** *(qui ouvre l'écran honnête Fausse Porte « JE RÉSERVE »)*.
+  * *Offre (O) :* 5 audios de 5 min + audio d'accueil 2 min + accès mobile 1 clic + 3 Bonus (`15 000 FCFA`) + Garantie 14 Jours — Zéro Blabla, Zéro Risque, au Tarif de Lancement de **`6 000 FCFA`** *(30 premières commandes ou 7 jours)*.
+  * *Action unique (A) :* cliquer sur **« Commander le Pack Complet — 6 000 FCFA »** *(qui ouvre l'écran honnête Fausse Porte « JE RÉSERVE »)*.
 
 ### Texte complet de la Page B
 
@@ -45,17 +45,17 @@
 >   4. **« Il faut souffrir pour mériter son argent »** *(culpabilité face aux opportunités fluides)*
 >   5. **Peur que l'argent change qui tu es** *(crainte de perdre tes valeurs ou d'attirer jalousie et problèmes)*
 >
-> **[4. Les 3 Bonus qui font fondre le dernier doute — valeur `15 000 FCFA / 22 €`]**
-> * **La Carte de Tir de l'Iceberg (2 Min)** *(PDF recto-verso — valeur `5 000 FCFA / 7 €`)* : pour savoir en 2 minutes quel audio lancer en premier et quand passer au suivant.
-> * **Le Kit SOS « Reset Financier Immédiat » (5 Min)** *(Audio hors-ligne + image mémo 30 s — valeur `6 000 FCFA / 9 €`)* : à garder en favori sur ton téléphone pour couper la boule au ventre devant une grosse facture ou un devis.
-> * **L'Audio « Anti-Sabotage : Les 7 Signes d'un Vrai Déblocage » (4 Min)** *(valeur `4 000 FCFA / 6 €`)* : pour repérer les vrais changements concrets au lieu de te décourager s'il n'y a pas de miracle en 72 h.
+> **[4. Les 3 Bonus qui font fondre le dernier doute — valeur `15 000 FCFA`]**
+> * **La Carte de Tir de l'Iceberg (2 Min)** *(PDF recto-verso — valeur `5 000 FCFA`)* : pour savoir en 2 minutes quel audio lancer en premier et quand passer au suivant.
+> * **Le Kit SOS « Reset Financier Immédiat » (5 Min)** *(Audio hors-ligne + image mémo 30 s — valeur `6 000 FCFA`)* : à garder en favori sur ton téléphone pour couper la boule au ventre devant une grosse facture ou un devis.
+> * **L'Audio « Anti-Sabotage : Les 7 Signes d'un Vrai Déblocage » (4 Min)** *(valeur `4 000 FCFA`)* : pour repérer les vrais changements concrets au lieu de te décourager s'il n'y a pas de miracle en 72 h.
 >
 > **[5. Garantie sans risque + raison honnête du tarif + 1 seule action]**
-> **Garantie 14 Jours — Zéro Blabla, Zéro Risque :** teste tout tranquillement sur ton téléphone pendant 14 jours. Si tu trouves que ça reste en surface ou que tu ne ressens aucun apaisement concret, un simple message WhatsApp ou email suffit : je te rembourse à **100 % sous 48 h**, sans aucune question — et tu gardes même les fichiers.
+> **Garantie 14 Jours — Zéro Blabla, Zéro Risque :** teste tout tranquillement sur ton téléphone pendant 14 jours. Si tu trouves que ça reste en surface ou que tu ne ressens aucun apaisement concret, un simple message WhatsApp suffit : je te rembourse à **100 % sous 48 h (Mobile Money)**, sans aucune question — et tu gardes même les fichiers.
 >
-> **Pourquoi `6 000 FCFA / 9 €` aujourd'hui ?** C'est la 1re édition du pack : le Tarif de Lancement est volontairement réduit (au lieu de `12 500 FCFA / 19 €`) et réservé aux **30 premières commandes** *(ou pendant 7 jours)*, avec toutes les futures mises à jour V2 offertes.
+> **Pourquoi `6 000 FCFA` aujourd'hui ?** C'est la 1re édition du pack : le Tarif de Lancement est volontairement réduit (au lieu de `12 500 FCFA`) et réservé aux **30 premières commandes** *(ou pendant 7 jours)*, avec toutes les futures mises à jour V2 offertes.
 >
-> **[ Bouton unique : Commander le Pack Complet — 6 000 FCFA / 9 € ]**
+> **[ Bouton unique : Commander le Pack Complet — 6 000 FCFA ]**
 
 ### Écran honnête — Fausse Porte généreuse *(Mode A, au clic sur Commander)*
 
@@ -63,14 +63,13 @@
 >
 > La 1re édition complète du *Protocole de l'Iceberg* est en cours de finalisation et sort dans quelques jours.
 >
-> Pour bloquer dès maintenant ta place parmi les **30 premières commandes au Tarif de Lancement (`6 000 FCFA / 9 €`)**, envoie-moi simplement **JE RÉSERVE** sur WhatsApp *(ou laisse ton email juste en dessous)*.
+> Pour bloquer dès maintenant ta place parmi les **30 premières commandes au Tarif de Lancement (`6 000 FCFA` au lieu de `12 500 FCFA`)**, envoie-moi simplement **JE RÉSERVE** sur WhatsApp.
 >
 > En attendant la sortie, je t'envoie **tout de suite gratuitement** :
 > * **Le Scanner de l'Iceberg (PDF 2 pages)**
 > * **L'Audio Reset `#0` de 5 minutes** pour déjà tester la méthode sur ton téléphone !
 >
 > **[ Bouton : Envoyer « JE RÉSERVE » sur WhatsApp ]**
-> *(Tu préfères réserver par email ? Laisse ton adresse ici.)*
 
 ### Les 2 Messages WhatsApp *(100 % « tu »)*
 
@@ -80,11 +79,11 @@
 >
 > Un seul conseil : mets tes écouteurs 5 min quand tu as un moment calme — même fatigué ou un peu sceptique, tu n'as rien à forcer ni à répéter à voix haute.
 >
-> Quand tu auras parcouru les 2 pages, dis-moi si tu t'es reconnu dans un des blocages ! Et si jamais tu veux découvrir le pack complet des 5 autres audios (au Tarif de Lancement de `6 000 FCFA / 9 €` pour les 30 premières commandes), je te laisse la présentation ici : *[lien Page B]*.
+> Quand tu auras parcouru les 2 pages, dis-moi si tu t'es reconnu dans un des blocages ! Et si jamais tu veux découvrir le pack complet des 5 autres audios (au Tarif de Lancement de `6 000 FCFA` pour les 30 premières commandes), je te laisse la présentation ici : `https://noumedemtamiflorian.github.io/protocole-iceberg/pack.html?src=wa`.
 
 **Message 2 — Confirmation de réservation *« JE RÉSERVE »* :**
 > Salut ! Merci pour ta confiance 🙏
-> C'est noté : ta place est bien réservée parmi les **30 premières commandes au Tarif de Lancement (`6 000 FCFA / 9 €`)**. Tu n'as rien à payer aujourd'hui — je te préviendrai directement ici dès que le pack est prêt dans quelques jours.
+> C'est noté : ta place est bien réservée parmi les **30 premières commandes au Tarif de Lancement (`6 000 FCFA`)**. Tu n'as rien à payer aujourd'hui — je te préviendrai directement ici dès que le pack est prêt dans quelques jours.
 >
 > En attendant, voici tout de suite **Le Scanner de l'Iceberg (PDF 2 pages) + l'Audio Reset `#0` de 5 min** offerts pour que tu puisses déjà tester tranquillement : *[fichiers / liens]*.
 >
@@ -97,8 +96,8 @@
 * **Méthode appliquée :** ***Problem-Solution Lead* (*Great Leads*, Ch. 6 — Variante 5 *Instruction / Nommer le problème*)** + **RIOA (*Alex Myatt*)**
   * *Lecteur exact (R) :* un inconnu francophone (Niveau 3–4) qui connaît la Loi d'Attraction / les affirmations, sent que ça bloque sur l'argent, manque de temps et se méfie des « vendeurs de rêve ».
   * *Idée unique (I) :* si tes affirmations d'argent sonnent faux, ce sont tes 90 % cachés (*« l'Effet Iceberg »*) qui freinent — repère en 3 min quelle contre-croyance te bloque et teste un nettoyage sobre de 5 min.
-  * *Offre (O) :* ton WhatsApp *(ou email)* contre **Le Scanner de l'Iceberg (PDF 2 pages des 6 blocages)** + **l'Audio Reset gratuit `#0` (5 min)**.
-  * *Action unique (A) :* un seul bouton *(recevoir gratuitement sur WhatsApp, avec un petit lien discret par email)*.
+  * *Offre (O) :* ton message WhatsApp contre **Le Scanner de l'Iceberg (PDF 2 pages des 6 blocages)** + **l'Audio Reset gratuit `#0` (5 min)**.
+  * *Action unique (A) :* un seul bouton *(recevoir gratuitement sur WhatsApp)*.
 * **4 variantes de titres gardées en réserve *(tests / ajustements Étape 3–5)* :**
   * *Variante 1 (Si ceci, alors cela) :* « Si tes affirmations d'argent sonnent faux dans ta tête, voici comment repérer et apaiser le vrai blocage en 5 minutes. »
   * *Variante 2 (Inversion) :* « Profite enfin de la Loi d'Attraction sur l'argent — sans te forcer à réciter des phrases auxquelles ton cerveau ne croit pas. »
@@ -129,7 +128,7 @@
 >
 > **[5. UNE SEULE ACTION (RIOA — 100 % « tu »)]**
 > **[ Bouton unique : Recevoir mon Scanner + l'Audio gratuit sur WhatsApp ]**
-> *(Tu préfères le recevoir par email ? Clique ici — envoi immédiat, 100 % gratuit.)*
+> *(Envoi immédiat sur WhatsApp · 100 % gratuit · Zéro spam.)*
 
 ---
 
@@ -194,7 +193,7 @@
 * **Réponse publique sous son commentaire :**
   > Merci [Prénom] ! Je viens de t'envoyer l'accès en message privé *(pense à vérifier tes invitations de messages si besoin)* 😊
 * **Message privé Messenger :**
-  > Salut [Prénom] ! Comme promis, voici le lien pour recevoir tout de suite ton Scanner (PDF 2 pages) + ton Audio Reset gratuit de 5 min sur WhatsApp *(ou par email si tu préfères)* : *[lien Page A]*. Dis-moi si tu te reconnais dans un des 6 blocages !
+  > Salut [Prénom] ! Comme promis, voici le lien pour recevoir tout de suite ton Scanner (PDF 2 pages) + ton Audio Reset gratuit de 5 min sur WhatsApp : `https://noumedemtamiflorian.github.io/protocole-iceberg/?src=fb`. Dis-moi si tu te reconnais dans un des 6 blocages !
 
 ---
 
@@ -297,10 +296,10 @@
   > ✅ **Le Scanner de l'Iceberg (PDF 2 pages)** : les 6 contre-croyances d'argent à repérer en 3 min.
   > ✅ **L'Audio Reset gratuit `#0` (5 min)** : ton premier nettoyage calme sur la peur du manque.
   >
-  > 👇 Clique sur **« En savoir plus »** pour tout recevoir tout de suite sur WhatsApp *(ou par email)*.
+  > 👇 Clique sur **« En savoir plus »** pour tout recevoir tout de suite sur WhatsApp.
 
 * **Titre sous la vidéo (*Headline*) :** `Les 6 blocages d'argent de « l'Effet Iceberg » (PDF 2 pages + Audio 5 min gratuits)`
-* **Description :** `Envoi immédiat sur WhatsApp ou email · Zéro lecture · Zéro blabla.`
+* **Description :** `Envoi immédiat sur WhatsApp · Zéro lecture · Zéro blabla.`
 * **Bouton Meta :** `En savoir plus` → envoie sur **Page A**.
 
 #### Pub B — *Story Lead* (*Great Leads*, Ch. 9 · Histoire **Joe Vitale**)
@@ -321,10 +320,10 @@
   > ✅ **Le Scanner de l'Iceberg (PDF 2 pages)** : les 6 contre-croyances d'argent les plus fréquentes.
   > ✅ **L'Audio Reset gratuit `#0` (5 min)** : pour ressentir la différence dès aujourd'hui.
   >
-  > 👇 Clique sur **« En savoir plus »** pour tout recevoir sur WhatsApp *(ou par email)*.
+  > 👇 Clique sur **« En savoir plus »** pour tout recevoir sur WhatsApp.
 
 * **Titre sous la vidéo (*Headline*) :** `Ce que Joe Vitale a compris sur les blocages d'argent (Scanner + Audio gratuits)`
-* **Description :** `Reçois gratuitement la fiche 2 pages + l'audio 5 min sur WhatsApp ou email.`
+* **Description :** `Reçois gratuitement la fiche 2 pages + l'audio 5 min sur WhatsApp.`
 * **Bouton Meta :** `En savoir plus` → envoie sur **Page A**.
 
 #### Réglages simples & sécurité Meta Ads

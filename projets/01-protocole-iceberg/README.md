@@ -18,7 +18,7 @@
 | :---: | :--- | :--- |
 | **Étape 1 — Marché, Client & Psychologie** | [01_DOSSIER_MARCHE.md](./01_DOSSIER_MARCHE.md) | ✅ **Validée le 28/11/2026** |
 | **Étape 2 — Conception de l'Offre sur papier** | [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) | ✅ **Validée le 23/12/2026** |
-| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(Ateliers 3.1–3.3 ✅ · 3.4.A–B ✅ · Reprise à 3.4.C Assemblage & tests)* |
+| **Étape 3 — Validation avant construction** | [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) | 🟢 **En cours** *(Ateliers 3.1–3.3 ✅ · Kit 3.4.A–C ✅ · Prêt pour déploiement & tests terrain)* |
 | **Étape 4 — MVP & 1er Tunnel** | [04_MVP_ET_TUNNEL.md](./04_MVP_ET_TUNNEL.md) | ⏳ À suivre |
 | **Étape 5 — Machine d'Acquisition** | [05_MACHINE_ACQUISITION.md](./05_MACHINE_ACQUISITION.md) | ⏳ À suivre |
 | **Étape 6 — Systèmes & Délégation** | [06_SYSTEMES_ET_DELEGATION.md](./06_SYSTEMES_ET_DELEGATION.md) | ⏳ À suivre |
@@ -30,5 +30,6 @@
 * [03_TEXTES_TEST.md](./03_TEXTES_TEST.md) — Textes de test validés pour l'Étape 3 (Pages A/B, WhatsApp, posts, scripts vidéos et micro-pub Meta)
 * [03_SCANNER_ICEBERG.md](./03_SCANNER_ICEBERG.md) — Lead Magnet gratuit validé : PDF 2 pages « Le Scanner de l'Iceberg » (18 cases + diagnostic)
 * [03_AUDIO_0_SCRIPT.md](./03_AUDIO_0_SCRIPT.md) — Script complet Audio Reset gratuit #0 (5 min) prêt à copier-coller pour Gemini 3.8 TTS
+* [site-test/](./site-test/) — Mini-site GitHub Pages (Page A, Page B + Fausse Porte, liens WhatsApp auto-tracés) & PDF final [Le_Scanner_de_l_Iceberg.pdf](./site-test/Le_Scanner_de_l_Iceberg.pdf)
 * [JOURNAL_PROJET.md](./JOURNAL_PROJET.md) — Archive des réflexions, exercices et hypothèses passées
 * `./data/` — Classeurs Excel bruts (`IVOC DATA - LOA - FIRST OFFRE.xlsx` et `IVOC DATA HOPONOPONO.xlsx`)

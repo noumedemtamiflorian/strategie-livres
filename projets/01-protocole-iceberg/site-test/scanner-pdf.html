@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Le Scanner de l'Iceberg — PDF 2 pages</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #334155;
+      background: #ffffff;
+      font-size: 9.6pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .pdf-page {
+      width: 100%;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .pdf-page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* Header Page 1 */
+    .doc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #0f172a;
+      margin-bottom: 12px;
+    }
+
+    .doc-header-text {
+      flex: 1;
+    }
+
+    .doc-kicker {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #0284c7;
+      margin: 0 0 4px;
+    }
+
+    h1 {
+      margin: 0 0 5px;
+      font-size: 19pt;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: #0f172a;
+      font-weight: 800;
+    }
+
+    .doc-sub {
+      margin: 0;
+      font-size: 10pt;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .doc-meta {
+      margin: 3px 0 0;
+      font-size: 7.8pt;
+      color: #64748b;
+    }
+
+    .mini-iceberg {
+      width: 126px;
+      flex-shrink: 0;
+    }
+
+    /* Intro box */
+    .intro-box {
+      background: #f0f7fb;
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 10px 13px;
+      margin-bottom: 12px;
+    }
+
+    .intro-box h2 {
+      margin: 0 0 4px;
+      font-size: 10pt;
+      color: #0c4a6e;
+      font-weight: 800;
+    }
+
+    .intro-box p {
+      margin: 0 0 5px;
+      font-size: 8.85pt;
+      line-height: 1.4;
+      color: #1e293b;
+    }
+
+    .intro-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .how-bar {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 7px;
+      padding: 7px 12px;
+      font-size: 8.4pt;
+      line-height: 1.38;
+      margin-bottom: 12px;
+    }
+
+    .how-bar strong {
+      color: #7dd3fc;
+    }
+
+    /* Page 2 running header */
+    .page2-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 7px;
+      margin-bottom: 12px;
+      border-bottom: 1.5px solid #cbd5e1;
+      font-size: 8pt;
+      color: #64748b;
+    }
+
+    .page2-header strong {
+      color: #0f172a;
+      font-size: 8.5pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* Belief cards */
+    .block {
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 11px 13px;
+      margin-bottom: 11px;
+      background: #ffffff;
+    }
+
+    .block-featured {
+      border-color: #0284c7;
+      background: #f8fcff;
+    }
+
+    .block-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .block-title {
+      margin: 0;
+      font-size: 10.6pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+
+    .block-num {
+      display: inline-block;
+      background: #0c4a6e;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: 1px;
+    }
+
+    .tag-free {
+      font-size: 7pt;
+      font-weight: 800;
+      color: #0c4a6e;
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      padding: 2px 7px;
+      border-radius: 99px;
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .voice {
+      margin: 0 0 7px;
+      font-size: 8.6pt;
+      font-style: italic;
+      color: #475569;
+    }
+
+    .checks {
+      list-style: none;
+      margin: 0 0 7px;
+      padding: 0;
+    }
+
+    .checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4.5px;
+      font-size: 8.9pt;
+      line-height: 1.36;
+      color: #1e293b;
+    }
+
+    .box {
+      width: 11px;
+      height: 11px;
+      min-width: 11px;
+      border: 1.4px solid #0f172a;
+      border-radius: 2.5px;
+      margin-top: 2px;
+      background: #ffffff;
+    }
+
+    .under {
+      margin: 0;
+      padding-top: 6px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 8.35pt;
+      line-height: 1.36;
+      color: #334155;
+    }
+
+    .under strong {
+      color: #0c4a6e;
+    }
+
+    /* Score box */
+    .score-box {
+      border: 1.5px solid #0f172a;
+      border-radius: 9px;
+      padding: 10px 13px;
+      margin: 12px 0 11px;
+      background: #f8fafc;
+    }
+
+    .score-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .score-head h2 {
+      margin: 0;
+      font-size: 10.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .score-pill {
+      font-size: 8.5pt;
+      font-weight: 800;
+      color: #0f172a;
+      background: #ffffff;
+      border: 1.4px solid #0f172a;
+      border-radius: 5px;
+      padding: 2px 10px;
+    }
+
+    .score-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .score-list li {
+      font-size: 8.65pt;
+      line-height: 1.38;
+      margin-bottom: 4px;
+      color: #1e293b;
+    }
+
+    .score-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .score-list strong {
+      color: #0c4a6e;
+    }
+
+    /* Next step box */
+    .next-box {
+      background: #f0f7fb;
+      border: 1px solid #bae6fd;
+      border-radius: 9px;
+      padding: 11px 14px;
+    }
+
+    .next-box h2 {
+      margin: 0 0 6px;
+      font-size: 10pt;
+      font-weight: 800;
+      color: #0c4a6e;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .next-box p {
+      margin: 0 0 6px;
+      font-size: 8.65pt;
+      line-height: 1.4;
+      color: #1e293b;
+    }
+
+    .cta-pdf {
+      display: inline-block;
+      margin: 4px 0 6px;
+      padding: 7px 14px;
+      background: #0c4a6e;
+      color: #ffffff;
+      font-size: 8.7pt;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .cta-url {
+      display: block;
+      font-size: 7.4pt;
+      color: #0284c7;
+      text-decoration: none;
+      margin-bottom: 5px;
+      word-break: break-all;
+    }
+
+    .honesty-foot {
+      margin: 5px 0 0;
+      font-size: 7.8pt;
+      font-style: italic;
+      color: #475569;
+      line-height: 1.35;
+    }
+
+    .doc-footer {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 7.5pt;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 (RECTO) -->
+  <section class="pdf-page">
+    <header class="doc-header">
+      <div class="doc-header-text">
+        <p class="doc-kicker">Le Protocole de l'Iceberg · Auto-diagnostic</p>
+        <h1>LE SCANNER DE L'ICEBERG</h1>
+        <p class="doc-sub">Repère en 3 minutes les contre-croyances invisibles qui bloquent ton argent</p>
+        <p class="doc-meta">Outil rapide · 2 pages · Zéro blabla · 18 scènes concrètes à cocher</p>
+      </div>
+      <svg class="mini-iceberg" viewBox="0 0 130 88" role="img" aria-label="Iceberg 10 pourcent au-dessus et 90 pourcent en dessous">
+        <rect x="0" y="0" width="130" height="32" rx="6" fill="#e0f2fe"></rect>
+        <rect x="0" y="31" width="130" height="57" rx="0" fill="#0c4a6e"></rect>
+        <rect x="0" y="80" width="130" height="8" rx="6" fill="#0c4a6e"></rect>
+        <polygon points="44,6 60,31 28,31" fill="#ffffff"></polygon>
+        <polygon points="24,33 65,33 74,52 63,75 34,78 18,54" fill="#7dd3fc" fill-opacity="0.38"></polygon>
+        <line x1="0" y1="32" x2="130" y2="32" stroke="#7dd3fc" stroke-width="1.3"></line>
+        <text x="72" y="21" font-family="sans-serif" font-size="9" font-weight="800" fill="#0c4a6e">10 %</text>
+        <text x="72" y="29" font-family="sans-serif" font-size="6.2" font-weight="600" fill="#334155">conscient</text>
+        <text x="78" y="57" font-family="sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">90 %</text>
+        <text x="78" y="67" font-family="sans-serif" font-size="6.5" font-weight="600" fill="#bae6fd">cachés</text>
+      </svg>
+    </header>
+
+    <div class="intro-box">
+      <h2>Pourquoi tes affirmations d'argent sonnent faux (lu en 45 secondes)</h2>
+      <p>Si tu as déjà répété <em>«&nbsp;j'attire l'abondance&nbsp;»</em> pendant qu'une petite voix te répondait <em>«&nbsp;c'est faux&nbsp;»</em>, rassure-toi&nbsp;: <strong>tu ne fais rien de travers.</strong></p>
+      <p>Ton esprit fonctionne comme un <strong>iceberg</strong>&nbsp;: les <strong>10&nbsp;% au-dessus de l'eau</strong> <em>(ton esprit conscient)</em> veulent gagner plus, respirer et saisir des opportunités. Les <strong>90&nbsp;% cachés sous l'eau</strong> <em>(tes mémoires et contre-croyances)</em> gardent souvent le pied collé sur le frein à main par peur, loyauté ou culpabilité.</p>
+      <p>Répéter des phrases positives en surface sans desserrer ce frein crée juste une guerre dans ta tête. <strong>Avant d'ajouter de nouvelles pensées positives par-dessus, il faut d'abord repérer et retirer la contre-croyance qui bloque en dessous.</strong></p>
+    </div>
+
+    <div class="how-bar">
+      <strong>Mode d'emploi (3 minutes chrono)&nbsp;:</strong> lis les 6 blocages et coche chaque scène déjà vécue ces 12 derniers mois. Sois 100&nbsp;% franc avec toi-même&nbsp;: personne d'autre ne lit cette fiche.
+    </div>
+
+    <div class="block block-featured">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#0</span>La Peur du Manque &amp; la Résistance aux Affirmations</h3>
+        <span class="tag-free">Ciblé par l'Audio #0 gratuit</span>
+      </div>
+      <p class="voice">La petite voix cachée : « Et si ça ne suffit pas ce mois-ci ? Arrête de te mentir, regarde la réalité. »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Quand tu récites une affirmation d'argent, ton propre cerveau te contredit tout bas ou tu te sens mal à l'aise.</span></li>
+        <li><span class="box"></span><span>Tu ressens une boule au ventre avant d'ouvrir une facture, de regarder ton solde ou à l'approche de la fin du mois.</span></li>
+        <li><span class="box"></span><span>Même quand ça va à peu près, une partie de toi reste tendue en attendant le prochain coup dur.</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> tant que ton corps est en alarme « manque », forcer la gratitude déclenche un bras de fer intérieur.</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#1</span>Le Syndrome de l'Imposteur</h3>
+      </div>
+      <p class="voice">La petite voix cachée : « Je ne mérite pas de gagner autant… qui suis-je pour demander ce prix ? »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Tu hésites à annoncer tes vrais tarifs, tu baisses ton prix trop vite, ou tu n'oses pas demander une augmentation.</span></li>
+        <li><span class="box"></span><span>Quand une belle rentrée arrive, tu minimises aussitôt <em>(«&nbsp;j'ai juste eu de la chance&nbsp;»)</em> au lieu de te sentir légitime.</span></li>
+        <li><span class="box"></span><span>Tu as l'impression que ceux qui réussissent financièrement ont quelque chose de spécial que toi tu n'as pas.</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> tu freines inconsciemment toute opportunité qui dépasse le plafond que tu crois « mériter ».</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#2</span>La Loyauté Familiale &amp; le Poids de l'Entourage</h3>
+      </div>
+      <p class="voice">La petite voix cachée : « Si je réussis vraiment, je trahis les miens ou je vais créer un fossé avec eux. »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Autour de toi <em>(famille, conjoint, collègues)</em>, on répète souvent <em>«&nbsp;c'est la crise&nbsp;»</em>, <em>«&nbsp;l'argent rend mauvais&nbsp;»</em> ou <em>«&nbsp;ce n'est pas pour nous&nbsp;»</em>.</span></li>
+        <li><span class="box"></span><span>Tu ressens une petite gêne à l'idée de gagner nettement plus que tes parents ou tes proches.</span></li>
+        <li><span class="box"></span><span>Après une discussion négative sur l'argent avec un proche, ton élan retombe presque aussitôt.</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> pour rester « fidèle » aux tiens sans être rejeté, ton inconscient te garde au même niveau qu'eux.</p>
+    </div>
+
+    <p class="doc-footer">Page 1 / 2 · Passe à la page suivante pour les blocages #3 à #5 et ton score sur 18 →</p>
+  </section>
+
+  <!-- PAGE 2 (VERSO) -->
+  <section class="pdf-page">
+    <div class="page2-header">
+      <strong>Le Scanner de l'Iceberg</strong>
+      <span>Suite du diagnostic — Blocages #3 à #5 &amp; résultat</span>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#3</span>L'Auto-Sabotage &amp; l'Effet « Panier Percé »</h3>
+      </div>
+      <p class="voice">La petite voix cachée : « Dès que j'ai un surplus, il faut vite redescendre à mon niveau habituel. »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Presque chaque fois qu'une prime, un bon client ou un remboursement arrive, une panne <em>(téléphone, moto, voiture)</em> ou une urgence tombe et le vide.</span></li>
+        <li><span class="box"></span><span>Tu arrives à faire rentrer de l'argent, mais tu retombes curieusement toujours autour du même plafond en fin de mois.</span></li>
+        <li><span class="box"></span><span>Tu repousses sans vraie raison l'action simple qui pourrait pourtant te rapporter <em>(envoyer un devis, relancer un client, te lancer)</em>.</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> ton inconscient a un « thermostat » financier : dès que tu le dépasses, il déclenche un frein pour redescendre.</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#4</span>« Il Faut Souffrir pour Mériter son Argent »</h3>
+      </div>
+      <p class="voice">La petite voix cachée : « L'argent fluide est suspect ; si je ne suis pas épuisé, je ne l'ai pas mérité. »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Tu te sens coupable ou méfiant quand une opportunité arrive simplement, sans lutte ni épuisement.</span></li>
+        <li><span class="box"></span><span>Tu compliques parfois ce qui pourrait être simple, persuadé qu'il faut travailler deux fois plus dur pour gagner un peu plus.</span></li>
+        <li><span class="box"></span><span>Quand tu te reposes ou profites d'un moment calme, une voix intérieure te reproche de « ne pas assez forcer ».</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> ton cerveau rejette les opportunités fluides parce qu'il associe « valeur » et « souffrance ».</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <h3 class="block-title"><span class="block-num">#5</span>La Peur que l'Argent Change Qui Tu Es (ou Attire les Problèmes)</h3>
+      </div>
+      <p class="voice">La petite voix cachée : « Si j'ai beaucoup d'argent, je vais perdre mes valeurs, attirer la jalousie ou de nouveaux soucis. »</p>
+      <ul class="checks">
+        <li><span class="box"></span><span>Au fond, une partie de toi associe encore richesse et arrogance, hypocrisie, solitude ou perte de simplicité.</span></li>
+        <li><span class="box"></span><span>Tu redoutes les demandes incessantes, les regards jaloux ou les conflits si ton niveau de vie augmente visiblement.</span></li>
+        <li><span class="box"></span><span>Tu préfères rester discret et « juste assez confortable » plutôt que de viser une vraie aisance sereine.</span></li>
+      </ul>
+      <p class="under"><strong>Ce qui bloque dessous :</strong> tant que l'argent rime avec danger relationnel, ton inconscient te « protège » en te tenant à l'écart.</p>
+    </div>
+
+    <div class="score-box">
+      <div class="score-head">
+        <h2>Compte tes cases cochées — Ton diagnostic</h2>
+        <span class="score-pill">Mon score : ___ / 18</span>
+      </div>
+      <ul class="score-list">
+        <li><strong>0 à 3 cases :</strong> ton terrain est déjà assez fluide. Garde ton Audio #0 en réserve pour couper le stress dès qu'une mauvaise semaine arrive.</li>
+        <li><strong>4 à 8 cases — Zone de Friction :</strong> tu as repéré <strong>1 ou 2 contre-croyances précises</strong> qui freinent tes efforts. C'est déjà énorme : tu ne tapes plus dans le noir !</li>
+        <li><strong>9 à 18 cases — Frein à Main Serré :</strong> tu ne manques ni de volonté ni de « foi » — plusieurs programmes anciens tournent en même temps en arrière-plan. Il est temps d'arrêter de rajouter des affirmations par-dessus et de <strong>nettoyer en dessous</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="next-box">
+      <h2>Ton étape suivante en 5 minutes (Zéro lecture, zéro effort)</h2>
+      <p><strong>1. Teste tout de suite ton Audio Reset gratuit #0 (5 min) — « La Peur du Manque &amp; la Résistance aux Affirmations » :</strong> pour effacer ces vieilles mémoires sans livre de 250 pages et sans lutter contre ton mental, cet audio s'appuie sur une méthode hawaïenne très simple appelée <strong>Ho'oponopono</strong> <em>(popularisée par Joe Vitale dans Zéro Limite)</em>. Je ne l'ai pas inventée : je l'ai simplement mise en format audio court de 5 minutes, calme et discret. Mets tes écouteurs <em>(assis, allongé, dans les transports ou avant de dormir)</em> : ne récite rien à voix haute, même fatigué ou sceptique.</p>
+      <p><strong>2. Et si tu as coché plusieurs cases dans les Blocages #1 à #5 ?</strong> Si tu veux nettoyer les <strong>5 autres racines</strong> au même format <em>5 min / Zéro Lecture</em> <em>(avec la Carte de Tir, le Kit SOS Urgence Facture et la Garantie 14 Jours — Zéro Blabla, Zéro Risque)</em>, découvre <strong>Le Protocole de l'Iceberg</strong> au <strong>Tarif de Lancement de 6 000 FCFA</strong> <em>(30 premières commandes)</em> :</p>
+      <a class="cta-pdf" href="https://noumedemtamiflorian.github.io/protocole-iceberg/pack.html?src=pdf">Découvrir le Pack Complet — 6 000 FCFA →</a>
+      <a class="cta-url" href="https://noumedemtamiflorian.github.io/protocole-iceberg/pack.html?src=pdf">https://noumedemtamiflorian.github.io/protocole-iceberg/pack.html?src=pdf</a>
+      <p class="honesty-foot">Et soyons francs : aucun audio ne fait tomber des billets du ciel par magie. Mais couper ce frein intérieur en 5 minutes calmes change complètement ta sérénité et tes décisions face à l'argent.</p>
+    </div>
+
+    <p class="doc-footer">Page 2 / 2 · Le Protocole de l'Iceberg</p>
+  </section>
+</body>
+</html>

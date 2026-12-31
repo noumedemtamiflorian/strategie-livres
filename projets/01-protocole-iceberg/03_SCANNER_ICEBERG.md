@@ -1,8 +1,8 @@
 # 🧊 Lead Magnet (Atelier 3.4.A) — Le Scanner de l'Iceberg (PDF 2 pages)
 
 > **Projet :** #01 — Le Protocole de l'Iceberg *(LOA / Ho'oponopono)*  
-> **Liens projet :** [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) · [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) · [03_TEXTES_TEST.md](./03_TEXTES_TEST.md)  
-> **Statut :** ✅ **Validé (Option 3 — Mini-Bouchée) · 100 % tutoiement (« tu ») · 18 cases + score**
+> **Liens projet :** [03_JOURNAL_VALIDATION.md](./03_JOURNAL_VALIDATION.md) · [02_OFFRE_GRAND_SLAM.md](./02_OFFRE_GRAND_SLAM.md) · [03_TEXTES_TEST.md](./03_TEXTES_TEST.md) · [Le_Scanner_de_l_Iceberg.pdf](./site-test/Le_Scanner_de_l_Iceberg.pdf)  
+> **Statut :** ✅ **Validé (Option 3 — Mini-Bouchée) · 100 % tutoiement (« tu ») · 100 % FCFA · 18 cases + PDF final généré**
 
 ---
 
@@ -97,5 +97,5 @@ Pour effacer ces vieilles mémoires sans livre de 250 pages et sans lutter contr
 * **Comment l'écouter :** mets tes écouteurs 5 minutes *(assis, allongé, dans les transports ou avant de dormir)*. **Ne récite rien à voix haute**, ne te force pas à y croire — même fatigué ou sceptique, laisse simplement la voix agir en arrière-plan.
 
 **2. Et si tu as coché plusieurs cases dans les Blocages `#1` à `#5` ?**  
-L'Audio `#0` va déjà apaiser la peur du manque et la résistance de surface. Si tu veux nettoyer les **5 autres racines** dans le même format *5 min / Zéro Lecture* *(avec la Carte de Tir, le Kit SOS Urgence Facture et la Garantie 14 Jours — Zéro Blabla, Zéro Risque)*, tu peux découvrir **Le Protocole de l'Iceberg** au **Tarif de Lancement (`6 000 FCFA / 9 €` — 30 premières commandes)** ici : **[Lien Page B]**.  
+L'Audio `#0` va déjà apaiser la peur du manque et la résistance de surface. Si tu veux nettoyer les **5 autres racines** dans le même format *5 min / Zéro Lecture* *(avec la Carte de Tir, le Kit SOS Urgence Facture et la Garantie 14 Jours — Zéro Blabla, Zéro Risque)*, tu peux découvrir **Le Protocole de l'Iceberg** au **Tarif de Lancement (`6 000 FCFA` — 30 premières commandes)** ici : `https://noumedemtamiflorian.github.io/protocole-iceberg/pack.html?src=pdf`.  
 *(Et soyons francs : aucun audio ne fait tomber des billets du ciel par magie. Mais couper ce frein intérieur en 5 minutes calmes change complètement ta sérénité et tes décisions face à l'argent.)*
