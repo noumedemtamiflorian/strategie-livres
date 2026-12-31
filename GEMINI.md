@@ -1,5 +1,7 @@
 # Règles du dépôt `strategie-livres`
 
+> **Source unique des règles pour Antigravity ET Claude Code.** `CLAUDE.md` importe ce fichier : toute modification ici s'applique aux deux agents.
+
 ## 1. Protocole obligatoire de début de séance (`git pull` d'abord)
 À chaque début de nouvelle séance (avant de répondre à « on est à quel niveau », de résumer l'avancement ou de reprendre un atelier) :
 1. Exécuter **d'abord** `git pull --ff-only origin main` à la racine du dépôt `strategie-livres` pour récupérer les dernières modifications synchronisées depuis les autres appareils.
